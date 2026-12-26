@@ -17,14 +17,14 @@ import a11yDark from 'react-syntax-highlighter/dist/cjs/styles/prism/a11y-dark';
 function Installation() {
   const npmInstall = `// the -g parameter install npm globally on your system
 
-npm install -g npm`;
+pnpm add -g npm`;
 
   const npmDeps = `cd application_folder_name
 
-npm install`;
+pnpm install`;
 
   const devBuild = `yarn dev  
-  yarn run v1.15.2
+  pnpm run v1.15.2
   $ next
   ready - started server on 0.0.0.0:3000, url: http://localhost:3000
   info  - Using webpack 5. Reason: Enabled by default https://nextjs.org/docs/messages/webpack5
@@ -37,7 +37,7 @@ npm install`;
   const prodRunBuild = `yarn build`;
 
   const prodBuildFinish = `yarn build
-  yarn run v1.15.2
+  pnpm run v1.15.2
   $ next build
   info  - Using webpack 5. Reason: Enabled by default https://nextjs.org/docs/messages/webpack5
   info  - Checking validity of types  
@@ -64,10 +64,10 @@ npm install`;
   
   Done in 64.25s.`;
 
-  const prodRunServer = `yarn start`;
+  const prodRunServer = `pnpm start`;
 
-  const prodServerFinish = `yarn start
-  yarn run v1.15.2
+  const prodServerFinish = `pnpm start
+  pnpm run v1.15.2
   $ next start
   ready - started server on 0.0.0.0:3000, url: http://localhost:3000`;
 

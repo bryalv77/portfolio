@@ -1,0 +1,8 @@
+nodeLinker: hoisted
+allowBuilds:
+  "browser-tabs-lock": true
+  "core-js": true
+  "core-js-pure": true
+  "fsevents": true
+  "protobufjs": true
+  "swiper": true

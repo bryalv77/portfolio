@@ -105,8 +105,8 @@ const SidebarMenuItem: FC<SidebarMenuItemProps> = ({
   link,
   icon: Icon,
   badge,
-  open: openParent,
-  active,
+  open: openParent = false,
+  active = false,
   name,
   ...rest
 }) => {
@@ -178,21 +178,20 @@ const SidebarMenuItem: FC<SidebarMenuItemProps> = ({
 
   return (
     <ListItem component="div" key={name} {...rest}>
-      <NextLink href={link} passHref>
-        <IconButton
-          component="a"
-          className={clsx({ 'Mui-active': active })}
-          onClick={closeSidebar}
-        >
-          {Icon && <Icon />}
-          <span className="name-wrapper">{name}</span>
-          {badge === '' ? (
-            <Badge color="primary" variant="dot" />
-          ) : (
-            <Badge badgeContent={badge} />
-          )}
-        </IconButton>
-      </NextLink>
+      <IconButton
+        component={NextLink}
+        href={link}
+        className={clsx({ 'Mui-active': active })}
+        onClick={closeSidebar}
+      >
+        {Icon && <Icon />}
+        <span className="name-wrapper">{name}</span>
+        {badge === '' ? (
+          <Badge color="primary" variant="dot" />
+        ) : (
+          <Badge badgeContent={badge} />
+        )}
+      </IconButton>
     </ListItem>
   );
 };
@@ -205,11 +204,6 @@ SidebarMenuItem.propTypes = {
   badge: PropTypes.string,
   open: PropTypes.bool,
   name: PropTypes.string.isRequired
-};
-
-SidebarMenuItem.defaultProps = {
-  open: false,
-  active: false
 };
 
 export default SidebarMenuItem;

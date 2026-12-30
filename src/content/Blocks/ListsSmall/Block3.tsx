@@ -12,7 +12,7 @@ import {
 } from '@mui/material';
 
 import { useTranslation } from 'react-i18next';
-import AutoAwesomeMosaicTwoToneIcon from '@mui/icons-material/AutoAwesomeMosaicTwoTone';
+import ArticleTwoToneIcon from '@mui/icons-material/ArticleTwoTone';
 import CardTravelTwoToneIcon from '@mui/icons-material/CardTravelTwoTone';
 import ContactPhoneTwoToneIcon from '@mui/icons-material/ContactPhoneTwoTone';
 import EvStationTwoToneIcon from '@mui/icons-material/EvStationTwoTone';
@@ -75,7 +75,11 @@ function Block3() {
               </Typography>
             }
           />
-          <Box alignSelf="center">
+          <Box
+            sx={{
+              alignSelf: 'center'
+            }}
+          >
             <Typography variant="h4">
               <Text color="error">29.544</Text>
             </Typography>
@@ -111,7 +115,11 @@ function Block3() {
               </Typography>
             }
           />
-          <Box alignSelf="center">
+          <Box
+            sx={{
+              alignSelf: 'center'
+            }}
+          >
             <Typography variant="h4">
               <Text color="success">684</Text>
             </Typography>
@@ -132,7 +140,7 @@ function Block3() {
               minWidth: 0
             }}
           >
-            <AutoAwesomeMosaicTwoToneIcon
+            <ArticleTwoToneIcon
               sx={{
                 fontSize: `${theme.typography.pxToRem(23)}`,
                 color: `${theme.colors.success.main}`
@@ -147,7 +155,11 @@ function Block3() {
               </Typography>
             }
           />
-          <Box alignSelf="center">
+          <Box
+            sx={{
+              alignSelf: 'center'
+            }}
+          >
             <Typography variant="h4">
               <Text color="warning">$1,24M</Text>
             </Typography>
@@ -183,7 +195,11 @@ function Block3() {
               </Typography>
             }
           />
-          <Box alignSelf="center">
+          <Box
+            sx={{
+              alignSelf: 'center'
+            }}
+          >
             <Typography variant="h4">
               <Text color="info">786</Text>
             </Typography>

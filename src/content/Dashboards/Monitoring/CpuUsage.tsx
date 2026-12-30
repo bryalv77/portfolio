@@ -33,9 +33,11 @@ function CpuUsage() {
         <Typography
           align="center"
           variant="h3"
-          fontWeight="normal"
-          color="text.secondary"
           gutterBottom
+          sx={{
+            fontWeight: 'normal',
+            color: 'text.secondary'
+          }}
         >
           {t('Today')}
         </Typography>
@@ -68,9 +70,11 @@ function CpuUsage() {
         <Typography
           align="center"
           variant="h3"
-          fontWeight="normal"
-          color="text.secondary"
           gutterBottom
+          sx={{
+            fontWeight: 'normal',
+            color: 'text.secondary'
+          }}
         >
           {t('Yesterday')}
         </Typography>

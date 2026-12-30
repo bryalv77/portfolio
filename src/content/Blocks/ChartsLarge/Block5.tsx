@@ -128,12 +128,12 @@ function Block5() {
           <>
             <Typography
               component="div"
-              sx={{
-                fontSize: `${theme.typography.pxToRem(17)}`
-              }}
-              textAlign="center"
               gutterBottom
               variant="h3"
+              sx={{
+                textAlign: 'center',
+                fontSize: `${theme.typography.pxToRem(17)}`
+              }}
             >
               {t('Financial year')}
             </Typography>
@@ -143,10 +143,12 @@ function Block5() {
           <>
             <Typography
               component="div"
-              textAlign="center"
-              fontWeight="normal"
-              color="text.secondary"
               variant="h5"
+              sx={{
+                textAlign: 'center',
+                fontWeight: 'normal',
+                color: 'text.secondary'
+              }}
             >
               {t('Expenses statistics to date')}
             </Typography>
@@ -156,9 +158,9 @@ function Block5() {
       <Divider />
       <Typography
         component="div"
-        textAlign="center"
-        fontWeight="bold"
         sx={{
+          textAlign: 'center',
+          fontWeight: 'bold',
           py: 4,
           fontSize: `${theme.typography.pxToRem(40)}`
         }}
@@ -177,34 +179,41 @@ function Block5() {
       </Typography>
       <Divider />
       <Stack
+        direction="row"
+        spacing={0}
         sx={{
+          justifyContent: 'space-evenly',
+          alignItems: 'center',
           mt: 4
         }}
-        direction="row"
-        justifyContent="space-evenly"
-        alignItems="center"
-        spacing={0}
       >
         <Box>
           <Typography
             component="h6"
             variant="subtitle2"
-            textAlign="center"
             gutterBottom
+            sx={{
+              textAlign: 'center'
+            }}
           >
             {t('Current month')}
           </Typography>
           <Typography
             component="h6"
             variant="subtitle2"
-            color="text.primary"
-            fontWeight="bold"
-            textAlign="center"
             sx={{
+              color: 'text.primary',
+              fontWeight: 'bold',
+              textAlign: 'center',
               pb: 2
             }}
           >
-            <Box component="span" pr={1}>
+            <Box
+              component="span"
+              sx={{
+                pr: 1
+              }}
+            >
               <small>$</small> 46,594
             </Box>
             <Label color="error">-8%</Label>
@@ -214,22 +223,29 @@ function Block5() {
           <Typography
             component="h6"
             variant="subtitle2"
-            textAlign="center"
             gutterBottom
+            sx={{
+              textAlign: 'center'
+            }}
           >
             {t('Last year')}
           </Typography>
           <Typography
             component="h6"
             variant="subtitle2"
-            color="text.primary"
-            fontWeight="bold"
-            textAlign="center"
             sx={{
+              color: 'text.primary',
+              fontWeight: 'bold',
+              textAlign: 'center',
               pb: 2
             }}
           >
-            <Box component="span" pr={1}>
+            <Box
+              component="span"
+              sx={{
+                pr: 1
+              }}
+            >
               <small>$</small> 34,742
             </Box>
             <Label color="success">+14%</Label>
@@ -238,12 +254,12 @@ function Block5() {
       </Stack>
       <Typography
         component="div"
+        variant="h3"
         sx={{
+          textAlign: 'center',
           mt: 3,
           fontSize: `${theme.typography.pxToRem(17)}`
         }}
-        textAlign="center"
-        variant="h3"
       >
         {t('Monthly report')}
       </Typography>

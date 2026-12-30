@@ -55,10 +55,10 @@ function TeamFolders() {
   return (
     <>
       <Box
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
           pb: 3
         }}
       >
@@ -79,19 +79,31 @@ function TeamFolders() {
       <Grid container spacing={3}>
         {tabs === 'grid_view' && (
           <>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Card
                 sx={{
                   p: 2
                 }}
               >
                 <Box
-                  mb={2}
-                  display="flex"
-                  justifyContent="space-between"
-                  alignItems="center"
+                  sx={{
+                    mb: 2,
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center'
+                  }}
                 >
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <AvatarPrimary
                       sx={{
                         mr: 1
@@ -160,10 +172,12 @@ function TeamFolders() {
                 </Link>
 
                 <Box
-                  mt={2}
-                  display="flex"
-                  alignItems="center"
-                  justifyContent="space-between"
+                  sx={{
+                    mt: 2,
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between'
+                  }}
                 >
                   <Typography variant="subtitle1">
                     <Text color="black">
@@ -171,14 +185,25 @@ function TeamFolders() {
                     </Text>{' '}
                     {t('files')}
                   </Typography>
-                  <Box textAlign="right">
-                    <Typography lineHeight={1} variant="subtitle1">
+                  <Box
+                    sx={{
+                      textAlign: 'right'
+                    }}
+                  >
+                    <Typography
+                      variant="subtitle1"
+                      sx={{
+                        lineHeight: 1
+                      }}
+                    >
                       {t('Created')}
                     </Typography>
                     <Typography
-                      fontWeight="bold"
-                      color="text.primary"
                       variant="subtitle1"
+                      sx={{
+                        fontWeight: 'bold',
+                        color: 'text.primary'
+                      }}
                     >
                       {formatDistance(subDays(new Date(), 21), new Date(), {
                         addSuffix: true
@@ -188,19 +213,31 @@ function TeamFolders() {
                 </Box>
               </Card>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Card
                 sx={{
                   p: 2
                 }}
               >
                 <Box
-                  mb={2}
-                  display="flex"
-                  justifyContent="space-between"
-                  alignItems="center"
+                  sx={{
+                    mb: 2,
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center'
+                  }}
                 >
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <AvatarPrimary
                       sx={{
                         mr: 1
@@ -245,10 +282,12 @@ function TeamFolders() {
                 </Link>
 
                 <Box
-                  mt={2}
-                  display="flex"
-                  alignItems="center"
-                  justifyContent="space-between"
+                  sx={{
+                    mt: 2,
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between'
+                  }}
                 >
                   <Typography variant="subtitle1">
                     <Text color="black">
@@ -256,14 +295,25 @@ function TeamFolders() {
                     </Text>{' '}
                     {t('files')}
                   </Typography>
-                  <Box textAlign="right">
-                    <Typography lineHeight={1} variant="subtitle1">
+                  <Box
+                    sx={{
+                      textAlign: 'right'
+                    }}
+                  >
+                    <Typography
+                      variant="subtitle1"
+                      sx={{
+                        lineHeight: 1
+                      }}
+                    >
                       {t('Created')}
                     </Typography>
                     <Typography
-                      fontWeight="bold"
-                      color="text.primary"
                       variant="subtitle1"
+                      sx={{
+                        fontWeight: 'bold',
+                        color: 'text.primary'
+                      }}
                     >
                       {formatDistance(subMonths(new Date(), 37), new Date(), {
                         addSuffix: true
@@ -277,7 +327,7 @@ function TeamFolders() {
         )}
 
         {tabs === 'table_view' && (
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Card>
               <TableContainer>
                 <Table>
@@ -293,7 +343,12 @@ function TeamFolders() {
                   <TableBody>
                     <TableRow hover>
                       <TableCell>
-                        <Box display="flex" alignItems="center">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'center'
+                          }}
+                        >
                           <FolderOpenTwoToneIcon />
                           <Typography
                             sx={{
@@ -307,14 +362,28 @@ function TeamFolders() {
                         </Box>
                       </TableCell>
                       <TableCell>
-                        <Box display="flex" alignItems="center">
-                          <Typography fontWeight="bold" variant="h6">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'center'
+                          }}
+                        >
+                          <Typography
+                            variant="h6"
+                            sx={{
+                              fontWeight: 'bold'
+                            }}
+                          >
                             15
                           </Typography>
                         </Box>
                       </TableCell>
                       <TableCell>
-                        <Box display="flex">
+                        <Box
+                          sx={{
+                            display: 'flex'
+                          }}
+                        >
                           <AvatarGroup max={3}>
                             <Tooltip arrow title="Remy Sharp">
                               <Avatar
@@ -405,7 +474,12 @@ function TeamFolders() {
                     </TableRow>
                     <TableRow hover>
                       <TableCell>
-                        <Box display="flex" alignItems="center">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'center'
+                          }}
+                        >
                           <FolderOpenTwoToneIcon />
                           <Typography
                             sx={{
@@ -419,14 +493,28 @@ function TeamFolders() {
                         </Box>
                       </TableCell>
                       <TableCell>
-                        <Box display="flex" alignItems="center">
-                          <Typography fontWeight="bold" variant="h6">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'center'
+                          }}
+                        >
+                          <Typography
+                            variant="h6"
+                            sx={{
+                              fontWeight: 'bold'
+                            }}
+                          >
                             6
                           </Typography>
                         </Box>
                       </TableCell>
                       <TableCell>
-                        <Box display="flex">
+                        <Box
+                          sx={{
+                            display: 'flex'
+                          }}
+                        >
                           <AvatarGroup max={3}>
                             <Tooltip arrow title="Travis Howard">
                               <Avatar
@@ -499,7 +587,7 @@ function TeamFolders() {
         )}
 
         {!tabs && (
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Card
               sx={{
                 textAlign: 'center',
@@ -509,12 +597,12 @@ function TeamFolders() {
               <Typography
                 align="center"
                 variant="h4"
-                fontWeight="normal"
-                color="text.secondary"
+                gutterBottom
                 sx={{
+                  fontWeight: 'normal',
+                  color: 'text.secondary',
                   my: 5
                 }}
-                gutterBottom
               >
                 {t(
                   'This is a default view used when none of the options are selected'

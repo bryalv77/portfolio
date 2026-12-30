@@ -25,7 +25,7 @@ import {
   lighten,
   Zoom
 } from '@mui/material';
-import { DateTimePicker } from '@mui/lab';
+import { DateTimePicker } from '@mui/x-date-pickers/DateTimePicker';
 import type { Event } from 'src/models/calendar';
 import { useDispatch } from 'src/store';
 import { createEvent, updateEvent, deleteEvent } from 'src/slices/calendar';
@@ -108,10 +108,10 @@ const getInitialValues = (
 
 const EventDrawer: FC<AddEditEventModalProps> = ({
   event,
-  onAddComplete,
-  onCancel,
-  onDeleteComplete,
-  onEditComplete,
+  onAddComplete = () => {},
+  onCancel = () => {},
+  onDeleteComplete = () => {},
+  onEditComplete = () => {},
   range
 }) => {
   const dispatch = useDispatch();
@@ -147,7 +147,7 @@ const EventDrawer: FC<AddEditEventModalProps> = ({
         description: Yup.string().max(5000),
         end: Yup.date().when(
           'start',
-          (start: Date, schema: any) =>
+          ([start]: Date[], schema: any) =>
             start &&
             schema.min(start, t('The end date should be after start date'))
         ),
@@ -209,7 +209,11 @@ const EventDrawer: FC<AddEditEventModalProps> = ({
         values
       }) => (
         <form onSubmit={handleSubmit}>
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Typography variant="h4">
               {isCreating
                 ? t('Create new calendar event')
@@ -217,7 +221,12 @@ const EventDrawer: FC<AddEditEventModalProps> = ({
             </Typography>
           </Box>
           <Divider />
-          <Box px={3} py={2}>
+          <Box
+            sx={{
+              px: 3,
+              py: 2
+            }}
+          >
             <TextField
               error={Boolean(touched.title && errors.title)}
               fullWidth
@@ -258,36 +267,44 @@ const EventDrawer: FC<AddEditEventModalProps> = ({
             />
 
             <Grid container spacing={3}>
-              <Grid item xs={12} md={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 6
+                }}
+              >
                 <DateTimePicker
                   value={values.start}
                   onChange={(date) => setFieldValue('start', date)}
                   label={t('Event start date')}
-                  renderInput={(params) => (
-                    <TextField
-                      {...params}
-                      margin="normal"
-                      variant="outlined"
-                      fullWidth
-                      name="start"
-                    />
-                  )}
+                  slotProps={{
+                    textField: {
+                      margin: 'normal',
+                      variant: 'outlined',
+                      fullWidth: true,
+                      name: 'start'
+                    }
+                  }}
                 />
               </Grid>
-              <Grid item xs={12} md={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 6
+                }}
+              >
                 <DateTimePicker
                   value={values.end}
                   onChange={(date) => setFieldValue('end', date)}
                   label={t('Event end date')}
-                  renderInput={(params) => (
-                    <TextField
-                      {...params}
-                      margin="normal"
-                      variant="outlined"
-                      fullWidth
-                      name="end"
-                    />
-                  )}
+                  slotProps={{
+                    textField: {
+                      margin: 'normal',
+                      variant: 'outlined',
+                      fullWidth: true,
+                      name: 'end'
+                    }
+                  }}
                 />
               </Grid>
             </Grid>
@@ -299,7 +316,7 @@ const EventDrawer: FC<AddEditEventModalProps> = ({
                 }}
                 severity="error"
               >
-                {errors.end}
+                {String(errors.end)}
               </Alert>
             )}
           </Box>
@@ -359,13 +376,6 @@ EventDrawer.propTypes = {
   onCancel: PropTypes.func,
   onDeleteComplete: PropTypes.func,
   onEditComplete: PropTypes.func
-};
-
-EventDrawer.defaultProps = {
-  onAddComplete: () => {},
-  onCancel: () => {},
-  onDeleteComplete: () => {},
-  onEditComplete: () => {}
 };
 
 export default EventDrawer;

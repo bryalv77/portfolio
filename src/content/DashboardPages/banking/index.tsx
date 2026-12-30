@@ -21,45 +21,95 @@ function DashboardBankingContent() {
       </PageTitleWrapper>
 
       <Grid
-        sx={{ px: 4 }}
         container
         direction="row"
-        justifyContent="center"
-        alignItems="stretch"
         spacing={3}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch',
+          px: 4
+        }}
       >
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Grid
             container
             direction="row"
-            justifyContent="center"
-            alignItems="stretch"
             spacing={3}
+            sx={{
+              justifyContent: 'center',
+              alignItems: 'stretch'
+            }}
           >
-            <Grid item lg={3} sm={6} xs={12}>
+            <Grid
+              size={{
+                lg: 3,
+                sm: 6,
+                xs: 12
+              }}
+            >
               <Transfers />
             </Grid>
-            <Grid item lg={3} sm={6} xs={12}>
+            <Grid
+              size={{
+                lg: 3,
+                sm: 6,
+                xs: 12
+              }}
+            >
               <Bills />
             </Grid>
-            <Grid item lg={3} sm={6} xs={12}>
+            <Grid
+              size={{
+                lg: 3,
+                sm: 6,
+                xs: 12
+              }}
+            >
               <Requests />
             </Grid>
-            <Grid item lg={3} sm={6} xs={12}>
+            <Grid
+              size={{
+                lg: 3,
+                sm: 6,
+                xs: 12
+              }}
+            >
               <Payments />
             </Grid>
           </Grid>
         </Grid>
-        <Grid item md={8} xs={12}>
+        <Grid
+          size={{
+            md: 8,
+            xs: 12
+          }}
+        >
           <MainAccount />
         </Grid>
-        <Grid item md={4} xs={12}>
+        <Grid
+          size={{
+            md: 4,
+            xs: 12
+          }}
+        >
           <SecondaryAccounts />
         </Grid>
-        <Grid item lg={5} md={6} xs={12}>
+        <Grid
+          size={{
+            lg: 5,
+            md: 6,
+            xs: 12
+          }}
+        >
           <Investments />
         </Grid>
-        <Grid item lg={7} md={6} xs={12}>
+        <Grid
+          size={{
+            lg: 7,
+            md: 6,
+            xs: 12
+          }}
+        >
           <TransactionsStatistics />
         </Grid>
       </Grid>

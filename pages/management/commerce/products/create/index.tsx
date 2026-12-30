@@ -4,15 +4,7 @@ import { Authenticated } from 'src/components/Authenticated';
 
 import Head from 'next/head';
 import PageHeader from 'src/content/Management/Commerce/create/PageHeader';
-import {
-  Box,
-  Drawer,
-  Grid,
-  Hidden,
-  useTheme,
-  IconButton,
-  styled
-} from '@mui/material';
+import { Box, Drawer, Grid, useTheme, IconButton, styled } from '@mui/material';
 import Scrollbar from 'src/components/Scrollbar';
 
 import Sidebar from 'src/content/Management/Commerce/create/Sidebar';
@@ -85,63 +77,71 @@ function ManagementProductCreate() {
       <Head>
         <title>Create Product - Commerce Management</title>
       </Head>
-      <Box mb={3} display="flex">
+      <Box
+        sx={{
+          mb: 3,
+          display: 'flex'
+        }}
+      >
         <MainContentWrapper>
           <Grid
-            sx={{ px: 4 }}
             container
             direction="row"
-            justifyContent="center"
-            alignItems="stretch"
             spacing={3}
+            sx={{
+              justifyContent: 'center',
+              alignItems: 'stretch',
+              px: 4
+            }}
           >
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Box
-                mt={3}
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
+                sx={{
+                  mt: 3,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between'
+                }}
               >
                 <PageHeader />
-                <Hidden lgUp>
-                  <IconButtonToggle
-                    sx={{ ml: 2 }}
-                    color="primary"
-                    onClick={handleDrawerToggle}
-                    size="small"
-                  >
-                    <MenuTwoToneIcon />
-                  </IconButtonToggle>
-                </Hidden>
+
+                <IconButtonToggle
+                  sx={{ display: { lg: 'none' }, ml: 2 }}
+                  color="primary"
+                  onClick={handleDrawerToggle}
+                  size="small"
+                >
+                  <MenuTwoToneIcon />
+                </IconButtonToggle>
               </Box>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <GeneralSection />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <AdditionalInfo />
             </Grid>
           </Grid>
         </MainContentWrapper>
-        <Hidden lgUp>
-          <DrawerWrapperMobile
-            variant="temporary"
-            anchor={theme.direction === 'rtl' ? 'left' : 'right'}
-            open={mobileOpen}
-            onClose={handleDrawerToggle}
-          >
-            {sidebarContent}
-          </DrawerWrapperMobile>
-        </Hidden>
-        <Hidden lgDown>
-          <DrawerWrapper
-            variant="permanent"
-            anchor={theme.direction === 'rtl' ? 'left' : 'right'}
-            open
-          >
-            {sidebarContent}
-          </DrawerWrapper>
-        </Hidden>
+
+        <DrawerWrapperMobile
+          sx={{ display: { lg: 'none' } }}
+          variant="temporary"
+          anchor={theme.direction === 'rtl' ? 'left' : 'right'}
+          open={mobileOpen}
+          onClose={handleDrawerToggle}
+        >
+          {sidebarContent}
+        </DrawerWrapperMobile>
+
+        <DrawerWrapper
+          sx={{ display: { xs: 'none', lg: 'block' } }}
+          variant="permanent"
+          anchor={theme.direction === 'rtl' ? 'left' : 'right'}
+          open
+        >
+          {sidebarContent}
+        </DrawerWrapper>
       </Box>
     </>
   );

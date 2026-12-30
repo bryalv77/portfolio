@@ -54,21 +54,25 @@ function PageHeader() {
 
   return (
     <Box
-      display="flex"
-      alignItems={{ xs: 'stretch', md: 'center' }}
-      flexDirection={{ xs: 'column', md: 'row' }}
-      justifyContent="space-between"
+      sx={{
+        display: 'flex',
+        alignItems: { xs: 'stretch', md: 'center' },
+        flexDirection: { xs: 'column', md: 'row' },
+        justifyContent: 'space-between'
+      }}
     >
-      <Box display="flex" alignItems="center">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <AvatarPageTitle variant="rounded">
           <PieChartTwoToneIcon fontSize="large" />
         </AvatarPageTitle>
         <Box>
           <Typography variant="h3" component="h3" gutterBottom>
             {t('Statistics')}
-          </Typography>
-          <Typography variant="subtitle2">
-            {t('Build any kind of dashboard for any kind of niche')}
           </Typography>
         </Box>
       </Box>
@@ -88,50 +92,95 @@ function PageHeader() {
               flexItem
             />
           }
-          justifyContent="space-around"
-          alignItems="center"
           spacing={0}
+          sx={{
+            justifyContent: 'space-around',
+            alignItems: 'center'
+          }}
         >
-          <Box px={3} py={2} textAlign="center">
+          <Box
+            sx={{
+              px: 3,
+              py: 2,
+              textAlign: 'center'
+            }}
+          >
             <Typography variant="h4">{t('Earnings')}</Typography>
           </Box>
-          <Box px={3} py={2} textAlign="center">
+          <Box
+            sx={{
+              px: 3,
+              py: 2,
+              textAlign: 'center'
+            }}
+          >
             <Typography
               variant="h4"
-              fontWeight="normal"
-              color="text.secondary"
               gutterBottom
+              sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary'
+              }}
             >
               {t('Current Week')}
             </Typography>
-            <Box display="flex" alignItems="center" justifyContent="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
+            >
               <DotLegend
                 style={{
-                  animation: `pulse 1s infinite`,
                   background: `${theme.colors.success.main}`
                 }}
               />
-              <Typography color="text.primary" variant="h4">
+              <Typography
+                variant="h4"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 <small>$</small>34,543
               </Typography>
             </Box>
           </Box>
-          <Box px={3} py={2} textAlign="center">
+          <Box
+            sx={{
+              px: 3,
+              py: 2,
+              textAlign: 'center'
+            }}
+          >
             <Typography
               variant="h4"
-              fontWeight="normal"
-              color="text.secondary"
               gutterBottom
+              sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary'
+              }}
             >
               {t('Previous Week')}
             </Typography>
-            <Box display="flex" alignItems="center" justifyContent="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
+            >
               <DotLegend
                 style={{
                   background: `${theme.colors.error.main}`
                 }}
               />
-              <Typography color="text.primary" variant="h4">
+              <Typography
+                variant="h4"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 <small>$</small>76,645
               </Typography>
             </Box>

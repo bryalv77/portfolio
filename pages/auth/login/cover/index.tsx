@@ -111,14 +111,18 @@ function LoginCover() {
           <Scrollbar>
             <SidebarContent>
               <Logo />
-              <Box mt={6}>
+              <Box
+                sx={{
+                  mt: 6
+                }}
+              >
                 <TypographyH1
                   variant="h1"
                   sx={{
                     mb: 7
                   }}
                 >
-                  {t('Multiple auth methods included')}
+                  {t('Sign in')}
                 </TypographyH1>
                 <Box
                   sx={{
@@ -191,8 +195,10 @@ function LoginCover() {
                 </Typography>
                 <Typography
                   variant="subtitle1"
-                  color="text.primary"
-                  fontWeight="bold"
+                  sx={{
+                    color: 'text.primary',
+                    fontWeight: 'bold'
+                  }}
                 >
                   {t('Want to switch auth methods?')}
                 </Typography>
@@ -221,7 +227,11 @@ function LoginCover() {
                 my: 4
               }}
             >
-              <Box textAlign="center">
+              <Box
+                sx={{
+                  textAlign: 'center'
+                }}
+              >
                 <Typography
                   variant="h2"
                   sx={{
@@ -230,27 +240,23 @@ function LoginCover() {
                 >
                   {t('Sign in')}
                 </Typography>
-                <Typography
-                  variant="h4"
-                  color="text.secondary"
-                  fontWeight="normal"
-                  sx={{
-                    mb: 3
-                  }}
-                >
-                  {t('Fill in the fields below to sign into your account.')}
-                </Typography>
               </Box>
               {method === 'Auth0' && <LoginAuth0 />}
               {method === 'FirebaseAuth' && <LoginFirebaseAuth />}
               {method === 'JWT' && <LoginJWT />}
               {method === 'Amplify' && <LoginAmplify />}
-              <Box my={4}>
+              <Box
+                sx={{
+                  my: 4
+                }}
+              >
                 <Typography
                   component="span"
                   variant="subtitle2"
-                  color="text.primary"
-                  fontWeight="bold"
+                  sx={{
+                    color: 'text.primary',
+                    fontWeight: 'bold'
+                  }}
                 >
                   {t('Don’t have an account, yet?')}
                 </Typography>{' '}

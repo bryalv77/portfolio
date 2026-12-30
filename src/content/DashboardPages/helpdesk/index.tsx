@@ -85,22 +85,28 @@ function DashboardHelpdeskContent() {
     >
       <MainContentWrapper>
         <Grid
-          sx={{
-            px: 4
-          }}
           container
           direction="row"
-          justifyContent="center"
-          alignItems="stretch"
           spacing={4}
+          sx={{
+            justifyContent: 'center',
+            alignItems: 'stretch',
+            px: 4
+          }}
         >
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
-              <Box mt={3}>
+              <Box
+                sx={{
+                  mt: 3
+                }}
+              >
                 <PageHeader />
               </Box>
               <IconButtonToggle
@@ -115,41 +121,75 @@ function DashboardHelpdeskContent() {
               </IconButtonToggle>
             </Box>
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Grid container spacing={4}>
-              <Grid item xs={12} md={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 6
+                }}
+              >
                 <UnresolvedTickets />
               </Grid>
-              <Grid item xs={12} md={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 6
+                }}
+              >
                 <PendingQuestions />
               </Grid>
-              <Grid item xs={12} md={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 6
+                }}
+              >
                 <UpdatedTickets />
               </Grid>
-              <Grid item xs={12} md={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 6
+                }}
+              >
                 <AssignedTasks />
               </Grid>
             </Grid>
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <PendingTickets />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <RecentQuestions />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <TopAgentsHeading />
             <Grid container spacing={4}>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <TopAgents1 />
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <TopAgents2 />
               </Grid>
             </Grid>
           </Grid>
         </Grid>
-        <Box mt={3} />
+        <Box
+          sx={{
+            mt: 3
+          }}
+        />
       </MainContentWrapper>
       <DrawerWrapperMobile
         sx={{

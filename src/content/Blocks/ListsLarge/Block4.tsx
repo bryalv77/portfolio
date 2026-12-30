@@ -91,33 +91,37 @@ function Block4() {
         sx={{
           p: 2
         }}
-        titleTypographyProps={{
-          component: 'h4',
-          variant: 'h3'
-        }}
         action={
           <Button size="small" variant="text">
             {'View all'}
           </Button>
         }
         title={t('Reports')}
+        slotProps={{
+          title: {
+            component: 'h4',
+            variant: 'h3'
+          }
+        }}
       />
       <Divider />
       <Stack
         direction={{ xs: 'column', sm: 'row' }}
         divider={<Divider orientation="vertical" flexItem />}
-        justifyContent="center"
-        alignItems="center"
         spacing={0}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'center'
+        }}
       >
         <Box
           sx={{
+            p: 3,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
             width: '100%'
           }}
-          p={3}
-          display="flex"
-          alignItems="center"
-          justifyContent="space-between"
         >
           <Box>
             <Typography gutterBottom variant="h4">
@@ -133,12 +137,12 @@ function Block4() {
         </Box>
         <Box
           sx={{
+            p: 3,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
             width: '100%'
           }}
-          p={3}
-          display="flex"
-          alignItems="center"
-          justifyContent="space-between"
         >
           <Box>
             <Typography gutterBottom variant="h4">
@@ -157,18 +161,20 @@ function Block4() {
       <Stack
         direction={{ xs: 'column', sm: 'row' }}
         divider={<Divider orientation="vertical" flexItem />}
-        justifyContent="center"
-        alignItems="center"
         spacing={0}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'center'
+        }}
       >
         <Box
           sx={{
+            p: 3,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
             width: '100%'
           }}
-          p={3}
-          display="flex"
-          alignItems="center"
-          justifyContent="space-between"
         >
           <Box>
             <Typography gutterBottom variant="h4">
@@ -184,12 +190,12 @@ function Block4() {
         </Box>
         <Box
           sx={{
+            p: 3,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
             width: '100%'
           }}
-          p={3}
-          display="flex"
-          alignItems="center"
-          justifyContent="space-between"
         >
           <Box>
             <Typography gutterBottom variant="h4">
@@ -206,18 +212,20 @@ function Block4() {
       <Stack
         direction={{ xs: 'column', sm: 'row' }}
         divider={<Divider orientation="vertical" flexItem />}
-        justifyContent="center"
-        alignItems="center"
         spacing={0}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'center'
+        }}
       >
         <Box
           sx={{
+            p: 3,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
             width: '100%'
           }}
-          p={3}
-          display="flex"
-          alignItems="center"
-          justifyContent="space-between"
         >
           <Box>
             <Typography gutterBottom variant="h4">
@@ -233,12 +241,12 @@ function Block4() {
         </Box>
         <Box
           sx={{
+            p: 3,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
             width: '100%'
           }}
-          p={3}
-          display="flex"
-          alignItems="center"
-          justifyContent="space-between"
         >
           <Box>
             <Typography gutterBottom variant="h4">

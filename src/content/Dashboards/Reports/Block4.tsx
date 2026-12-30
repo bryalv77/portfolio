@@ -26,7 +26,12 @@ function Block4() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.error.main}`,
@@ -39,14 +44,19 @@ function Block4() {
             p: 2
           }}
         >
-          <Box flexGrow={1} mr={2}>
+          <Box
+            sx={{
+              flexGrow: 1,
+              mr: 2
+            }}
+          >
             <Typography
               component="div"
-              fontWeight="bold"
+              variant="caption"
               sx={{
+                fontWeight: 'bold',
                 pb: 1
               }}
-              variant="caption"
             >
               {t('Accounts')}
             </Typography>
@@ -67,7 +77,12 @@ function Block4() {
               <span>37,594</span>
             </Typography>
           </Box>
-          <Box display="inline-flex" position="relative">
+          <Box
+            sx={{
+              display: 'inline-flex',
+              position: 'relative'
+            }}
+          >
             <Box
               sx={{
                 animationDuration: '550ms',
@@ -118,7 +133,12 @@ function Block4() {
           </Box>
         </CardBorderBottom>
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.success.main}`,
@@ -131,14 +151,19 @@ function Block4() {
             p: 2
           }}
         >
-          <Box flexGrow={1} mr={2}>
+          <Box
+            sx={{
+              flexGrow: 1,
+              mr: 2
+            }}
+          >
             <Typography
               component="div"
-              fontWeight="bold"
+              variant="caption"
               sx={{
+                fontWeight: 'bold',
                 pb: 1
               }}
-              variant="caption"
             >
               {t('Subscriptions')}
             </Typography>
@@ -158,19 +183,24 @@ function Block4() {
               />
               <span>545</span>
               <Typography
+                variant="h4"
                 sx={{
+                  fontWeight: 'normal',
+                  color: 'text.secondary',
                   alignSelf: 'self-end',
                   pl: 0.5
                 }}
-                variant="h4"
-                fontWeight="normal"
-                color="text.secondary"
               >
                 {t('new')}
               </Typography>
             </Typography>
           </Box>
-          <Box display="inline-flex" position="relative">
+          <Box
+            sx={{
+              display: 'inline-flex',
+              position: 'relative'
+            }}
+          >
             <Box
               sx={{
                 animationDuration: '550ms',

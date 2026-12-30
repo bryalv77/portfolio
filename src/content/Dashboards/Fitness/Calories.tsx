@@ -41,16 +41,20 @@ function Steps() {
         {t('Calories')}
       </Typography>
       <Typography
-        color="text.primary"
         variant="h1"
         sx={{
+          color: 'text.primary',
           pr: 0.5,
           display: 'inline-flex'
         }}
       >
         76%
       </Typography>
-      <Box pt={3}>
+      <Box
+        sx={{
+          pt: 3
+        }}
+      >
         <LinearProgress value={76} color="primary" variant="determinate" />
       </Box>
     </Card>

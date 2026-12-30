@@ -1,3 +1,4 @@
+import { useUrlTab } from 'src/hooks/useUrlTab';
 import { useRef, useState, ChangeEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 import ExpandMoreTwoToneIcon from '@mui/icons-material/ExpandMoreTwoTone';
@@ -80,7 +81,7 @@ function TrafficSources() {
   const [openPeriod, setOpenMenuPeriod] = useState<boolean>(false);
   const [period, setPeriod] = useState<string>('Select period');
 
-  const [currentTab, setCurrentTab] = useState<string>('referral');
+  const [currentTab, setCurrentTab] = useUrlTab('referral');
 
   const tabs = [
     { value: 'direct', label: t('Direct') },
@@ -95,7 +96,7 @@ function TrafficSources() {
 
   const chartOptions: ApexOptions = {
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       width: [0, 5]
     },
     theme: {
@@ -111,7 +112,7 @@ function TrafficSources() {
       hover: {
         sizeOffset: 2
       },
-      shape: 'circle',
+      shape: 'square',
       size: 6,
       strokeWidth: 3,
       strokeOpacity: 1,
@@ -270,12 +271,12 @@ function TrafficSources() {
             <Typography
               align="center"
               variant="h4"
-              fontWeight="normal"
-              color="text.secondary"
+              gutterBottom
               sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary',
                 mt: 3
               }}
-              gutterBottom
             >
               There are no charts generated for <b>Direct</b> traffic sources!
             </Typography>
@@ -308,12 +309,12 @@ function TrafficSources() {
             <Typography
               align="center"
               variant="h4"
-              fontWeight="normal"
-              color="text.secondary"
+              gutterBottom
               sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary',
                 mt: 3
               }}
-              gutterBottom
             >
               There are no charts generated for <b>Organic</b> traffic sources!
             </Typography>
@@ -338,12 +339,12 @@ function TrafficSources() {
             <Typography
               align="center"
               variant="h4"
-              fontWeight="normal"
-              color="text.secondary"
+              gutterBottom
               sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary',
                 mt: 3
               }}
-              gutterBottom
             >
               There are no charts generated for <b>Social</b> traffic sources!
             </Typography>
@@ -361,14 +362,20 @@ function TrafficSources() {
       <Divider />
       <CardActionsWrapper>
         <Box>
-          <Grid container alignItems="center">
+          <Grid
+            container
+            sx={{
+              alignItems: 'center'
+            }}
+          >
             <Grid
-              xs={12}
-              sm={6}
-              md={4}
-              item
               sx={{
                 position: 'relative'
+              }}
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 4
               }}
             >
               <Box
@@ -391,7 +398,9 @@ function TrafficSources() {
                   <Typography
                     align="center"
                     variant="body1"
-                    color="text.secondary"
+                    sx={{
+                      color: 'text.secondary'
+                    }}
                   >
                     {t('Users')}
                   </Typography>
@@ -400,12 +409,13 @@ function TrafficSources() {
               <Divider />
             </Grid>
             <Grid
-              xs={12}
-              sm={6}
-              md={4}
-              item
               sx={{
                 position: 'relative'
+              }}
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 4
               }}
             >
               <Box
@@ -428,7 +438,9 @@ function TrafficSources() {
                   <Typography
                     align="center"
                     variant="body1"
-                    color="text.secondary"
+                    sx={{
+                      color: 'text.secondary'
+                    }}
                   >
                     {t('Sessions')}
                   </Typography>
@@ -437,12 +449,13 @@ function TrafficSources() {
               <Divider />
             </Grid>
             <Grid
-              xs={12}
-              sm={6}
-              md={4}
-              item
               sx={{
                 position: 'relative'
+              }}
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 4
               }}
             >
               <Box
@@ -465,7 +478,9 @@ function TrafficSources() {
                   <Typography
                     align="center"
                     variant="body1"
-                    color="text.secondary"
+                    sx={{
+                      color: 'text.secondary'
+                    }}
                   >
                     {t('pages/session')}
                   </Typography>
@@ -474,12 +489,13 @@ function TrafficSources() {
               <Divider />
             </Grid>
             <Grid
-              xs={12}
-              sm={6}
-              md={4}
-              item
               sx={{
                 position: 'relative'
+              }}
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 4
               }}
             >
               <Box
@@ -502,7 +518,9 @@ function TrafficSources() {
                   <Typography
                     align="center"
                     variant="body1"
-                    color="text.secondary"
+                    sx={{
+                      color: 'text.secondary'
+                    }}
                   >
                     {t('Avg. Session Duration')}
                   </Typography>
@@ -511,12 +529,13 @@ function TrafficSources() {
               <Divider />
             </Grid>
             <Grid
-              xs={12}
-              sm={6}
-              md={4}
-              item
               sx={{
                 position: 'relative'
+              }}
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 4
               }}
             >
               <Box
@@ -539,7 +558,9 @@ function TrafficSources() {
                   <Typography
                     align="center"
                     variant="body1"
-                    color="text.secondary"
+                    sx={{
+                      color: 'text.secondary'
+                    }}
                   >
                     {t('% New Sessions')}
                   </Typography>
@@ -548,12 +569,13 @@ function TrafficSources() {
               <Divider />
             </Grid>
             <Grid
-              xs={12}
-              sm={6}
-              md={4}
-              item
               sx={{
                 position: 'relative'
+              }}
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 4
               }}
             >
               <Box
@@ -576,7 +598,9 @@ function TrafficSources() {
                   <Typography
                     align="center"
                     variant="body1"
-                    color="text.secondary"
+                    sx={{
+                      color: 'text.secondary'
+                    }}
                   >
                     {t('Bounce Rate')}
                   </Typography>

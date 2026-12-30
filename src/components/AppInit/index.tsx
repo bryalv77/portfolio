@@ -6,6 +6,9 @@ function AppInit() {
   return (
     <Box
       sx={{
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
         position: 'fixed',
         left: 0,
         top: 0,
@@ -14,9 +17,6 @@ function AppInit() {
         width: '100%',
         height: '100%'
       }}
-      display="flex"
-      alignItems="center"
-      justifyContent="center"
     >
       <Logo />
     </Box>

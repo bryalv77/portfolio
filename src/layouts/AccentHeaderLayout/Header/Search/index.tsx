@@ -116,7 +116,6 @@ const SearchInputWrapperButton = styled(Button)(
 const BtnControl = styled(Box)(
   ({ theme }) => `
   font-weight: bold;
-  text-transform: uppercase;
   font-size: 11px !important;
   background: ${alpha(theme.colors.alpha.white[100], 0.8)};
   color: ${theme.colors.alpha.black[100]};
@@ -219,17 +218,28 @@ function HeaderSearch() {
 
       <DialogWrapper
         open={open}
-        TransitionComponent={Transition}
         keepMounted
         maxWidth="sm"
         fullWidth
         scroll="paper"
         onClose={handleClose}
+        slots={{ transition: Transition }}
       >
         <Box>
           <form onSubmit={submitSearch}>
-            <Box display="flex" alignItems="center">
-              <Box flexGrow={1} display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
+              <Box
+                sx={{
+                  flexGrow: 1,
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <SearchTwoToneIcon
                   sx={{
                     ml: 2,
@@ -255,8 +265,10 @@ function HeaderSearch() {
               >
                 <Typography
                   variant="body2"
-                  color="text.secondary"
-                  fontWeight="bold"
+                  sx={{
+                    color: 'text.secondary',
+                    fontWeight: 'bold'
+                  }}
                 >
                   esc
                 </Typography>
@@ -314,7 +326,13 @@ function HeaderSearch() {
               >
                 <Scrollbar>
                   {Object.keys(searchTerms).map((type, index) => (
-                    <Box px={2} py={1} key={index}>
+                    <Box
+                      key={index}
+                      sx={{
+                        px: 2,
+                        py: 1
+                      }}
+                    >
                       <Typography
                         sx={{
                           py: 1
@@ -326,7 +344,12 @@ function HeaderSearch() {
                       {searchTerms[type].map((result) => (
                         <Fragment key={result.title}>
                           <ListButton>
-                            <Box display="flex" alignItems="flex-start">
+                            <Box
+                              sx={{
+                                display: 'flex',
+                                alignItems: 'flex-start'
+                              }}
+                            >
                               <RestoreTwoToneIcon
                                 sx={{
                                   mr: 1
@@ -350,7 +373,12 @@ function HeaderSearch() {
                 }}
               >
                 <Scrollbar>
-                  <Box pb={2} px={2}>
+                  <Box
+                    sx={{
+                      pb: 2,
+                      px: 2
+                    }}
+                  >
                     <Typography
                       sx={{
                         pb: 0.5
@@ -360,7 +388,12 @@ function HeaderSearch() {
                       {t('Recent searches')}
                     </Typography>
                     <ListButton>
-                      <Box display="flex" alignItems="center">
+                      <Box
+                        sx={{
+                          display: 'flex',
+                          alignItems: 'center'
+                        }}
+                      >
                         <RestoreTwoToneIcon
                           sx={{
                             mr: 1
@@ -391,7 +424,12 @@ function HeaderSearch() {
                       </Box>
                     </ListButton>
                     <ListButton>
-                      <Box display="flex" alignItems="center">
+                      <Box
+                        sx={{
+                          display: 'flex',
+                          alignItems: 'center'
+                        }}
+                      >
                         <RestoreTwoToneIcon
                           sx={{
                             mr: 1
@@ -431,7 +469,12 @@ function HeaderSearch() {
                       {t('Saved searches')}
                     </Typography>
                     <ListButton>
-                      <Box display="flex" alignItems="center">
+                      <Box
+                        sx={{
+                          display: 'flex',
+                          alignItems: 'center'
+                        }}
+                      >
                         <StarTwoToneIcon
                           sx={{
                             mr: 1
@@ -460,14 +503,25 @@ function HeaderSearch() {
                     <Typography variant="h5">
                       {t('Popular searches')}
                     </Typography>
-                    <Box p={4}>
+                    <Box
+                      sx={{
+                        p: 4
+                      }}
+                    >
                       <Grid container spacing={3}>
-                        <Grid item xs={12} sm={6}>
+                        <Grid
+                          size={{
+                            xs: 12,
+                            sm: 6
+                          }}
+                        >
                           <Box
-                            display="flex"
-                            mb={1}
-                            fontSize={13}
-                            alignItems="center"
+                            sx={{
+                              display: 'flex',
+                              mb: 1,
+                              fontSize: 13,
+                              alignItems: 'center'
+                            }}
                           >
                             <DashboardTwoToneIcon
                               sx={{
@@ -486,7 +540,11 @@ function HeaderSearch() {
                               }}
                               disableGutters
                             >
-                              <Link href="#" color="primary" fontSize={13}>
+                              <Link
+                                href="#"
+                                color="primary"
+                                sx={{ fontSize: 13 }}
+                              >
                                 {t('Tasks for today')}
                               </Link>
                             </ListItem>
@@ -497,7 +555,11 @@ function HeaderSearch() {
                               }}
                               disableGutters
                             >
-                              <Link href="#" color="primary" fontSize={13}>
+                              <Link
+                                href="#"
+                                color="primary"
+                                sx={{ fontSize: 13 }}
+                              >
                                 {t('Statistics dashboard')}
                               </Link>
                             </ListItem>
@@ -508,7 +570,11 @@ function HeaderSearch() {
                               }}
                               disableGutters
                             >
-                              <Link href="#" color="primary" fontSize={13}>
+                              <Link
+                                href="#"
+                                color="primary"
+                                sx={{ fontSize: 13 }}
+                              >
                                 {t('Monitoring admin')}
                               </Link>
                             </ListItem>
@@ -519,18 +585,29 @@ function HeaderSearch() {
                               }}
                               disableGutters
                             >
-                              <Link href="#" color="primary" fontSize={13}>
+                              <Link
+                                href="#"
+                                color="primary"
+                                sx={{ fontSize: 13 }}
+                              >
                                 {t('Banking interface')}
                               </Link>
                             </ListItem>
                           </List>
                         </Grid>
-                        <Grid item xs={12} sm={6}>
+                        <Grid
+                          size={{
+                            xs: 12,
+                            sm: 6
+                          }}
+                        >
                           <Box
-                            display="flex"
-                            mb={1}
-                            fontSize={13}
-                            alignItems="center"
+                            sx={{
+                              display: 'flex',
+                              mb: 1,
+                              fontSize: 13,
+                              alignItems: 'center'
+                            }}
                           >
                             <AppSettingsAltTwoToneIcon
                               sx={{
@@ -549,7 +626,11 @@ function HeaderSearch() {
                               }}
                               disableGutters
                             >
-                              <Link href="#" color="primary" fontSize={13}>
+                              <Link
+                                href="#"
+                                color="primary"
+                                sx={{ fontSize: 13 }}
+                              >
                                 {t('Calendar')}
                               </Link>
                             </ListItem>
@@ -560,7 +641,11 @@ function HeaderSearch() {
                               }}
                               disableGutters
                             >
-                              <Link href="#" color="primary" fontSize={13}>
+                              <Link
+                                href="#"
+                                color="primary"
+                                sx={{ fontSize: 13 }}
+                              >
                                 {t('File manager')}
                               </Link>
                             </ListItem>
@@ -571,7 +656,11 @@ function HeaderSearch() {
                               }}
                               disableGutters
                             >
-                              <Link href="#" color="primary" fontSize={13}>
+                              <Link
+                                href="#"
+                                color="primary"
+                                sx={{ fontSize: 13 }}
+                              >
                                 {t('Products list')}
                               </Link>
                             </ListItem>
@@ -582,7 +671,11 @@ function HeaderSearch() {
                               }}
                               disableGutters
                             >
-                              <Link href="#" color="primary" fontSize={13}>
+                              <Link
+                                href="#"
+                                color="primary"
+                                sx={{ fontSize: 13 }}
+                              >
                                 {t('Recent orders')}
                               </Link>
                             </ListItem>

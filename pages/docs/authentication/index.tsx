@@ -71,18 +71,26 @@ function HeaderUserbox() {
   return (
     <>
       <Head>
-        <title>Authentication - Tokyo White NextJS Typescript Admin Dashboard</title>
+        <title>
+          Authentication - Tokyo White NextJS Typescript Admin Dashboard
+        </title>
       </Head>
       <Container maxWidth={false}>
         <Grid container spacing={4}>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <PageHeader heading="Authentication" subheading="" />
           </Grid>
-          <Grid item xs={12}>
-            <Typography paragraph>
-              Tokyo White NextJS Typescript Admin Dashboard includes four separate
-              authentication methods, that are basic examples to give you a
-              starting point. The included auth methotds are:{' '}
+          <Grid size={12}>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
+              Tokyo White NextJS Typescript Admin Dashboard includes four
+              separate authentication methods, that are basic examples to give
+              you a starting point. The included auth methotds are:{' '}
               <b>JWT Web Tokens</b>, <b>Firebase</b>, <b>Auth0</b> and{' '}
               <b>AWS Amplify</b>
             </Typography>
@@ -95,13 +103,25 @@ function HeaderUserbox() {
             >
               Switching between auth methods
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Switching to a different auth method is easy. You just have to
               change an import to point to your designed auth method. By
-              default, Tokyo White NextJS Typescript Admin Dashboard comes with JWT
-              Web Tokens enabled.
+              default, Tokyo White NextJS Typescript Admin Dashboard comes with
+              JWT Web Tokens enabled.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               To switch to a different auth method you need to open{' '}
               <code>\src\hooks\useAuth.ts</code> and import the{' '}
               <code>AuthContext</code> from a different provider, like in the
@@ -116,7 +136,13 @@ function HeaderUserbox() {
               {switchAuth}
             </Prism>
             <br />
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Based on the auth method chosen above, you need to also modify{' '}
               <code>src\_app.tsx</code> to point to the new auth method. You
               need to import the chosen auth provider just like in the example
@@ -139,7 +165,13 @@ function HeaderUserbox() {
             >
               Retrieving user data &amp; auth actions
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Inspect the following file to see how you can retrieve user data
               based on auth method:{' '}
               <code>
@@ -147,7 +179,13 @@ function HeaderUserbox() {
               </code>
               .
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               We extracted, in the example below, only the auth related part
               from the Userbox\index.tsx file:
             </Typography>
@@ -168,14 +206,26 @@ function HeaderUserbox() {
             >
               Firebase
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Firebase Authentication aims to make building secure
               authentication systems easy, while improving the sign-in and
               onboarding experience for end users. It provides an end-to-end
               identity solution, supporting email and password accounts, phone
               auth, and Google, Twitter, Facebook, and GitHub login, and more.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               In order to use the Firebase auth method you will need a Firebase
               account and configuration. You can edit the configuration inside{' '}
               <code>src\config.ts</code> which pulls it's variables from{' '}
@@ -193,13 +243,25 @@ function HeaderUserbox() {
             >
               AWS Amplify
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               AWS Amplify is a set of purpose-built tools and services that
               helps front-end web and mobile developers build full-stack
               applications on AWS faster, with the flexibility to leverage the
               breadth of AWS services to further customize an app.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               In order to use the Amplify auth method you will need a Amplify
               account and configuration. You can edit the configuration inside{' '}
               <code>src\config.ts</code> which pulls it's variables from{' '}
@@ -217,11 +279,23 @@ function HeaderUserbox() {
             >
               Auth0
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Auth0 is an easy to implement, adaptable authentication and
               authorization platform.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               In order to use the Auth0 auth method you will need a Auth0
               account and configuration. You can edit the configuration inside{' '}
               <code>src\config.ts</code> which pulls it's variables from{' '}
@@ -238,12 +312,24 @@ function HeaderUserbox() {
             >
               JWT Web Tokens
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               JSON Web Tokens are an open, industry standard RFC 7519 method for
               representing claims securely between two parties. JWT.IO allows
               you to decode, verify and generate JWT.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Please note that you will need to integrate a backend service in
               order to use these auth methods in a live production application,
               as encoding/decoding the auth tokens needs to happen on server

@@ -52,8 +52,8 @@ const SidebarMenuItem: FC<SidebarMenuItemProps> = ({
   icon: Icon,
   badge,
   badgeTooltip,
-  open: openParent,
-  active,
+  open: openParent = false,
+  active = false,
   name,
   ...rest
 }) => {
@@ -99,30 +99,29 @@ const SidebarMenuItem: FC<SidebarMenuItemProps> = ({
 
   return (
     <ListItem component="div" key={name} {...rest}>
-      <NextLink href={link} passHref>
-        <Button
-          disableRipple
-          component="a"
-          className={clsx({ 'Mui-active': active })}
-          onClick={closeSidebar}
-          startIcon={Icon && <Icon />}
-        >
-          {t(name)}
-          {badgeTooltip ? (
-            <TooltipWrapper title={badgeTooltip} arrow placement="right">
-              {badge === '' ? (
-                <Badge color="primary" variant="dot" />
-              ) : (
-                <Badge badgeContent={badge} />
-              )}
-            </TooltipWrapper>
-          ) : badge === '' ? (
-            <Badge color="primary" variant="dot" />
-          ) : (
-            <Badge badgeContent={badge} />
-          )}
-        </Button>
-      </NextLink>
+      <Button
+        disableRipple
+        component={NextLink}
+        href={link}
+        className={clsx({ 'Mui-active': active })}
+        onClick={closeSidebar}
+        startIcon={Icon && <Icon />}
+      >
+        {t(name)}
+        {badgeTooltip ? (
+          <TooltipWrapper title={badgeTooltip} arrow placement="right">
+            {badge === '' ? (
+              <Badge color="primary" variant="dot" />
+            ) : (
+              <Badge badgeContent={badge} />
+            )}
+          </TooltipWrapper>
+        ) : badge === '' ? (
+          <Badge color="primary" variant="dot" />
+        ) : (
+          <Badge badgeContent={badge} />
+        )}
+      </Button>
     </ListItem>
   );
 };
@@ -136,11 +135,6 @@ SidebarMenuItem.propTypes = {
   badgeTooltip: PropTypes.string,
   open: PropTypes.bool,
   name: PropTypes.string.isRequired
-};
-
-SidebarMenuItem.defaultProps = {
-  open: false,
-  active: false
 };
 
 export default SidebarMenuItem;

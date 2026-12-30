@@ -24,26 +24,38 @@ function DashboardLearningContent() {
       </PageTitleWrapper>
 
       <Grid
-        sx={{ px: 4 }}
         container
         direction="row"
-        justifyContent="center"
-        alignItems="stretch"
         spacing={3}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch',
+          px: 4
+        }}
       >
-        <Grid item xs={12}>
+        <Grid size={12}>
           <TimeSpent />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <TopTrainers />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <Leaderboard />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <UpcomingConferences />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <RecentCourses />
         </Grid>
       </Grid>

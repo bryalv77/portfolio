@@ -1,4 +1,5 @@
-import { ChangeEvent, useState } from 'react';
+import { useUrlTab } from 'src/hooks/useUrlTab';
+import { ChangeEvent } from 'react';
 import {
   Card,
   CardContent,
@@ -59,7 +60,7 @@ function Activity() {
   const { t }: { t: any } = useTranslation();
   const theme = useTheme();
 
-  const [currentTab, setCurrentTab] = useState<string>('daily');
+  const [currentTab, setCurrentTab] = useUrlTab('daily');
 
   const tabs = [
     { value: 'daily', label: t('Daily') },
@@ -79,7 +80,7 @@ function Activity() {
       }
     },
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       width: [3, 3],
       dashArray: [0, 5],
       colors: [theme.colors.error.main, theme.colors.primary.main]
@@ -94,8 +95,8 @@ function Activity() {
       hover: {
         sizeOffset: 1
       },
-      shape: 'circle',
-      size: 5,
+      shape: 'square',
+      size: 0,
       strokeWidth: 2,
       strokeOpacity: 1,
       strokeColors: theme.colors.alpha.white[100],
@@ -182,8 +183,10 @@ function Activity() {
             <Typography
               variant="body2"
               component="span"
-              fontWeight="bold"
-              color="text.secondary"
+              sx={{
+                fontWeight: 'bold',
+                color: 'text.secondary'
+              }}
             >
               ({t('burned calories')})
             </Typography>
@@ -206,7 +209,11 @@ function Activity() {
         </Tabs>
       </TabsContainerWrapper>
       <Divider />
-      <Box p={2}>
+      <Box
+        sx={{
+          p: 2
+        }}
+      >
         {currentTab === 'daily' && (
           <>
             <Chart
@@ -217,8 +224,8 @@ function Activity() {
             />
             <Divider />
             <Box
-              mt={2}
               sx={{
+                mt: 2,
                 textAlign: 'center'
               }}
             >
@@ -251,11 +258,11 @@ function Activity() {
             <Typography
               variant="h4"
               sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary',
                 pt: 1,
                 pb: 3
               }}
-              fontWeight="normal"
-              color="text.secondary"
             >
               {t('There is not enough data to generate the weekly report, yet')}
               !
@@ -290,11 +297,11 @@ function Activity() {
             <Typography
               variant="h4"
               sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary',
                 pt: 1,
                 pb: 3
               }}
-              fontWeight="normal"
-              color="text.secondary"
             >
               {t('Share the share health data, in app settings')}!
             </Typography>

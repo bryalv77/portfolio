@@ -32,7 +32,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
     background: ${theme.palette.success.main};
     color: ${theme.palette.success.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -77,7 +76,7 @@ const CardContentWrapper = styled(Box)(
     padding: ${theme.spacing(3)};
     display: flex;
     align-items: flex-end;
-    background: linear-gradient(180deg, rgba(7,9,25,0.1) 0%, rgba(7,9,25,0.1) 40%, rgba(7,9,25,0.85) 100%);
+    background: rgba(7, 9, 25, 0.65);
   `
 );
 
@@ -87,7 +86,12 @@ function Block3() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card>
           <CardActionAreaWrapper>
             <CardMedia
@@ -108,11 +112,11 @@ function Block3() {
             </CardActions>
             <CardContentWrapper>
               <Typography
-                lineHeight={1.5}
+                variant="h2"
                 sx={{
+                  lineHeight: 1.5,
                   color: `${theme.colors.alpha.trueWhite[100]}`
                 }}
-                variant="h2"
               >
                 {t('The Ultimate UI Design System at your fingertips!')}
               </Typography>
@@ -125,11 +129,18 @@ function Block3() {
             }}
           >
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Avatar
                   sx={{
                     width: 44,
@@ -138,7 +149,11 @@ function Block3() {
                   src="/static/images/avatars/3.jpg"
                 />
 
-                <Box ml={1.5}>
+                <Box
+                  sx={{
+                    ml: 1.5
+                  }}
+                >
                   <Link href="#" variant="h4" gutterBottom>
                     Shanelle Wynn
                   </Link>
@@ -166,14 +181,14 @@ function Block3() {
             </Box>
             <Typography
               variant="h3"
-              color="text.secondary"
-              fontWeight="normal"
               sx={{
+                color: 'text.secondary',
+                fontWeight: 'normal',
                 py: 2
               }}
             >
               {t(
-                'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+                'Sample card content.'
               )}
               .
             </Typography>
@@ -196,7 +211,12 @@ function Block3() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             p: 3
@@ -227,14 +247,14 @@ function Block3() {
                 {t('Updated')}
               </LabelWrapper>
             </CardActions>
-            <CardContentWrapper justifyContent="center">
+            <CardContentWrapper sx={{ justifyContent: 'center' }}>
               <Typography
-                lineHeight={1.5}
-                textAlign="center"
+                variant="h2"
                 sx={{
+                  lineHeight: 1.5,
+                  textAlign: 'center',
                   color: `${theme.colors.alpha.trueWhite[100]}`
                 }}
-                variant="h2"
               >
                 {t('The Ultimate UI Design System at your fingertips!')}
               </Typography>
@@ -247,10 +267,12 @@ function Block3() {
             }}
           >
             <Box
-              display="flex"
-              alignItems="center"
-              flexDirection="column"
-              justifyContent="center"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                flexDirection: 'column',
+                justifyContent: 'center'
+              }}
             >
               <Avatar
                 sx={{
@@ -268,17 +290,17 @@ function Block3() {
               </Typography>
             </Box>
             <Typography
-              textAlign="center"
-              lineHeight="1.5"
               variant="h4"
-              color="text.primary"
-              fontWeight="normal"
               sx={{
+                textAlign: 'center',
+                lineHeight: '1.5',
+                color: 'text.primary',
+                fontWeight: 'normal',
                 py: 3
               }}
             >
               {t(
-                'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+                'Sample card content.'
               )}
               .
             </Typography>

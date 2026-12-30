@@ -17,38 +17,34 @@ const themeColors = {
 
 const colors = {
   gradients: {
-    blue1: 'linear-gradient(135deg, #6B73FF 0%, #000DFF 100%)',
-    blue2: 'linear-gradient(135deg, #ABDCFF 0%, #0396FF 100%)',
-    blue3: 'linear-gradient(127.55deg, #141E30 3.73%, #243B55 92.26%)',
-    blue4: 'linear-gradient(-20deg, #2b5876 0%, #4e4376 100%)',
-    blue5: 'linear-gradient(135deg, #97ABFF 10%, #123597 100%)',
-    orange1: 'linear-gradient(135deg, #FCCF31 0%, #F55555 100%)',
-    orange2: 'linear-gradient(135deg, #FFD3A5 0%, #FD6585 100%)',
-    orange3: 'linear-gradient(120deg, #f6d365 0%, #fda085 100%)',
-    purple1: 'linear-gradient(135deg, #43CBFF 0%, #9708CC 100%)',
-    purple3: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-    pink1: 'linear-gradient(135deg, #F6CEEC 0%, #D939CD 100%)',
-    pink2: 'linear-gradient(135deg, #F761A1 0%, #8C1BAB 100%)',
-    green1: 'linear-gradient(135deg, #FFF720 0%, #3CD500 100%)',
-    green2: 'linear-gradient(to bottom, #00b09b, #96c93d)',
-    black1: 'linear-gradient(100.66deg, #434343 6.56%, #000000 93.57%)',
-    black2: 'linear-gradient(60deg, #29323c 0%, #485563 100%)'
+    blue1: '#5569ff',
+    blue2: '#2f80ed',
+    blue3: '#1f2a44',
+    blue4: '#2b5876',
+    blue5: '#3d5afe',
+    orange1: '#ffa319',
+    orange2: '#f2994a',
+    orange3: '#f2a33a',
+    purple1: '#6b4eff',
+    purple3: '#5b3cc4',
+    pink1: '#d939cd',
+    pink2: '#c2185b',
+    green1: '#57ca22',
+    green2: '#2e9e5b',
+    black1: '#29323c',
+    black2: '#3b4a59'
   },
   shadows: {
-    success:
-      '0px 1px 4px rgba(68, 214, 0, 0.25), 0px 3px 12px 2px rgba(68, 214, 0, 0.35)',
-    error:
-      '0px 1px 4px rgba(255, 25, 67, 0.25), 0px 3px 12px 2px rgba(255, 25, 67, 0.35)',
-    info: '0px 1px 4px rgba(51, 194, 255, 0.25), 0px 3px 12px 2px rgba(51, 194, 255, 0.35)',
-    primary:
-      '0px 1px 4px rgba(28, 52, 140, 0.25), 0px 3px 12px 2px rgba(28, 52, 140, 0.35)',
-    warning:
-      '0px 1px 4px rgba(255, 163, 25, 0.25), 0px 3px 12px 2px rgba(255, 163, 25, 0.35)',
+    success: '0px 1px 4px rgba(0, 0, 0, 0.12)',
+    error: '0px 1px 4px rgba(0, 0, 0, 0.12)',
+    info: '0px 1px 4px rgba(0, 0, 0, 0.12)',
+    primary: '0px 1px 4px rgba(0, 0, 0, 0.12)',
+    warning: '0px 1px 4px rgba(0, 0, 0, 0.12)',
     card: '0px 9px 16px rgba(159, 162, 191, .18), 0px 2px 2px rgba(159, 162, 191, 0.32)',
     cardSm:
       '0px 2px 3px rgba(159, 162, 191, .18), 0px 1px 1px rgba(159, 162, 191, 0.32)',
     cardLg:
-      '0 5rem 14rem 0 rgb(255 255 255 / 30%), 0 0.8rem 2.3rem rgb(0 0 0 / 60%), 0 0.2rem 0.3rem rgb(0 0 0 / 45%)'
+      '0px 4px 12px rgba(0, 0, 0, 0.12)'
   },
   layout: {
     general: {
@@ -325,6 +321,19 @@ export const GreyGooseTheme = createTheme({
     }
   },
   components: {
+    MuiGrid: {
+      styleOverrides: {
+        root: {
+          variants: [
+            {
+              // :where keeps this weaker than the width set by `size`
+              props: { container: true },
+              style: { ':where(&)': { width: '100%' } }
+            }
+          ]
+        }
+      }
+    },
     MuiBackdrop: {
       styleOverrides: {
         root: {
@@ -446,11 +455,16 @@ export const GreyGooseTheme = createTheme({
     },
     MuiSelect: {
       styleOverrides: {
-        iconOutlined: {
-          color: colors.alpha.black[50]
-        },
         icon: {
-          top: 'calc(50% - 14px)'
+          top: 'calc(50% - 14px)',
+          variants: [
+            {
+              props: { variant: 'outlined' },
+              style: {
+                color: colors.alpha.black[50]
+              }
+            }
+          ]
         }
       }
     },
@@ -573,18 +587,23 @@ export const GreyGooseTheme = createTheme({
         page: {
           fontSize: 13,
           fontWeight: 'bold',
-          transition: 'all .2s'
-        },
-        textPrimary: {
-          '&.Mui-selected': {
-            boxShadow: colors.shadows.primary
-          },
-          '&.MuiButtonBase-root:hover': {
-            background: colors.alpha.black[5]
-          },
-          '&.Mui-selected.MuiButtonBase-root:hover': {
-            background: colors.primary.main
-          }
+          transition: 'all .2s',
+          variants: [
+            {
+              props: { variant: 'text', color: 'primary' },
+              style: {
+                '&.Mui-selected': {
+                  boxShadow: colors.shadows.primary
+                },
+                '&.MuiButtonBase-root:hover': {
+                  background: colors.alpha.black[5]
+                },
+                '&.Mui-selected.MuiButtonBase-root:hover': {
+                  background: colors.primary.main
+                }
+              }
+            }
+          ]
         }
       }
     },
@@ -599,44 +618,57 @@ export const GreyGooseTheme = createTheme({
           paddingLeft: 16,
           paddingRight: 16,
 
+          // MUI 9 icon wrappers would otherwise make icon buttons taller
+          '.MuiButton-icon': {
+            lineHeight: 1
+          },
+
           '.MuiSvgIcon-root': {
             transition: 'all .2s'
-          }
+          },
+          variants: [
+            {
+              props: { variant: 'contained', color: 'secondary' },
+              style: {
+                backgroundColor: colors.secondary.main,
+                color: colors.alpha.white[100],
+                border: '1px solid ' + colors.alpha.black[30]
+              }
+            },
+            {
+              props: { variant: 'outlined', color: 'secondary' },
+              style: {
+                backgroundColor: colors.alpha.white[100],
+
+                '&:hover, &.MuiSelected': {
+                  backgroundColor: colors.alpha.black[5],
+                  color: colors.alpha.black[100]
+                }
+              }
+            }
+          ]
         },
         endIcon: {
           marginRight: -8
         },
-        containedSecondary: {
-          backgroundColor: colors.secondary.main,
-          color: colors.alpha.white[100],
-          border: '1px solid ' + colors.alpha.black[30]
-        },
-        outlinedSecondary: {
-          backgroundColor: colors.alpha.white[100],
-
-          '&:hover, &.MuiSelected': {
-            backgroundColor: colors.alpha.black[5],
-            color: colors.alpha.black[100]
-          }
-        },
         sizeSmall: {
           padding: '6px 16px',
-          lineHeight: 1.5
+          lineHeight: 1.5,
+          variants: [
+            { props: { variant: 'text' }, style: { padding: '7px 12px' } }
+          ]
         },
         sizeMedium: {
-          padding: '8px 20px'
+          padding: '8px 20px',
+          variants: [
+            { props: { variant: 'text' }, style: { padding: '9px 16px' } }
+          ]
         },
         sizeLarge: {
-          padding: '11px 24px'
-        },
-        textSizeSmall: {
-          padding: '7px 12px'
-        },
-        textSizeMedium: {
-          padding: '9px 16px'
-        },
-        textSizeLarge: {
-          padding: '12px 16px'
+          padding: '11px 24px',
+          variants: [
+            { props: { variant: 'text' }, style: { padding: '12px 16px' } }
+          ]
         }
       }
     },
@@ -692,6 +724,14 @@ export const GreyGooseTheme = createTheme({
     MuiListItemButton: {
       styleOverrides: {
         root: {
+          '&.MuiButtonBase-root': {
+            color: colors.secondary.main,
+
+            '&:hover, &:active, &.active, &.Mui-selected': {
+              color: colors.alpha.black[100],
+              background: lighten(colors.primary.lighter, 0.5)
+            }
+          },
           '& .MuiTouchRipple-root': {
             opacity: 0.3
           }
@@ -728,7 +768,6 @@ export const GreyGooseTheme = createTheme({
           lineHeight: '24px',
           marginTop: -12,
           color: 'inherit',
-          textTransform: 'uppercase'
         }
       }
     },
@@ -786,7 +825,7 @@ export const GreyGooseTheme = createTheme({
         root: {
           padding: 0,
 
-          '& .MuiListItem-button': {
+          '& .MuiListItemButton-root': {
             transition: 'all .2s',
 
             '& > .MuiSvgIcon-root': {
@@ -797,7 +836,7 @@ export const GreyGooseTheme = createTheme({
               opacity: 0.2
             }
           },
-          '& .MuiListItem-root.MuiButtonBase-root.Mui-selected': {
+          '& .MuiListItemButton-root.Mui-selected': {
             backgroundColor: alpha(colors.primary.lighter, 0.4)
           },
           '& .MuiMenuItem-root.MuiButtonBase-root:active': {
@@ -810,7 +849,7 @@ export const GreyGooseTheme = createTheme({
         padding: {
           padding: '12px',
 
-          '& .MuiListItem-button': {
+          '& .MuiListItemButton-root': {
             borderRadius: 6,
             margin: '1px 0'
           }
@@ -905,20 +944,6 @@ export const GreyGooseTheme = createTheme({
         }
       }
     },
-    MuiListItem: {
-      styleOverrides: {
-        root: {
-          '&.MuiButtonBase-root': {
-            color: colors.secondary.main,
-
-            '&:hover, &:active, &.active, &.Mui-selected': {
-              color: colors.alpha.black[100],
-              background: lighten(colors.primary.lighter, 0.5)
-            }
-          }
-        }
-      }
-    },
     MuiAutocomplete: {
       styleOverrides: {
         tag: {
@@ -993,7 +1018,6 @@ export const GreyGooseTheme = createTheme({
           fontSize: 14
         },
         head: {
-          textTransform: 'uppercase',
           fontSize: 13,
           fontWeight: 'bold',
           color: colors.alpha.black[70]
@@ -1002,12 +1026,17 @@ export const GreyGooseTheme = createTheme({
     },
     MuiAlert: {
       styleOverrides: {
+        root: {
+          variants: [
+            {
+              props: { variant: 'standard', severity: 'info' },
+              style: { color: colors.info.main }
+            }
+          ]
+        },
         message: {
           lineHeight: 1.5,
           fontSize: 14
-        },
-        standardInfo: {
-          color: colors.info.main
         },
         action: {
           color: colors.alpha.black[70]
@@ -1154,10 +1183,6 @@ export const GreyGooseTheme = createTheme({
       styleOverrides: {
         gutterBottom: {
           marginBottom: 4
-        },
-        paragraph: {
-          fontSize: 17,
-          lineHeight: 1.7
         }
       }
     }
@@ -1204,7 +1229,6 @@ export const GreyGooseTheme = createTheme({
     },
     caption: {
       fontSize: 13,
-      textTransform: 'uppercase',
       color: colors.alpha.black[50]
     },
     subtitle1: {
@@ -1219,7 +1243,6 @@ export const GreyGooseTheme = createTheme({
     overline: {
       fontSize: 13,
       fontWeight: 700,
-      textTransform: 'uppercase'
     }
   },
   shadows: [

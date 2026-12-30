@@ -11,8 +11,13 @@ function PageHeader() {
   };
 
   return (
-    <Grid container alignItems="center">
-      <Grid item>
+    <Grid
+      container
+      sx={{
+        alignItems: 'center'
+      }}
+    >
+      <Grid>
         <Avatar
           sx={{
             mr: 2,
@@ -24,12 +29,9 @@ function PageHeader() {
           src={user.avatar}
         />
       </Grid>
-      <Grid item>
+      <Grid>
         <Typography variant="h3" component="h3" gutterBottom>
           {t('Welcome')}, {user.name}!
-        </Typography>
-        <Typography variant="subtitle2">
-          {t('Today is a good day to start trading crypto assets!')}
         </Typography>
       </Grid>
     </Grid>

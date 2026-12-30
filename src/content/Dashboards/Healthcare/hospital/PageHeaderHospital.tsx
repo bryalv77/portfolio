@@ -7,13 +7,16 @@ function PageHeader() {
   const { t }: { t: any } = useTranslation();
 
   return (
-    <Box display="flex" alignItems="center" justifyContent="space-between">
+    <Box
+      sx={{
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'space-between'
+      }}
+    >
       <Box>
         <Typography variant="h3" component="h3" gutterBottom>
           {t('Hospital Administration')}
-        </Typography>
-        <Typography variant="subtitle2">
-          {t("This is your hospital's overview status page")}
         </Typography>
       </Box>
       <Box>

@@ -27,7 +27,7 @@ function Block5() {
     },
     colors: [theme.colors.warning.main],
     markers: {
-      size: 0
+      size: 4
     },
     grid: {
       padding: {
@@ -86,7 +86,7 @@ function Block5() {
     },
     colors: [theme.colors.error.main],
     markers: {
-      size: 0
+      size: 4
     },
     grid: {
       padding: {
@@ -142,7 +142,7 @@ function Block5() {
     },
     colors: [theme.colors.success.main],
     markers: {
-      size: 0
+      size: 4
     },
     grid: {
       padding: {
@@ -198,7 +198,7 @@ function Block5() {
     },
     colors: [theme.colors.info.main],
     markers: {
-      size: 0
+      size: 4
     },
     grid: {
       padding: {
@@ -237,7 +237,12 @@ function Block5() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             display: 'flex',
@@ -271,7 +276,13 @@ function Block5() {
             </Typography>
             <Typography variant="h3">$8,583</Typography>
           </Box>
-          <Box ml={2} flexGrow={1}>
+          <Box
+            sx={{
+              ml: 2,
+              flexGrow: 1,
+              minWidth: 0
+            }}
+          >
             <Chart
               options={chart1Options}
               series={chart1Data}
@@ -281,7 +292,12 @@ function Block5() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             display: 'flex',
@@ -315,7 +331,13 @@ function Block5() {
             </Typography>
             <Typography variant="h3">$2,19</Typography>
           </Box>
-          <Box ml={2} flexGrow={1}>
+          <Box
+            sx={{
+              ml: 2,
+              flexGrow: 1,
+              minWidth: 0
+            }}
+          >
             <Chart
               options={chart2Options}
               series={chart2Data}
@@ -325,7 +347,12 @@ function Block5() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             display: 'flex',
@@ -359,7 +386,13 @@ function Block5() {
             </Typography>
             <Typography variant="h3">$4,635</Typography>
           </Box>
-          <Box ml={2} flexGrow={1}>
+          <Box
+            sx={{
+              ml: 2,
+              flexGrow: 1,
+              minWidth: 0
+            }}
+          >
             <Chart
               options={chart3Options}
               series={chart3Data}
@@ -369,7 +402,12 @@ function Block5() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             display: 'flex',
@@ -403,7 +441,13 @@ function Block5() {
             </Typography>
             <Typography variant="h3">$1,23</Typography>
           </Box>
-          <Box ml={2} flexGrow={1}>
+          <Box
+            sx={{
+              ml: 2,
+              flexGrow: 1,
+              minWidth: 0
+            }}
+          >
             <Chart
               options={chart4Options}
               series={chart4Data}

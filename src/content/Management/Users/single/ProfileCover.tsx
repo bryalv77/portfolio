@@ -89,7 +89,12 @@ const ProfileCover: FC<ProfileCoverProps> = ({ user }) => {
 
   return (
     <>
-      <Box display="flex" mb={3}>
+      <Box
+        sx={{
+          display: 'flex',
+          mb: 3
+        }}
+      >
         <Tooltip arrow placement="top" title={t('Go back')}>
           <IconButton
             href="/management/users"
@@ -142,24 +147,32 @@ const ProfileCover: FC<ProfileCoverProps> = ({ user }) => {
           </label>
         </ButtonUploadWrapper>
       </AvatarWrapper>
-      <Box py={2} pl={2} mb={3}>
+      <Box
+        sx={{
+          py: 2,
+          pl: 2,
+          mb: 3
+        }}
+      >
         <Typography gutterBottom variant="h4">
           {user.name}
         </Typography>
         <Typography variant="subtitle2">{user.description}</Typography>
         <Typography
+          variant="subtitle2"
           sx={{
+            color: 'text.primary',
             py: 2
           }}
-          variant="subtitle2"
-          color="text.primary"
         >
           {user.jobtitle} | {user.location} | {user.followers} {t('followers')}
         </Typography>
         <Box
-          display={{ xs: 'block', md: 'flex' }}
-          alignItems="center"
-          justifyContent="space-between"
+          sx={{
+            display: { xs: 'block', md: 'flex' },
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
         >
           <Box>
             <Button size="small" variant="contained">

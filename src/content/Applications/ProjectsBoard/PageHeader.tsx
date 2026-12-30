@@ -6,16 +6,19 @@ function PageHeader() {
   const { t }: { t: any } = useTranslation();
 
   return (
-    <Grid container justifyContent="space-between" alignItems="center">
-      <Grid item>
+    <Grid
+      container
+      sx={{
+        justifyContent: 'space-between',
+        alignItems: 'center'
+      }}
+    >
+      <Grid>
         <Typography variant="h3" component="h3" gutterBottom>
           {t('Projects Board')}
         </Typography>
-        <Typography variant="subtitle2">
-          {t('This is your Kanban style projects board')}
-        </Typography>
       </Grid>
-      <Grid item>
+      <Grid>
         <Button
           sx={{
             mt: { xs: 2, md: 0 }

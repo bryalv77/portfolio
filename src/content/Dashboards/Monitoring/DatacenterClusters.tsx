@@ -160,14 +160,19 @@ function DatacenterClusters() {
         {t('Datacenter Clusters')}
       </Typography>
       <Box
-        display={{ xs: 'block', md: 'flex' }}
-        alignItems="center"
-        justifyContent="space-between"
         sx={{
+          display: { xs: 'block', md: 'flex' },
+          alignItems: 'center',
+          justifyContent: 'space-between',
           pb: 3
         }}
       >
-        <Box display="flex" alignItems="center">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <Button
             sx={{
               mr: 1
@@ -216,14 +221,16 @@ function DatacenterClusters() {
           <TextfieldWrapper>
             <TextField
               size="small"
-              InputProps={{
-                startAdornment: (
-                  <InputAdornment position="start">
-                    <SearchTwoToneIcon />
-                  </InputAdornment>
-                )
-              }}
               placeholder={t('Search...')}
+              slotProps={{
+                input: {
+                  startAdornment: (
+                    <InputAdornment position="start">
+                      <SearchTwoToneIcon />
+                    </InputAdornment>
+                  )
+                }
+              }}
             />
           </TextfieldWrapper>
         </Box>
@@ -279,7 +286,14 @@ function DatacenterClusters() {
       </Box>
 
       <Grid container spacing={3}>
-        <Grid item xs={12} sm={6} md={5} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            md: 5,
+            lg: 4
+          }}
+        >
           <CardIndicatorWrapper>
             <Box
               className="MuiCard-indicator"
@@ -355,7 +369,14 @@ function DatacenterClusters() {
             </CardActionsWrapper>
           </CardIndicatorWrapper>
         </Grid>
-        <Grid item xs={12} sm={6} md={5} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            md: 5,
+            lg: 4
+          }}
+        >
           <CardIndicatorWrapper>
             <Box
               className="MuiCard-indicator"
@@ -431,7 +452,14 @@ function DatacenterClusters() {
             </CardActionsWrapper>
           </CardIndicatorWrapper>
         </Grid>
-        <Grid item xs={12} sm={12} md={2} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 12,
+            md: 2,
+            lg: 4
+          }}
+        >
           <Tooltip arrow title={t('Click to add a new cluster')}>
             <CardAddAction>
               <CardActionArea

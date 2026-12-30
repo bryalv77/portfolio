@@ -66,7 +66,12 @@ function Block2() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 2.5,
@@ -74,13 +79,21 @@ function Block2() {
           }}
         >
           <Box
-            mb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              mb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
-              <Typography color="text.primary" variant="h4" gutterBottom>
+              <Typography
+                variant="h4"
+                gutterBottom
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 {t('Deliveries')}
               </Typography>
               <Typography variant="subtitle2" noWrap>
@@ -98,12 +111,12 @@ function Block2() {
           </Box>
           <LinearProgressBlack variant="determinate" value={66.43} />
           <Box
-            display="flex"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
               mt: 0.6
             }}
-            alignItems="center"
-            justifyContent="space-between"
           >
             <Typography
               sx={{
@@ -124,7 +137,12 @@ function Block2() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 2.5,
@@ -132,13 +150,21 @@ function Block2() {
           }}
         >
           <Box
-            mb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              mb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
-              <Typography color="text.primary" variant="h4" gutterBottom>
+              <Typography
+                variant="h4"
+                gutterBottom
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 {t('Orders')}
               </Typography>
               <Typography variant="subtitle2" noWrap>
@@ -156,12 +182,12 @@ function Block2() {
           </Box>
           <LinearProgressInfo variant="determinate" value={44.32} />
           <Box
-            display="flex"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
               mt: 0.6
             }}
-            alignItems="center"
-            justifyContent="space-between"
           >
             <Typography
               sx={{
@@ -182,7 +208,12 @@ function Block2() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 2.5,
@@ -190,13 +221,21 @@ function Block2() {
           }}
         >
           <Box
-            mb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              mb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
-              <Typography color="text.primary" variant="h4" gutterBottom>
+              <Typography
+                variant="h4"
+                gutterBottom
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 {t('Customers')}
               </Typography>
               <Typography variant="subtitle2" noWrap>
@@ -214,12 +253,12 @@ function Block2() {
           </Box>
           <LinearProgressWarning variant="determinate" value={37.21} />
           <Box
-            display="flex"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
               mt: 0.6
             }}
-            alignItems="center"
-            justifyContent="space-between"
           >
             <Typography
               sx={{

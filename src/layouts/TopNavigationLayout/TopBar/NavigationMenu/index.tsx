@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useEffect } from 'react';
 import { Box, List, styled } from '@mui/material';
 import { useRouter } from 'next/router';
@@ -70,7 +71,6 @@ const SubMenuWrapper = styled(Box)(
               color: ${theme.colors.alpha.black[100]};
               font-size: ${theme.typography.pxToRem(11)};
               font-weight: bold;
-              text-transform: uppercase;
             }
           }
   

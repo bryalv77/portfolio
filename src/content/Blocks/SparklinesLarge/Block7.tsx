@@ -110,7 +110,7 @@ function Block7() {
     stroke: {
       show: true,
       colors: [theme.colors.success.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     legend: {
@@ -215,7 +215,7 @@ function Block7() {
 
   const chart3Options: ApexOptions = {
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       width: [0, 5]
     },
     theme: {
@@ -277,17 +277,18 @@ function Block7() {
     <Card>
       <Grid container spacing={0}>
         <Grid
-          item
-          xs={12}
-          lg={5}
           sx={{
             display: 'flex'
           }}
+          size={{
+            xs: 12,
+            lg: 5
+          }}
         >
           <BoxComposed
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               width: '100%',
               position: 'relative',
               minHeight: '100%',
@@ -314,20 +315,26 @@ function Block7() {
               }}
             />
             <BoxComposedContent
-              display="flex"
-              flexGrow={1}
-              alignItems="center"
-              flexDirection="column"
-              p={{ xs: 4, xl: 8 }}
+              sx={{
+                display: 'flex',
+                flexGrow: 1,
+                alignItems: 'center',
+                flexDirection: 'column',
+                p: { xs: 4, xl: 8 }
+              }}
             >
               <Grid container spacing={4}>
-                <Grid item xs={12}>
+                <Grid size={12}>
                   <CardBorderBottom
                     sx={{
                       borderBottomColor: `${theme.colors.success.main}`
                     }}
                   >
-                    <Box p={3}>
+                    <Box
+                      sx={{
+                        p: 3
+                      }}
+                    >
                       <Typography
                         gutterBottom
                         variant="h1"
@@ -363,13 +370,17 @@ function Block7() {
                     />
                   </CardBorderBottom>
                 </Grid>
-                <Grid item xs={12}>
+                <Grid size={12}>
                   <CardBorderBottom
                     sx={{
                       borderBottomColor: `${theme.colors.error.main}`
                     }}
                   >
-                    <Box p={3}>
+                    <Box
+                      sx={{
+                        p: 3
+                      }}
+                    >
                       <Typography
                         gutterBottom
                         variant="h1"
@@ -410,15 +421,20 @@ function Block7() {
           </BoxComposed>
         </Grid>
         <Grid
-          item
-          xs={12}
-          lg={7}
           sx={{
             display: 'flex',
             flexDirection: 'column'
           }}
+          size={{
+            xs: 12,
+            lg: 7
+          }}
         >
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Box>
               <Typography gutterBottom variant="h3">
                 {t('Monthly Financial Status')}
@@ -434,7 +450,14 @@ function Block7() {
             </Box>
           </Box>
           <Divider />
-          <Box flexGrow={1} px={2} pb={2}>
+          <Box
+            sx={{
+              flexGrow: 1,
+              minWidth: 0,
+              px: 2,
+              pb: 2
+            }}
+          >
             <Chart
               options={chart3Options}
               series={chart3Data}
@@ -444,8 +467,8 @@ function Block7() {
           </Box>
           <Divider />
           <Box
-            p={3}
             sx={{
+              p: 3,
               textAlign: 'center',
               background: `${theme.colors.alpha.black[5]}`
             }}

@@ -101,15 +101,6 @@ function Block8() {
       show: false
     },
     fill: {
-      gradient: {
-        shade: 'light',
-        type: 'vertical',
-        shadeIntensity: 0.2,
-        inverseColors: false,
-        opacityFrom: 1,
-        opacityTo: 0,
-        stops: [0, 100]
-      }
     },
     labels: [
       'Monday',
@@ -148,10 +139,12 @@ function Block8() {
   return (
     <Card>
       <Box
-        p={3}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          p: 3,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography
@@ -172,11 +165,16 @@ function Block8() {
         </IconButton>
       </Box>
       <Divider />
-      <Box px={5} pt={5}>
+      <Box
+        sx={{
+          px: 5,
+          pt: 5
+        }}
+      >
         <Typography
           component="h3"
-          fontWeight="bold"
           sx={{
+            fontWeight: 'bold',
             mb: 4,
             fontSize: `${theme.typography.pxToRem(45)}`
           }}
@@ -195,7 +193,13 @@ function Block8() {
         </Typography>
 
         <Grid container spacing={6}>
-          <Grid item xs={12} md={4} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 4,
+              sm: 6
+            }}
+          >
             <Typography variant="h3">14%</Typography>
             <LinearProgressError
               sx={{
@@ -204,11 +208,22 @@ function Block8() {
               variant="determinate"
               value={12}
             />
-            <Typography variant="body2" color="text.secondary">
+            <Typography
+              variant="body2"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t('Cars')}
             </Typography>
           </Grid>
-          <Grid item xs={12} md={4} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 4,
+              sm: 6
+            }}
+          >
             <Typography variant="h3">46%</Typography>
             <LinearProgressSuccess
               sx={{
@@ -217,11 +232,22 @@ function Block8() {
               variant="determinate"
               value={46}
             />
-            <Typography variant="body2" color="text.secondary">
+            <Typography
+              variant="body2"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t('Outdoor')}
             </Typography>
           </Grid>
-          <Grid item xs={12} md={4} sm={12}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 4,
+              sm: 12
+            }}
+          >
             <Typography variant="h3">40%</Typography>
             <LinearProgressWarning
               sx={{
@@ -230,7 +256,12 @@ function Block8() {
               variant="determinate"
               value={40}
             />
-            <Typography variant="body2" color="text.secondary">
+            <Typography
+              variant="body2"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t('Electronics')}
             </Typography>
           </Grid>
@@ -238,8 +269,8 @@ function Block8() {
       </Box>
       <Chart options={Box1Options} series={Box1Data} type="area" height={300} />
       <Box
-        p={3}
         sx={{
+          p: 3,
           textAlign: 'center'
         }}
       >

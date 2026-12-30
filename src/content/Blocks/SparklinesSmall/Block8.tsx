@@ -35,7 +35,7 @@ function Block8() {
     stroke: {
       show: true,
       colors: [theme.colors.primary.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 2
     },
     legend: {
@@ -88,11 +88,13 @@ function Block8() {
   return (
     <Card>
       <Box
-        p={3}
-        mb={3}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          p: 3,
+          mb: 3,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography gutterBottom variant="h3">

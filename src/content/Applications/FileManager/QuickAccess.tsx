@@ -91,10 +91,10 @@ function QuickAccess() {
   return (
     <>
       <Box
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
           pb: 3
         }}
       >
@@ -115,17 +115,22 @@ function QuickAccess() {
       <Grid container spacing={3}>
         {tabs === 'grid_view' && (
           <>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Card>
                 <CardActionAreaWrapper onClick={handleDrawerToggle}>
                   <Typography
                     sx={{
+                      color: 'text.secondary',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
                       fontSize: `${theme.typography.pxToRem(55)}`
                     }}
-                    color="text.secondary"
                   >
                     <TextSnippetTwoToneIcon fontSize="inherit" />
                   </Typography>
@@ -140,14 +145,20 @@ function QuickAccess() {
                   }}
                 >
                   <Box>
-                    <Box display="flex" alignItems="center" pb={0.5}>
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        pb: 0.5
+                      }}
+                    >
                       <TextSnippetTwoToneIcon />
                       <Typography
+                        variant="h6"
                         sx={{
+                          fontWeight: 'bold',
                           pl: 1
                         }}
-                        fontWeight="bold"
-                        variant="h6"
                       >
                         FileTransfer.txt
                       </Typography>
@@ -167,7 +178,12 @@ function QuickAccess() {
                 </CardActions>
               </Card>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Card>
                 <CardActionAreaWrapper onClick={handleDrawerToggle}>
                   <img
@@ -185,14 +201,20 @@ function QuickAccess() {
                   }}
                 >
                   <Box>
-                    <Box display="flex" alignItems="center" pb={0.5}>
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        pb: 0.5
+                      }}
+                    >
                       <TextSnippetTwoToneIcon />
                       <Typography
+                        variant="h6"
                         sx={{
+                          fontWeight: 'bold',
                           pl: 1
                         }}
-                        fontWeight="bold"
-                        variant="h6"
                       >
                         2021Screenshot.jpg
                       </Typography>
@@ -212,17 +234,22 @@ function QuickAccess() {
                 </CardActions>
               </Card>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Card>
                 <CardActionAreaWrapper onClick={handleDrawerToggle}>
                   <Typography
                     sx={{
+                      color: 'text.secondary',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
                       fontSize: `${theme.typography.pxToRem(55)}`
                     }}
-                    color="text.secondary"
                   >
                     <PictureAsPdfTwoToneIcon fontSize="inherit" />
                   </Typography>
@@ -237,14 +264,20 @@ function QuickAccess() {
                   }}
                 >
                   <Box>
-                    <Box display="flex" alignItems="center" pb={0.5}>
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        pb: 0.5
+                      }}
+                    >
                       <PictureAsPdfTwoToneIcon />
                       <Typography
+                        variant="h6"
                         sx={{
+                          fontWeight: 'bold',
                           pl: 1
                         }}
-                        fontWeight="bold"
-                        variant="h6"
                       >
                         PresentationDeck.pdf
                       </Typography>
@@ -259,17 +292,22 @@ function QuickAccess() {
                 </CardActions>
               </Card>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Card>
                 <CardActionAreaWrapper onClick={handleDrawerToggle}>
                   <Typography
                     sx={{
+                      color: 'text.secondary',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
                       fontSize: `${theme.typography.pxToRem(55)}`
                     }}
-                    color="text.secondary"
                   >
                     <ArchiveTwoToneIcon fontSize="inherit" />
                   </Typography>
@@ -284,14 +322,20 @@ function QuickAccess() {
                   }}
                 >
                   <Box>
-                    <Box display="flex" alignItems="center" pb={0.5}>
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        pb: 0.5
+                      }}
+                    >
                       <ArchiveTwoToneIcon />
                       <Typography
+                        variant="h6"
                         sx={{
+                          fontWeight: 'bold',
                           pl: 1
                         }}
-                        fontWeight="bold"
-                        variant="h6"
                       >
                         HolidayPictures.zip
                       </Typography>
@@ -310,7 +354,7 @@ function QuickAccess() {
         )}
 
         {tabs === 'table_view' && (
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Card>
               <TableContainer>
                 <Table>
@@ -325,7 +369,12 @@ function QuickAccess() {
                   <TableBody>
                     <TableRow hover>
                       <TableCell>
-                        <Box display="flex" alignItems="center">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'center'
+                          }}
+                        >
                           <PictureAsPdfTwoToneIcon />
                           <Typography
                             sx={{
@@ -338,7 +387,12 @@ function QuickAccess() {
                         </Box>
                       </TableCell>
                       <TableCell>
-                        <Box display="flex" alignItems="center">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'center'
+                          }}
+                        >
                           <Link href="#" variant="h6">
                             You
                           </Link>
@@ -385,7 +439,12 @@ function QuickAccess() {
                     </TableRow>
                     <TableRow hover>
                       <TableCell>
-                        <Box display="flex" alignItems="center">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'center'
+                          }}
+                        >
                           <TextSnippetTwoToneIcon />
                           <Typography
                             sx={{
@@ -398,7 +457,12 @@ function QuickAccess() {
                         </Box>
                       </TableCell>
                       <TableCell>
-                        <Box display="flex" alignItems="center">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'center'
+                          }}
+                        >
                           <Avatar
                             sx={{
                               mr: 1
@@ -451,7 +515,12 @@ function QuickAccess() {
                     </TableRow>
                     <TableRow hover>
                       <TableCell>
-                        <Box display="flex" alignItems="center">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'center'
+                          }}
+                        >
                           <TextSnippetTwoToneIcon />
                           <Typography
                             sx={{
@@ -464,7 +533,12 @@ function QuickAccess() {
                         </Box>
                       </TableCell>
                       <TableCell>
-                        <Box display="flex" alignItems="center">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'center'
+                          }}
+                        >
                           <Avatar
                             sx={{
                               mr: 1
@@ -517,7 +591,12 @@ function QuickAccess() {
                     </TableRow>
                     <TableRow hover>
                       <TableCell>
-                        <Box display="flex" alignItems="center">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'center'
+                          }}
+                        >
                           <ArchiveTwoToneIcon />
                           <Typography
                             sx={{
@@ -530,7 +609,12 @@ function QuickAccess() {
                         </Box>
                       </TableCell>
                       <TableCell>
-                        <Box display="flex" alignItems="center">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'center'
+                          }}
+                        >
                           <Link href="#" variant="h6">
                             You
                           </Link>
@@ -583,7 +667,7 @@ function QuickAccess() {
         )}
 
         {!tabs && (
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Card
               sx={{
                 textAlign: 'center',
@@ -593,12 +677,12 @@ function QuickAccess() {
               <Typography
                 align="center"
                 variant="h4"
-                fontWeight="normal"
-                color="text.secondary"
+                gutterBottom
                 sx={{
+                  fontWeight: 'normal',
+                  color: 'text.secondary',
                   my: 5
                 }}
-                gutterBottom
               >
                 {t(
                   'This is a default view used when none of the options are selected'

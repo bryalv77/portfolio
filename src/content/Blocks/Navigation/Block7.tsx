@@ -27,7 +27,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
     font-size: ${theme.typography.pxToRem(13)};
     font-weight: bold;
-    text-transform: uppercase;
     border-radius: ${theme.general.borderRadiusSm};
     padding: ${theme.spacing(1.2, 2.5, 1)};
     line-height: 1;
@@ -97,7 +96,13 @@ function Block7() {
           </IconButton>
         </Tooltip>
       </CardActions>
-      <Box pt={6} pb={5} px={6}>
+      <Box
+        sx={{
+          pt: 6,
+          pb: 5,
+          px: 6
+        }}
+      >
         <Avatar
           sx={{
             mx: 'auto',
@@ -129,8 +134,8 @@ function Block7() {
           Senior Frontend Developer at <b>Google Inc.</b>
         </Typography>
         <Box
-          mt={1.5}
           sx={{
+            mt: 1.5,
             textAlign: 'center'
           }}
         >
@@ -152,9 +157,14 @@ function Block7() {
         </Box>
       </Box>
       <Divider />
-      <CardWrapper p={3}>
+      <CardWrapper sx={{ p: 3 }}>
         <Grid container spacing={2}>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Card variant="outlined">
               <CardActionAreaWrapper
                 sx={{
@@ -177,7 +187,12 @@ function Block7() {
               </CardActionAreaWrapper>
             </Card>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Card variant="outlined">
               <CardActionAreaWrapper
                 sx={{

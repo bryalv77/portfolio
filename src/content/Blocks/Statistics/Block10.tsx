@@ -5,48 +5,14 @@ import Text from 'src/components/Text';
 import AccessTimeTwoToneIcon from '@mui/icons-material/AccessTimeTwoTone';
 import Link from 'src/components/Link';
 
-const DividerVertialPrimary = styled(Box)(
-  ({ theme }) => `
-    height: 60%;
-    width: 6px;
-    left: -3px;
-    border-radius: 50px;
-    position: absolute;
-    top: 20%;
-    background: ${theme.colors.primary.main};
-  `
-);
 
-const DividerVertialSuccess = styled(Box)(
-  ({ theme }) => `
-    height: 60%;
-    width: 6px;
-    left: -3px;
-    border-radius: 50px;
-    position: absolute;
-    top: 20%;
-    background: ${theme.colors.success.main};
-  `
-);
 
-const DividerVertialWarning = styled(Box)(
-  ({ theme }) => `
-    height: 60%;
-    width: 6px;
-    left: -3px;
-    border-radius: 50px;
-    position: absolute;
-    top: 20%;
-    background: ${theme.colors.warning.main};
-  `
-);
 
 const LabelPrimary = styled(Box)(
   ({ theme }) => `
       font-weight: bold;
       border-radius: ${theme.general.borderRadiusSm};
       background: ${theme.colors.primary.main};
-      text-transform: uppercase;
       font-size: ${theme.typography.pxToRem(10)};
       padding: ${theme.spacing(0.5, 1.5)};
       color: ${theme.palette.primary.contrastText};
@@ -58,7 +24,6 @@ const LabelSuccess = styled(Box)(
       font-weight: bold;
       border-radius: ${theme.general.borderRadiusSm};
       background: ${theme.colors.success.main};
-      text-transform: uppercase;
       font-size: ${theme.typography.pxToRem(10)};
       padding: ${theme.spacing(0.5, 1.5)};
       color: ${theme.palette.success.contrastText};
@@ -70,7 +35,6 @@ const LabelWarning = styled(Box)(
       font-weight: bold;
       border-radius: ${theme.general.borderRadiusSm};
       background: ${theme.colors.warning.main};
-      text-transform: uppercase;
       font-size: ${theme.typography.pxToRem(10)};
       padding: ${theme.spacing(0.5, 1.5)};
       color: ${theme.palette.warning.contrastText};
@@ -82,7 +46,12 @@ function Block5() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -91,16 +60,21 @@ function Block5() {
           }}
           variant="outlined"
         >
-          <DividerVertialPrimary />
           <Link
             color="text.primary"
             variant="h4"
-            fontWeight="normal"
+            sx={{ fontWeight: 'normal' }}
             href="#"
           >
             Presentation site design
           </Link>
-          <Box mt={1.5} display="flex" alignItems="center">
+          <Box
+            sx={{
+              mt: 1.5,
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <LabelPrimary>{t('On hold')}</LabelPrimary>
             <Text flex color="error">
               <AccessTimeTwoToneIcon
@@ -115,7 +89,12 @@ function Block5() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -124,16 +103,21 @@ function Block5() {
           }}
           variant="outlined"
         >
-          <DividerVertialSuccess />
           <Link
             color="text.primary"
             variant="h4"
-            fontWeight="normal"
+            sx={{ fontWeight: 'normal' }}
             href="#"
           >
             Create UI mockups
           </Link>
-          <Box mt={1.5} display="flex" alignItems="center">
+          <Box
+            sx={{
+              mt: 1.5,
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <LabelSuccess>{t('On hold')}</LabelSuccess>
             <Text flex color="secondary">
               <AccessTimeTwoToneIcon
@@ -148,7 +132,12 @@ function Block5() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -157,16 +146,21 @@ function Block5() {
           }}
           variant="outlined"
         >
-          <DividerVertialWarning />
           <Link
             color="text.primary"
             variant="h4"
-            fontWeight="normal"
+            sx={{ fontWeight: 'normal' }}
             href="#"
           >
             UX research
           </Link>
-          <Box mt={1.5} display="flex" alignItems="center">
+          <Box
+            sx={{
+              mt: 1.5,
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <LabelWarning>{t('Scheduled')}</LabelWarning>
             <Text flex color="secondary">
               <AccessTimeTwoToneIcon

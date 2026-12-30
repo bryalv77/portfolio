@@ -55,10 +55,10 @@ function AllFolders() {
   return (
     <>
       <Box
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
           pb: 3
         }}
       >
@@ -66,7 +66,12 @@ function AllFolders() {
       </Box>
 
       <Grid container spacing={3}>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <Card>
             <CardActionAreaWrapper
               sx={{
@@ -74,11 +79,18 @@ function AllFolders() {
               }}
             >
               <Box
-                display="flex"
-                justifyContent="space-between"
-                alignItems="center"
+                sx={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center'
+                }}
               >
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <AvatarPrimary
                     sx={{
                       mr: 2
@@ -89,9 +101,11 @@ function AllFolders() {
                   <Box>
                     <Typography
                       variant="h4"
-                      color="text.primary"
                       gutterBottom
                       noWrap
+                      sx={{
+                        color: 'text.primary'
+                      }}
                     >
                       Documents for Clients
                     </Typography>
@@ -108,7 +122,12 @@ function AllFolders() {
             </CardActionAreaWrapper>
           </Card>
         </Grid>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <Card>
             <CardActionAreaWrapper
               sx={{
@@ -116,11 +135,18 @@ function AllFolders() {
               }}
             >
               <Box
-                display="flex"
-                justifyContent="space-between"
-                alignItems="center"
+                sx={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center'
+                }}
               >
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <AvatarPrimary
                     sx={{
                       mr: 2
@@ -131,9 +157,11 @@ function AllFolders() {
                   <Box>
                     <Typography
                       variant="h4"
-                      color="text.primary"
                       gutterBottom
                       noWrap
+                      sx={{
+                        color: 'text.primary'
+                      }}
                     >
                       Old Various Documents
                     </Typography>
@@ -150,7 +178,12 @@ function AllFolders() {
             </CardActionAreaWrapper>
           </Card>
         </Grid>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <Card>
             <CardActionAreaWrapper
               sx={{
@@ -158,11 +191,18 @@ function AllFolders() {
               }}
             >
               <Box
-                display="flex"
-                justifyContent="space-between"
-                alignItems="center"
+                sx={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center'
+                }}
               >
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <AvatarPrimary
                     sx={{
                       mr: 2
@@ -173,9 +213,11 @@ function AllFolders() {
                   <Box>
                     <Typography
                       variant="h4"
-                      color="text.primary"
                       gutterBottom
                       noWrap
+                      sx={{
+                        color: 'text.primary'
+                      }}
                     >
                       Holiday Pictures
                     </Typography>
@@ -192,7 +234,12 @@ function AllFolders() {
             </CardActionAreaWrapper>
           </Card>
         </Grid>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <Card>
             <CardActionAreaWrapper
               sx={{
@@ -200,11 +247,18 @@ function AllFolders() {
               }}
             >
               <Box
-                display="flex"
-                justifyContent="space-between"
-                alignItems="center"
+                sx={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center'
+                }}
               >
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <AvatarPrimary
                     sx={{
                       mr: 2
@@ -215,9 +269,11 @@ function AllFolders() {
                   <Box>
                     <Typography
                       variant="h4"
-                      color="text.primary"
                       gutterBottom
                       noWrap
+                      sx={{
+                        color: 'text.primary'
+                      }}
                     >
                       2010 Invoices Archive
                     </Typography>
@@ -234,8 +290,15 @@ function AllFolders() {
             </CardActionAreaWrapper>
           </Card>
         </Grid>
-        <Grid item xs={12}>
-          <Box p={2} mb={2} display="flex" justifyContent="center">
+        <Grid size={12}>
+          <Box
+            sx={{
+              p: 2,
+              mb: 2,
+              display: 'flex',
+              justifyContent: 'center'
+            }}
+          >
             <Pagination count={6} color="primary" />
           </Box>
         </Grid>

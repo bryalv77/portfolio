@@ -1,4 +1,5 @@
-import { ChangeEvent, useState } from 'react';
+import { useUrlTab } from 'src/hooks/useUrlTab';
+import { ChangeEvent } from 'react';
 import {
   Box,
   Grid,
@@ -57,7 +58,6 @@ const TabsWrapper = styled(Tabs)(
         }
 
         .MuiButtonBase-root {
-            text-transform: uppercase;
             font-size: ${theme.typography.pxToRem(12)};
 
             &:last-child {
@@ -174,7 +174,6 @@ const LabelPrimary = styled(Box)(
       font-weight: bold;
       border-radius: ${theme.general.borderRadiusSm};
       background: ${theme.colors.primary.main};
-      text-transform: uppercase;
       font-size: ${theme.typography.pxToRem(10)};
       padding: ${theme.spacing(0.5, 1.5)};
       color: ${theme.palette.primary.contrastText};
@@ -186,42 +185,19 @@ const LabelError = styled(Box)(
       font-weight: bold;
       border-radius: ${theme.general.borderRadiusSm};
       background: ${theme.colors.error.main};
-      text-transform: uppercase;
       font-size: ${theme.typography.pxToRem(10)};
       padding: ${theme.spacing(0.5, 1.5)};
       color: ${theme.palette.error.contrastText};
   `
 );
 
-const DividerVertialPrimary = styled(Box)(
-  ({ theme }) => `
-    height: 60%;
-    width: 6px;
-    left: -3px;
-    border-radius: 50px;
-    position: absolute;
-    top: 20%;
-    background: ${theme.colors.primary.main};
-  `
-);
 
-const DividerVertialSuccess = styled(Box)(
-  ({ theme }) => `
-    height: 60%;
-    width: 6px;
-    left: -3px;
-    border-radius: 50px;
-    position: absolute;
-    top: 20%;
-    background: ${theme.colors.success.main};
-  `
-);
 
 function Block9() {
   const { t }: { t: any } = useTranslation();
   const theme = useTheme();
 
-  const [currentTab, setCurrentTab] = useState<string>('overview');
+  const [currentTab, setCurrentTab] = useUrlTab('overview');
 
   const tabs = [
     { value: 'overview', label: t('Overview') },
@@ -236,11 +212,16 @@ function Block9() {
   return (
     <Card>
       <Grid container spacing={0}>
-        <Grid item xs={12} xl={5}>
+        <Grid
+          size={{
+            xs: 12,
+            xl: 5
+          }}
+        >
           <BoxComposed
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               minHeight: '100%',
               background: `${theme.colors.gradients.pink1}`
             }}
@@ -258,15 +239,19 @@ function Block9() {
                   'url("/static/images/placeholders/covers/1.jpg")'
               }}
             />
-            <BoxComposedContent px={8} pt={8} pb={4}>
-              <Box display="flex" alignItems="center">
+            <BoxComposedContent sx={{ px: 8, pt: 8, pb: 4 }}>
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Label color="black">
                   <Typography
-                    fontWeight="bold"
                     sx={{
+                      fontWeight: 'bold',
                       px: 1,
                       fontSize: `${theme.typography.pxToRem(10)}`,
-                      textTransform: 'uppercase'
                     }}
                   >
                     {t('New release')}
@@ -287,19 +272,25 @@ function Block9() {
                 </Tooltip>
               </Box>
               <Typography
-                lineHeight="1.4"
+                variant="h1"
                 sx={{
+                  lineHeight: '1.4',
                   pt: 3,
                   pb: 2,
                   fontSize: `${theme.typography.pxToRem(32)}`
                 }}
-                variant="h1"
               >
                 {t('The Ultimate UI Design System at your fingertips!')}
               </Typography>
-              <Typography lineHeight="1.5" fontWeight="normal" variant="h4">
+              <Typography
+                variant="h4"
+                sx={{
+                  lineHeight: '1.5',
+                  fontWeight: 'normal'
+                }}
+              >
                 {t(
-                  'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+                  'Sample card content.'
                 )}
                 .
               </Typography>
@@ -315,8 +306,8 @@ function Block9() {
               </Button>
 
               <Box
-                mt={5}
                 sx={{
+                  mt: 5,
                   textAlign: 'center'
                 }}
               >
@@ -339,8 +330,18 @@ function Block9() {
             </BoxComposedContent>
           </BoxComposed>
         </Grid>
-        <Grid item xs={12} xl={7}>
-          <Box py={3} px={4}>
+        <Grid
+          size={{
+            xs: 12,
+            xl: 7
+          }}
+        >
+          <Box
+            sx={{
+              py: 3,
+              px: 4
+            }}
+          >
             <TabsWrapper
               centered
               onChange={handleTabsChange}
@@ -357,9 +358,18 @@ function Block9() {
           <Divider />
           {currentTab === 'overview' && (
             <>
-              <Box p={4}>
+              <Box
+                sx={{
+                  p: 4
+                }}
+              >
                 <Grid container spacing={4}>
-                  <Grid item xs={12} sm={4}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 4
+                    }}
+                  >
                     <Card
                       variant="outlined"
                       sx={{
@@ -381,8 +391,8 @@ function Block9() {
                       />
                       <Typography
                         variant="caption"
-                        fontWeight="bold"
                         sx={{
+                          fontWeight: 'bold',
                           fontSize: `${theme.typography.pxToRem(14)}`
                         }}
                       >
@@ -392,7 +402,12 @@ function Block9() {
                       </Typography>
                     </Card>
                   </Grid>
-                  <Grid item xs={12} sm={4}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 4
+                    }}
+                  >
                     <Card
                       variant="outlined"
                       sx={{
@@ -414,8 +429,8 @@ function Block9() {
                       />
                       <Typography
                         variant="caption"
-                        fontWeight="bold"
                         sx={{
+                          fontWeight: 'bold',
                           fontSize: `${theme.typography.pxToRem(14)}`
                         }}
                       >
@@ -425,7 +440,12 @@ function Block9() {
                       </Typography>
                     </Card>
                   </Grid>
-                  <Grid item xs={12} sm={4}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 4
+                    }}
+                  >
                     <Card
                       variant="outlined"
                       sx={{
@@ -447,8 +467,8 @@ function Block9() {
                       />
                       <Typography
                         variant="caption"
-                        fontWeight="bold"
                         sx={{
+                          fontWeight: 'bold',
                           fontSize: `${theme.typography.pxToRem(14)}`
                         }}
                       >
@@ -458,7 +478,7 @@ function Block9() {
                       </Typography>
                     </Card>
                   </Grid>
-                  <Grid item xs={12}>
+                  <Grid size={12}>
                     <Card
                       variant="outlined"
                       sx={{
@@ -468,7 +488,12 @@ function Block9() {
                       <Text color="error">
                         <AccountBalanceWalletTwoToneIcon fontSize="large" />
                       </Text>
-                      <Box mt={1} mb={2}>
+                      <Box
+                        sx={{
+                          mt: 1,
+                          mb: 2
+                        }}
+                      >
                         <Typography component="span" variant="h3">
                           36 359
                         </Typography>{' '}
@@ -479,8 +504,12 @@ function Block9() {
                       <LinearProgress />
                     </Card>
                   </Grid>
-                  <Grid item xs={12}>
-                    <Box textAlign="center">
+                  <Grid size={12}>
+                    <Box
+                      sx={{
+                        textAlign: 'center'
+                      }}
+                    >
                       <Button variant="outlined">
                         {t('View all open tickets')}
                       </Button>
@@ -492,7 +521,11 @@ function Block9() {
           )}
           {currentTab === 'signin' && (
             <>
-              <Box p={4}>
+              <Box
+                sx={{
+                  p: 4
+                }}
+              >
                 <CardWrapper
                   sx={{
                     p: 3,
@@ -500,11 +533,11 @@ function Block9() {
                   }}
                 >
                   <Typography
+                    variant="body2"
                     sx={{
+                      color: 'text.secondary',
                       mb: 2
                     }}
-                    color="text.secondary"
-                    variant="body2"
                   >
                     {t('Sign in with')}
                   </Typography>
@@ -543,12 +576,12 @@ function Block9() {
                   </Tooltip>
                 </CardWrapper>
                 <Typography
+                  variant="body2"
                   sx={{
+                    color: 'text.secondary',
+                    textAlign: 'center',
                     py: 3
                   }}
-                  color="text.secondary"
-                  textAlign="center"
-                  variant="body2"
                 >
                   {t('or sign in with your credentials')}
                 </Typography>
@@ -560,12 +593,14 @@ function Block9() {
                   variant="outlined"
                   id="textfield-email"
                   label="Email address"
-                  InputProps={{
-                    startAdornment: (
-                      <InputAdornment position="start">
-                        <MailTwoToneIcon />
-                      </InputAdornment>
-                    )
+                  slotProps={{
+                    input: {
+                      startAdornment: (
+                        <InputAdornment position="start">
+                          <MailTwoToneIcon />
+                        </InputAdornment>
+                      )
+                    }
                   }}
                 />
                 <TextField
@@ -577,18 +612,22 @@ function Block9() {
                   id="textfield-password"
                   label="Password"
                   type="password"
-                  InputProps={{
-                    startAdornment: (
-                      <InputAdornment position="start">
-                        <LockTwoToneIcon />
-                      </InputAdornment>
-                    )
+                  slotProps={{
+                    input: {
+                      startAdornment: (
+                        <InputAdornment position="start">
+                          <LockTwoToneIcon />
+                        </InputAdornment>
+                      )
+                    }
                   }}
                 />
                 <Box
-                  alignItems="center"
-                  display="flex"
-                  justifyContent="space-between"
+                  sx={{
+                    alignItems: 'center',
+                    display: 'flex',
+                    justifyContent: 'space-between'
+                  }}
                 >
                   <FormControlLabel
                     control={<Checkbox name="terms" color="primary" />}
@@ -605,8 +644,8 @@ function Block9() {
                   </Link>
                 </Box>
                 <Box
-                  mt={3}
                   sx={{
+                    mt: 3,
                     textAlign: 'center'
                   }}
                 >
@@ -625,9 +664,18 @@ function Block9() {
           )}
           {currentTab === 'recent_activity' && (
             <>
-              <Box p={4}>
+              <Box
+                sx={{
+                  p: 4
+                }}
+              >
                 <Grid container spacing={4}>
-                  <Grid item xs={12} md={6}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      md: 6
+                    }}
+                  >
                     <Card
                       sx={{
                         overflow: 'visible',
@@ -636,16 +684,21 @@ function Block9() {
                       }}
                       variant="outlined"
                     >
-                      <DividerVertialPrimary />
                       <Link
                         color="text.primary"
                         variant="h4"
-                        fontWeight="normal"
+                        sx={{ fontWeight: 'normal' }}
                         href="#"
                       >
                         Presentation site design
                       </Link>
-                      <Box mt={1.5} display="flex" alignItems="center">
+                      <Box
+                        sx={{
+                          mt: 1.5,
+                          display: 'flex',
+                          alignItems: 'center'
+                        }}
+                      >
                         <LabelPrimary>{t('On hold')}</LabelPrimary>
                         <Text flex color="error">
                           <AccessTimeTwoToneIcon
@@ -660,7 +713,12 @@ function Block9() {
                       </Box>
                     </Card>
                   </Grid>
-                  <Grid item xs={12} md={6}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      md: 6
+                    }}
+                  >
                     <Card
                       sx={{
                         overflow: 'visible',
@@ -669,16 +727,21 @@ function Block9() {
                       }}
                       variant="outlined"
                     >
-                      <DividerVertialSuccess />
                       <Link
                         color="text.primary"
                         variant="h4"
-                        fontWeight="normal"
+                        sx={{ fontWeight: 'normal' }}
                         href="#"
                       >
                         Create UI mockups
                       </Link>
-                      <Box mt={1.5} display="flex" alignItems="center">
+                      <Box
+                        sx={{
+                          mt: 1.5,
+                          display: 'flex',
+                          alignItems: 'center'
+                        }}
+                      >
                         <LabelError>{t('Delayed')}</LabelError>
                         <Text flex color="secondary">
                           <AccessTimeTwoToneIcon
@@ -734,10 +797,21 @@ function Block9() {
                       <Typography variant="h5" gutterBottom>
                         Java exam day
                       </Typography>
-                      <Typography variant="body2" color="text.secondary">
+                      <Typography
+                        variant="body2"
+                        sx={{
+                          color: 'text.secondary'
+                        }}
+                      >
                         Bill Clinton's presidential scandal makes it online.
                       </Typography>
-                      <Box display="flex" mt={1} alignItems="flex-start">
+                      <Box
+                        sx={{
+                          display: 'flex',
+                          mt: 1,
+                          alignItems: 'flex-start'
+                        }}
+                      >
                         <AvatarGroup max={4}>
                           <Tooltip arrow title="Remy Sharp">
                             <Avatar
@@ -834,11 +908,22 @@ function Block9() {
                       <Typography variant="h5" gutterBottom>
                         Business investor meeting
                       </Typography>
-                      <Typography variant="body2" color="text.secondary">
+                      <Typography
+                        variant="body2"
+                        sx={{
+                          color: 'text.secondary'
+                        }}
+                      >
                         Mosaic, the first graphical browser, is introduced to
                         the average consumer.
                       </Typography>
-                      <Box display="flex" mt={2} alignItems="flex-start">
+                      <Box
+                        sx={{
+                          display: 'flex',
+                          mt: 2,
+                          alignItems: 'flex-start'
+                        }}
+                      >
                         <Card
                           sx={{
                             mr: 2
@@ -913,10 +998,21 @@ function Block9() {
                       <Typography variant="h5" gutterBottom>
                         Learning round table gathering
                       </Typography>
-                      <Typography variant="body2" color="text.secondary">
+                      <Typography
+                        variant="body2"
+                        sx={{
+                          color: 'text.secondary'
+                        }}
+                      >
                         First ever iPod launches.
                       </Typography>
-                      <Box display="flex" mt={1} alignItems="flex-start">
+                      <Box
+                        sx={{
+                          display: 'flex',
+                          mt: 1,
+                          alignItems: 'flex-start'
+                        }}
+                      >
                         <Button size="small" variant="contained">
                           {t('Submit report')}
                         </Button>

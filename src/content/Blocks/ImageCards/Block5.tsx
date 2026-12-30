@@ -32,7 +32,6 @@ const Label = styled(Box)(
   ({ theme }) => `
     background: ${theme.palette.success.main};
     color: ${theme.palette.success.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -57,7 +56,12 @@ function Block5() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} lg={6}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 6
+        }}
+      >
         <Card
           sx={{
             textAlign: 'center',
@@ -82,9 +86,9 @@ function Block5() {
             <Link
               href="#"
               underline="none"
-              lineHeight={1.5}
               variant="h1"
               sx={{
+                lineHeight: 1.5,
                 color: `${theme.colors.alpha.trueWhite[100]}`,
 
                 '&:hover': {
@@ -103,7 +107,7 @@ function Block5() {
               }}
             >
               {t(
-                'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+                'Sample card content.'
               )}
               .
             </Typography>
@@ -196,7 +200,12 @@ function Block5() {
           </CardActions>
         </Card>
       </Grid>
-      <Grid item xs={12} lg={6}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 6
+        }}
+      >
         <Card
           sx={{
             position: 'relative',
@@ -218,11 +227,18 @@ function Block5() {
             }}
           >
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Avatar
                   sx={{
                     width: 44,
@@ -231,7 +247,11 @@ function Block5() {
                   src="/static/images/avatars/3.jpg"
                 />
 
-                <Box ml={1.5}>
+                <Box
+                  sx={{
+                    ml: 1.5
+                  }}
+                >
                   <Link
                     href="#"
                     variant="h4"
@@ -252,7 +272,11 @@ function Block5() {
                   </Typography>
                 </Box>
               </Box>
-              <Box display="flex">
+              <Box
+                sx={{
+                  display: 'flex'
+                }}
+              >
                 <Label
                   sx={{
                     mr: 1,
@@ -283,9 +307,9 @@ function Block5() {
             <Link
               href="#"
               underline="none"
-              lineHeight={1.5}
               variant="h1"
               sx={{
+                lineHeight: 1.5,
                 color: `${theme.colors.alpha.trueWhite[100]}`,
 
                 '&:hover': {
@@ -304,7 +328,7 @@ function Block5() {
               }}
             >
               {t(
-                'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+                'Sample card content.'
               )}
               .
             </Typography>
@@ -315,9 +339,11 @@ function Block5() {
               }}
             />
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
               <Typography
                 variant="subtitle1"

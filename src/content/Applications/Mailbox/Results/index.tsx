@@ -61,13 +61,13 @@ export const MailboxResults: FC<MailboxResultsProps> = (props) => {
 
       {mails.allIds.length === 0 && (
         <Typography
+          variant="h3"
+          align="center"
           sx={{
+            fontWeight: 'normal',
+            color: 'text.secondary',
             py: 5
           }}
-          variant="h3"
-          fontWeight="normal"
-          color="text.secondary"
-          align="center"
         >
           {t('There are no messages in this category')}
         </Typography>
@@ -88,7 +88,13 @@ export const MailboxResults: FC<MailboxResultsProps> = (props) => {
         />
       ))}
       {mails.allIds.length !== 0 && (
-        <Box p={3} display="flex" justifyContent="center">
+        <Box
+          sx={{
+            p: 3,
+            display: 'flex',
+            justifyContent: 'center'
+          }}
+        >
           <Pagination
             shape="rounded"
             size="large"

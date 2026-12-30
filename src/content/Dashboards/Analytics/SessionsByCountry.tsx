@@ -51,19 +51,19 @@ function SessionsByCountry() {
           <US title="USA" />
           <Typography
             variant="h5"
-            color="text.primary"
             noWrap
             sx={{
+              color: 'text.primary',
               minWidth: 80
             }}
           >
             USA
           </Typography>
           <Box
-            display="flex"
-            alignItems="center"
-            flexWrap="wrap"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              flexWrap: 'wrap',
               ml: 1,
               flexGrow: 1
             }}
@@ -73,7 +73,12 @@ function SessionsByCountry() {
               color="primary"
               variant="determinate"
             />
-            <Typography variant="h4" color="text.primary">
+            <Typography
+              variant="h4"
+              sx={{
+                color: 'text.primary'
+              }}
+            >
               57%
             </Typography>
           </Box>
@@ -87,19 +92,19 @@ function SessionsByCountry() {
           <DE title="Germany" />
           <Typography
             variant="h5"
-            color="text.primary"
             noWrap
             sx={{
+              color: 'text.primary',
               minWidth: 80
             }}
           >
             Germany
           </Typography>
           <Box
-            display="flex"
-            alignItems="center"
-            flexWrap="wrap"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              flexWrap: 'wrap',
               ml: 1,
               flexGrow: 1
             }}
@@ -109,7 +114,12 @@ function SessionsByCountry() {
               color="primary"
               variant="determinate"
             />
-            <Typography variant="h4" color="text.primary">
+            <Typography
+              variant="h4"
+              sx={{
+                color: 'text.primary'
+              }}
+            >
               34%
             </Typography>
           </Box>
@@ -123,19 +133,19 @@ function SessionsByCountry() {
           <FR title="France" />
           <Typography
             variant="h5"
-            color="text.primary"
             noWrap
             sx={{
+              color: 'text.primary',
               minWidth: 80
             }}
           >
             France
           </Typography>
           <Box
-            display="flex"
-            alignItems="center"
-            flexWrap="wrap"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              flexWrap: 'wrap',
               ml: 1,
               flexGrow: 1
             }}
@@ -145,7 +155,12 @@ function SessionsByCountry() {
               color="primary"
               variant="determinate"
             />
-            <Typography variant="h4" color="text.primary">
+            <Typography
+              variant="h4"
+              sx={{
+                color: 'text.primary'
+              }}
+            >
               21%
             </Typography>
           </Box>
@@ -159,19 +174,19 @@ function SessionsByCountry() {
           <ES title="Spain" />
           <Typography
             variant="h5"
-            color="text.primary"
             noWrap
             sx={{
+              color: 'text.primary',
               minWidth: 80
             }}
           >
             Spain
           </Typography>
           <Box
-            display="flex"
-            alignItems="center"
-            flexWrap="wrap"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              flexWrap: 'wrap',
               ml: 1,
               flexGrow: 1
             }}
@@ -181,7 +196,12 @@ function SessionsByCountry() {
               color="primary"
               variant="determinate"
             />
-            <Typography variant="h4" color="text.primary">
+            <Typography
+              variant="h4"
+              sx={{
+                color: 'text.primary'
+              }}
+            >
               13%
             </Typography>
           </Box>
@@ -195,19 +215,19 @@ function SessionsByCountry() {
           <CN title="China" />
           <Typography
             variant="h5"
-            color="text.primary"
             noWrap
             sx={{
+              color: 'text.primary',
               minWidth: 80
             }}
           >
             China
           </Typography>
           <Box
-            display="flex"
-            alignItems="center"
-            flexWrap="wrap"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              flexWrap: 'wrap',
               ml: 1,
               flexGrow: 1
             }}
@@ -217,7 +237,12 @@ function SessionsByCountry() {
               color="primary"
               variant="determinate"
             />
-            <Typography variant="h4" color="text.primary">
+            <Typography
+              variant="h4"
+              sx={{
+                color: 'text.primary'
+              }}
+            >
               71%
             </Typography>
           </Box>

@@ -249,15 +249,22 @@ function Block6() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
           <Box
-            px={2}
-            pt={2}
-            pb={1.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              px: 2,
+              pt: 2,
+              pb: 1.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography variant="h4">{t('Bandwidth allocation')}</Typography>
             <ButtonWrapper
@@ -278,7 +285,11 @@ function Block6() {
               {t('View all')}
             </ButtonWrapper>
           </Box>
-          <Box p={2}>
+          <Box
+            sx={{
+              p: 2
+            }}
+          >
             <Typography
               sx={{
                 color: `${theme.colors.success.main}`,
@@ -303,15 +314,22 @@ function Block6() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
           <Box
-            px={2}
-            pt={2}
-            pb={1.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              px: 2,
+              pt: 2,
+              pb: 1.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography variant="h4">{t('Production servers')}</Typography>
             <ButtonWrapper
@@ -332,7 +350,11 @@ function Block6() {
               {t('View all')}
             </ButtonWrapper>
           </Box>
-          <Box p={2}>
+          <Box
+            sx={{
+              p: 2
+            }}
+          >
             <Typography
               sx={{
                 color: `${theme.colors.error.main}`,
@@ -357,15 +379,22 @@ function Block6() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
           <Box
-            px={2}
-            pt={2}
-            pb={1.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              px: 2,
+              pt: 2,
+              pb: 1.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography variant="h4">{t('Returning customers')}</Typography>
             <ButtonWrapper
@@ -386,7 +415,11 @@ function Block6() {
               {t('View all')}
             </ButtonWrapper>
           </Box>
-          <Box p={2}>
+          <Box
+            sx={{
+              p: 2
+            }}
+          >
             <Typography
               sx={{
                 color: `${theme.colors.warning.main}`,

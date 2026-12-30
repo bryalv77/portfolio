@@ -19,46 +19,96 @@ function DashboardAutomationContent() {
 
   return (
     <>
-      <Box p={4}>
+      <Box
+        sx={{
+          p: 4
+        }}
+      >
         <Grid
           container
           direction="row"
-          justifyContent="center"
-          alignItems="stretch"
           spacing={3}
           columns={12}
+          sx={{
+            justifyContent: 'center',
+            alignItems: 'stretch'
+          }}
         >
-          <Grid item xs={12} lg={8}>
+          <Grid
+            size={{
+              xs: 12,
+              lg: 8
+            }}
+          >
             <Weather />
           </Grid>
-          <Grid item xs={12} lg={4}>
+          <Grid
+            size={{
+              xs: 12,
+              lg: 4
+            }}
+          >
             <Grid container spacing={3}>
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <Search />
               </Grid>
-              <Grid item xs={12} md={6} lg={12}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 6,
+                  lg: 12
+                }}
+              >
                 <Users />
               </Grid>
-              <Grid item xs={12} md={6} lg={12}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 6,
+                  lg: 12
+                }}
+              >
                 <Scenes />
               </Grid>
-              <Grid item xs={12} xl={12}>
+              <Grid
+                size={{
+                  xs: 12,
+                  xl: 12
+                }}
+              >
                 <EnergySaving />
               </Grid>
             </Grid>
           </Grid>
-          <Grid item xs={12} lg={6}>
+          <Grid
+            size={{
+              xs: 12,
+              lg: 6
+            }}
+          >
             <Devices />
           </Grid>
-          <Grid item xs={12} lg={6}>
+          <Grid
+            size={{
+              xs: 12,
+              lg: 6
+            }}
+          >
             <PowerConsumption />
           </Grid>
-          <Grid item xs={12} lg={8}>
+          <Grid
+            size={{
+              xs: 12,
+              lg: 8
+            }}
+          >
             <Box
-              mb={2}
-              display="flex"
-              justifyContent="space-between"
-              alignItems="center"
+              sx={{
+                mb: 2,
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center'
+              }}
             >
               <Typography variant="h3">Control panel</Typography>
               <Tooltip arrow placement="top" title={t('Add another sensor')}>
@@ -68,15 +118,30 @@ function DashboardAutomationContent() {
               </Tooltip>
             </Box>
             <Grid container spacing={3}>
-              <Grid item xs={12} md={5}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 5
+                }}
+              >
                 <Sensors />
               </Grid>
-              <Grid item xs={12} md={7}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 7
+                }}
+              >
                 <Thermostat />
               </Grid>
             </Grid>
           </Grid>
-          <Grid item xs={12} lg={4}>
+          <Grid
+            size={{
+              xs: 12,
+              lg: 4
+            }}
+          >
             <VideoCameras />
           </Grid>
         </Grid>

@@ -72,7 +72,7 @@ function Block1() {
       hover: {
         sizeOffset: 2
       },
-      shape: 'circle',
+      shape: 'square',
       size: 7,
       strokeWidth: 2,
       strokeOpacity: 1,
@@ -120,21 +120,22 @@ function Block1() {
     <Card>
       <CardHeader
         sx={{ p: 3 }}
-        titleTypographyProps={{
-          component: 'h5',
-          variant: 'h6',
-          fontWeight: 'bold',
-          sx: {
-            textTransform: 'uppercase',
-            textAlign: 'center'
-          }
-        }}
         action={
           <IconButton size="small" color="secondary">
             <MoreVertTwoToneIcon />
           </IconButton>
         }
         title={t('Visitors Locations')}
+        slotProps={{
+          title: {
+            component: 'h5',
+            variant: 'h6',
+            fontWeight: 'bold',
+            sx: {
+              textAlign: 'center'
+            }
+          }
+        }}
       />
       <CardContent>
         <Chart
@@ -144,22 +145,22 @@ function Block1() {
           height={364}
         />
         <Stack
-          sx={{
-            mt: 4
-          }}
           direction="row"
           divider={<Divider orientation="vertical" flexItem />}
-          justifyContent="space-evenly"
-          alignItems="center"
           spacing={0}
+          sx={{
+            justifyContent: 'space-evenly',
+            alignItems: 'center',
+            mt: 4
+          }}
         >
           <Box>
             <Typography
               component="h6"
               variant="caption"
-              fontWeight="bold"
-              textAlign="center"
               sx={{
+                fontWeight: 'bold',
+                textAlign: 'center',
                 pb: 2,
                 color: `${theme.colors.success.main}`
               }}
@@ -179,9 +180,9 @@ function Block1() {
             <Typography
               component="h6"
               variant="caption"
-              fontWeight="bold"
-              textAlign="center"
               sx={{
+                fontWeight: 'bold',
+                textAlign: 'center',
                 pb: 2,
                 color: `${theme.colors.error.main}`
               }}

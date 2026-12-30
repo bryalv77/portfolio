@@ -26,7 +26,7 @@ import ChevronLeftTwoToneIcon from '@mui/icons-material/ChevronLeftTwoTone';
 import MenuTwoToneIcon from '@mui/icons-material/MenuTwoTone';
 import AddTwoToneIcon from '@mui/icons-material/AddTwoTone';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Pagination, Navigation } from 'swiper';
+import { Pagination, Navigation } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
@@ -284,16 +284,18 @@ function MyCards() {
                 }
                 title={t('Balance')}
                 subheader="$22,674.32"
-                subheaderTypographyProps={{ variant: 'h2' }}
+                slotProps={{
+                  subheader: { variant: 'h2' }
+                }}
               />
               <Box
                 sx={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
                   pl: 2,
                   py: 2
                 }}
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
               >
                 <Typography variant="h4">**** 4856</Typography>
                 <Tooltip arrow title={t('Disable Account')}>
@@ -334,16 +336,18 @@ function MyCards() {
                 }
                 title={t('Balance')}
                 subheader="$15,689.36"
-                subheaderTypographyProps={{ variant: 'h2' }}
+                slotProps={{
+                  subheader: { variant: 'h2' }
+                }}
               />
               <Box
                 sx={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
                   pl: 2,
                   py: 2
                 }}
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
               >
                 <Typography variant="h4">**** 3466</Typography>
                 <Tooltip arrow title={t('Disable Account')}>
@@ -384,16 +388,18 @@ function MyCards() {
                 }
                 title={t('Balance')}
                 subheader="$54,345.23"
-                subheaderTypographyProps={{ variant: 'h2' }}
+                slotProps={{
+                  subheader: { variant: 'h2' }
+                }}
               />
               <Box
                 sx={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
                   pl: 2,
                   py: 2
                 }}
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
               >
                 <Typography variant="h4">**** 6545</Typography>
                 <Tooltip arrow title={t('Disable Account')}>
@@ -432,7 +438,9 @@ function MyCards() {
           </ListItemAvatar>
           <ListItemText
             primary="Spotify"
-            primaryTypographyProps={{ variant: 'h5', noWrap: true }}
+            slotProps={{
+              primary: { variant: 'h5', noWrap: true }
+            }}
           />
           <Typography
             align="right"
@@ -458,7 +466,9 @@ function MyCards() {
           </ListItemAvatar>
           <ListItemText
             primary="Slack"
-            primaryTypographyProps={{ variant: 'h5', noWrap: true }}
+            slotProps={{
+              primary: { variant: 'h5', noWrap: true }
+            }}
           />
           <Typography
             align="right"
@@ -487,7 +497,9 @@ function MyCards() {
           </ListItemAvatar>
           <ListItemText
             primary="AirBnB"
-            primaryTypographyProps={{ variant: 'h5', noWrap: true }}
+            slotProps={{
+              primary: { variant: 'h5', noWrap: true }
+            }}
           />
           <Typography
             align="right"
@@ -508,21 +520,13 @@ function MyCards() {
           <>
             <TypographyPrimary
               variant="h6"
-              fontWeight="bold"
-              sx={{
-                pr: 0.5,
-                display: 'inline-flex'
-              }}
+              sx={{ fontWeight: 'bold', pr: 0.5, display: 'inline-flex' }}
             >
               $300
             </TypographyPrimary>
             <TypographySecondary
               variant="body2"
-              fontWeight="bold"
-              sx={{
-                pr: 2,
-                display: 'inline-flex'
-              }}
+              sx={{ fontWeight: 'bold', pr: 2, display: 'inline-flex' }}
             >
               /$500
             </TypographySecondary>

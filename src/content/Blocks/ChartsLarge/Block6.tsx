@@ -70,7 +70,7 @@ function Block6() {
       hover: {
         sizeOffset: 2
       },
-      shape: 'circle',
+      shape: 'square',
       size: 7,
       strokeWidth: 2,
       strokeOpacity: 1,
@@ -160,9 +160,6 @@ function Block6() {
         />
       </Box>
       <Stack
-        sx={{
-          py: 4
-        }}
         direction="row"
         divider={
           <Divider
@@ -173,17 +170,20 @@ function Block6() {
             flexItem
           />
         }
-        justifyContent="space-evenly"
-        alignItems="center"
         spacing={0}
+        sx={{
+          justifyContent: 'space-evenly',
+          alignItems: 'center',
+          py: 4
+        }}
       >
         <Box>
           <Typography
             component="h6"
             variant="caption"
-            fontWeight="bold"
-            textAlign="center"
             sx={{
+              fontWeight: 'bold',
+              textAlign: 'center',
               pb: 2,
               color: `${theme.colors.alpha.trueWhite[70]}`
             }}
@@ -203,9 +203,9 @@ function Block6() {
           <Typography
             component="h6"
             variant="caption"
-            fontWeight="bold"
-            textAlign="center"
             sx={{
+              fontWeight: 'bold',
+              textAlign: 'center',
               pb: 2,
               color: `${theme.colors.alpha.trueWhite[70]}`
             }}
@@ -222,17 +222,33 @@ function Block6() {
           />
         </Box>
       </Stack>
-      <Box p={3}>
+      <Box
+        sx={{
+          p: 3
+        }}
+      >
         <Grid container spacing={3}>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <CardWhite>
               <Box
-                mb={3}
-                display="flex"
-                alignItems="flex-start"
-                justifyContent="space-between"
+                sx={{
+                  mb: 3,
+                  display: 'flex',
+                  alignItems: 'flex-start',
+                  justifyContent: 'space-between'
+                }}
               >
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Badge
                     anchorOrigin={{
                       vertical: 'bottom',
@@ -276,8 +292,10 @@ function Block6() {
                     <Typography
                       variant="caption"
                       gutterBottom
-                      fontWeight="bold"
                       noWrap
+                      sx={{
+                        fontWeight: 'bold'
+                      }}
                     >
                       {t('Customer')}
                     </Typography>
@@ -293,21 +311,39 @@ function Block6() {
               <Typography variant="h3" component="span">
                 1865
               </Typography>
-              <Typography variant="h6" component="span" color="text.secondary">
+              <Typography
+                variant="h6"
+                component="span"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 {' '}
                 {t('purchases')}
               </Typography>
             </CardWhite>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <CardWhite>
               <Box
-                mb={3}
-                display="flex"
-                alignItems="flex-start"
-                justifyContent="space-between"
+                sx={{
+                  mb: 3,
+                  display: 'flex',
+                  alignItems: 'flex-start',
+                  justifyContent: 'space-between'
+                }}
               >
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Badge
                     anchorOrigin={{
                       vertical: 'bottom',
@@ -351,8 +387,10 @@ function Block6() {
                     <Typography
                       variant="caption"
                       gutterBottom
-                      fontWeight="bold"
                       noWrap
+                      sx={{
+                        fontWeight: 'bold'
+                      }}
                     >
                       {t('Client')}
                     </Typography>
@@ -368,7 +406,13 @@ function Block6() {
               <Typography variant="h3" component="span">
                 76
               </Typography>
-              <Typography variant="h6" component="span" color="text.secondary">
+              <Typography
+                variant="h6"
+                component="span"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 {' '}
                 {t('visits today')}
               </Typography>

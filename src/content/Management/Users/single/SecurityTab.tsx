@@ -117,8 +117,12 @@ function SecurityTab() {
 
   return (
     <Grid container spacing={3}>
-      <Grid item xs={12}>
-        <Box pb={2}>
+      <Grid size={12}>
+        <Box
+          sx={{
+            pb: 2
+          }}
+        >
           <Typography variant="h3">{t('Social Accounts')}</Typography>
           <Typography variant="subtitle2">
             {t('Manage connected social accounts options')}
@@ -139,15 +143,15 @@ function SecurityTab() {
                 <AvatarWrapper src="/static/images/logo/google.svg" />
               </ListItemAvatar>
               <ListItemText
-                primaryTypographyProps={{ variant: 'h5', gutterBottom: true }}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  lineHeight: 1
-                }}
                 primary={t('Google')}
                 secondary={t(
                   'A Google account hasn’t been yet added to your account'
                 )}
+                slotProps={{
+                  primary: { variant: 'h5', gutterBottom: true },
+
+                  secondary: { variant: 'subtitle2', sx: { lineHeight: 1 } }
+                }}
               />
               <Button color="secondary" size="large" variant="contained">
                 {t('Connect')}
@@ -156,7 +160,7 @@ function SecurityTab() {
           </List>
         </Card>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <List>
             <ListItem
@@ -174,15 +178,15 @@ function SecurityTab() {
                 </AvatarSuccess>
               </ListItemAvatar>
               <ListItemText
-                primaryTypographyProps={{ variant: 'h5', gutterBottom: true }}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  lineHeight: 1
-                }}
                 primary={t('Facebook')}
                 secondary={t(
                   'Your Facebook account has been successfully connected'
                 )}
+                slotProps={{
+                  primary: { variant: 'h5', gutterBottom: true },
+
+                  secondary: { variant: 'subtitle2', sx: { lineHeight: 1 } }
+                }}
               />
               <ButtonError size="large" variant="contained">
                 {t('Revoke access')}
@@ -204,15 +208,15 @@ function SecurityTab() {
                 </AvatarSuccess>
               </ListItemAvatar>
               <ListItemText
-                primaryTypographyProps={{ variant: 'h5', gutterBottom: true }}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  lineHeight: 1
-                }}
                 primary={t('Twitter')}
                 secondary={t(
                   'Your Twitter account was last syncronized 6 days ago'
                 )}
+                slotProps={{
+                  primary: { variant: 'h5', gutterBottom: true },
+
+                  secondary: { variant: 'subtitle2', sx: { lineHeight: 1 } }
+                }}
               />
               <ButtonError size="large" variant="contained">
                 {t('Revoke access')}
@@ -221,8 +225,12 @@ function SecurityTab() {
           </List>
         </Card>
       </Grid>
-      <Grid item xs={12}>
-        <Box pb={2}>
+      <Grid size={12}>
+        <Box
+          sx={{
+            pb: 2
+          }}
+        >
           <Typography variant="h3">{t('Security')}</Typography>
           <Typography variant="subtitle2">
             {t('Change your security preferences below')}
@@ -236,13 +244,13 @@ function SecurityTab() {
               }}
             >
               <ListItemText
-                primaryTypographyProps={{ variant: 'h5', gutterBottom: true }}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  lineHeight: 1
-                }}
                 primary={t('Change Password')}
                 secondary={t('You can change your password here')}
+                slotProps={{
+                  primary: { variant: 'h5', gutterBottom: true },
+
+                  secondary: { variant: 'subtitle2', sx: { lineHeight: 1 } }
+                }}
               />
               <Button size="large" variant="outlined">
                 {t('Change password')}
@@ -255,28 +263,30 @@ function SecurityTab() {
               }}
             >
               <ListItemText
-                primaryTypographyProps={{ variant: 'h5', gutterBottom: true }}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  lineHeight: 1
-                }}
                 primary={t('Two-Factor Authentication')}
                 secondary={t(
                   'Enable PIN verification for all sign in attempts'
                 )}
+                slotProps={{
+                  primary: { variant: 'h5', gutterBottom: true },
+
+                  secondary: { variant: 'subtitle2', sx: { lineHeight: 1 } }
+                }}
               />
               <Switch color="primary" />
             </ListItem>
           </List>
         </Card>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader
-            subheaderTypographyProps={{}}
-            titleTypographyProps={{}}
             title={t('Access Logs')}
             subheader={t('Recent sign in activity logs')}
+            slotProps={{
+              title: {},
+              subheader: {}
+            }}
           />
           <Divider />
           <TableContainer>
@@ -320,7 +330,11 @@ function SecurityTab() {
               </TableBody>
             </Table>
           </TableContainer>
-          <Box p={2}>
+          <Box
+            sx={{
+              p: 2
+            }}
+          >
             <TablePagination
               component="div"
               count={100}

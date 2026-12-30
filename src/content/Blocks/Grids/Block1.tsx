@@ -13,14 +13,16 @@ function Block1() {
     <Card>
       <Stack
         direction="row"
-        justifyContent="space-evenly"
-        alignItems="stretch"
         divider={<Divider orientation="vertical" flexItem />}
         spacing={0}
+        sx={{
+          justifyContent: 'space-evenly',
+          alignItems: 'stretch'
+        }}
       >
         <Box
-          p={2}
           sx={{
+            p: 2,
             textAlign: 'center'
           }}
         >
@@ -31,8 +33,8 @@ function Block1() {
           <Typography variant="subtitle2">{t('revenue')}</Typography>
         </Box>
         <Box
-          p={2}
           sx={{
+            p: 2,
             textAlign: 'center'
           }}
         >
@@ -43,8 +45,8 @@ function Block1() {
           <Typography variant="subtitle2">{t('users')}</Typography>
         </Box>
         <Box
-          p={2}
           sx={{
+            p: 2,
             textAlign: 'center'
           }}
         >

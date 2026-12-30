@@ -4,9 +4,9 @@ import { Formik } from 'formik';
 import { useTranslation } from 'react-i18next';
 import { wait } from 'src/utils/wait';
 import dynamic from 'next/dynamic';
-import 'react-quill/dist/quill.snow.css';
+import 'react-quill-new/dist/quill.snow.css';
 
-const ReactQuill = dynamic(() => import('react-quill'), { ssr: false });
+const ReactQuill = dynamic(() => import('react-quill-new'), { ssr: false });
 
 import {
   styled,
@@ -30,7 +30,7 @@ import {
   Button,
   useTheme
 } from '@mui/material';
-import DatePicker from '@mui/lab/DatePicker';
+import { DatePicker } from '@mui/x-date-pickers/DatePicker';
 import { useDropzone } from 'react-dropzone';
 import { useSnackbar } from 'notistack';
 import AddTwoToneIcon from '@mui/icons-material/AddTwoTone';
@@ -197,16 +197,19 @@ function PageHeader() {
 
   return (
     <>
-      <Grid container justifyContent="space-between" alignItems="center">
-        <Grid item>
+      <Grid
+        container
+        sx={{
+          justifyContent: 'space-between',
+          alignItems: 'center'
+        }}
+      >
+        <Grid>
           <Typography variant="h3" component="h3" gutterBottom>
             {t('Projects')}
           </Typography>
-          <Typography variant="subtitle2">
-            {t('These are your active projects')}
-          </Typography>
         </Grid>
-        <Grid item>
+        <Grid>
           <Button
             sx={{
               mt: { xs: 2, sm: 0 }
@@ -232,9 +235,6 @@ function PageHeader() {
         >
           <Typography variant="h4" gutterBottom>
             {t('Create new project')}
-          </Typography>
-          <Typography variant="subtitle2">
-            {t('Use this dialog window to add a new project')}
           </Typography>
         </DialogTitle>
         <Formik
@@ -283,20 +283,23 @@ function PageHeader() {
               >
                 <Grid container spacing={0}>
                   <Grid
-                    item
-                    xs={12}
-                    sm={4}
-                    md={3}
-                    justifyContent="flex-end"
-                    textAlign={{ sm: 'right' }}
+                    size={{
+                      xs: 12,
+                      sm: 4,
+                      md: 3
+                    }}
+                    sx={{
+                      justifyContent: 'flex-end',
+                      textAlign: { sm: 'right' }
+                    }}
                   >
                     <Box
-                      pr={3}
                       sx={{
+                        pr: 3,
+                        alignSelf: 'center',
                         pt: `${theme.spacing(2)}`,
                         pb: { xs: 1, md: 0 }
                       }}
-                      alignSelf="center"
                     >
                       <b>{t('Project title')}:</b>
                     </Box>
@@ -305,10 +308,11 @@ function PageHeader() {
                     sx={{
                       mb: `${theme.spacing(3)}`
                     }}
-                    item
-                    xs={12}
-                    sm={8}
-                    md={9}
+                    size={{
+                      xs: 12,
+                      sm: 8,
+                      md: 9
+                    }}
                   >
                     <TextField
                       error={Boolean(touched.title && errors.title)}
@@ -322,10 +326,19 @@ function PageHeader() {
                       variant="outlined"
                     />
                   </Grid>
-                  <Grid item xs={12} sm={4} md={3} textAlign={{ sm: 'right' }}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 4,
+                      md: 3
+                    }}
+                    sx={{
+                      textAlign: { sm: 'right' }
+                    }}
+                  >
                     <Box
-                      pr={3}
                       sx={{
+                        pr: 3,
                         pb: { xs: 1, md: 0 }
                       }}
                     >
@@ -336,30 +349,34 @@ function PageHeader() {
                     sx={{
                       mb: `${theme.spacing(3)}`
                     }}
-                    item
-                    xs={12}
-                    sm={8}
-                    md={9}
+                    size={{
+                      xs: 12,
+                      sm: 8,
+                      md: 9
+                    }}
                   >
                     <EditorWrapper>
                       <ReactQuill />
                     </EditorWrapper>
                   </Grid>
                   <Grid
-                    item
-                    xs={12}
-                    sm={4}
-                    md={3}
-                    justifyContent="flex-end"
-                    textAlign={{ sm: 'right' }}
+                    size={{
+                      xs: 12,
+                      sm: 4,
+                      md: 3
+                    }}
+                    sx={{
+                      justifyContent: 'flex-end',
+                      textAlign: { sm: 'right' }
+                    }}
                   >
                     <Box
-                      pr={3}
                       sx={{
+                        pr: 3,
+                        alignSelf: 'center',
                         pt: `${theme.spacing(2)}`,
                         pb: { xs: 1, md: 0 }
                       }}
-                      alignSelf="center"
                     >
                       <b>{t('Tags')}:</b>
                     </Box>
@@ -368,10 +385,11 @@ function PageHeader() {
                     sx={{
                       mb: `${theme.spacing(3)}`
                     }}
-                    item
-                    xs={12}
-                    sm={8}
-                    md={9}
+                    size={{
+                      xs: 12,
+                      sm: 8,
+                      md: 9
+                    }}
                   >
                     <Autocomplete
                       multiple
@@ -392,10 +410,19 @@ function PageHeader() {
                       )}
                     />
                   </Grid>
-                  <Grid item xs={12} sm={4} md={3} textAlign={{ sm: 'right' }}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 4,
+                      md: 3
+                    }}
+                    sx={{
+                      textAlign: { sm: 'right' }
+                    }}
+                  >
                     <Box
-                      pr={3}
                       sx={{
+                        pr: 3,
                         pb: { xs: 1, md: 0 }
                       }}
                     >
@@ -406,10 +433,11 @@ function PageHeader() {
                     sx={{
                       mb: `${theme.spacing(3)}`
                     }}
-                    item
-                    xs={12}
-                    sm={8}
-                    md={9}
+                    size={{
+                      xs: 12,
+                      sm: 8,
+                      md: 9
+                    }}
                   >
                     <BoxUploadWrapper {...getRootProps()}>
                       <input {...getInputProps()} />
@@ -480,20 +508,23 @@ function PageHeader() {
                     )}
                   </Grid>
                   <Grid
-                    item
-                    xs={12}
-                    sm={4}
-                    md={3}
-                    justifyContent="flex-end"
-                    textAlign={{ sm: 'right' }}
+                    size={{
+                      xs: 12,
+                      sm: 4,
+                      md: 3
+                    }}
+                    sx={{
+                      justifyContent: 'flex-end',
+                      textAlign: { sm: 'right' }
+                    }}
                   >
                     <Box
-                      pr={3}
                       sx={{
+                        pr: 3,
+                        alignSelf: 'center',
                         pt: `${theme.spacing(2)}`,
                         pb: { xs: 1, md: 0 }
                       }}
-                      alignSelf="center"
                     >
                       <b>{t('Members')}:</b>
                     </Box>
@@ -502,10 +533,11 @@ function PageHeader() {
                     sx={{
                       mb: `${theme.spacing(3)}`
                     }}
-                    item
-                    xs={12}
-                    sm={8}
-                    md={9}
+                    size={{
+                      xs: 12,
+                      sm: 8,
+                      md: 9
+                    }}
                   >
                     <Autocomplete
                       multiple
@@ -532,18 +564,22 @@ function PageHeader() {
                           {...params}
                           variant="outlined"
                           fullWidth
-                          InputLabelProps={{
-                            shrink: true
+                          slotProps={{
+                            ...params.slotProps,
+                            inputLabel: {
+                              ...params.slotProps.inputLabel,
+                              shrink: true
+                            }
                           }}
                           placeholder={t('Select project members...')}
                         />
                       )}
-                      renderTags={(members, getTagProps) =>
+                      renderValue={(members, getItemProps) =>
                         members.map((ev, index: number) => (
                           <Chip
                             key={ev.name}
                             label={ev.name}
-                            {...getTagProps({ index })}
+                            {...getItemProps({ index })}
                             avatar={<Avatar src={ev.avatar} />}
                           />
                         ))
@@ -551,20 +587,23 @@ function PageHeader() {
                     />
                   </Grid>
                   <Grid
-                    item
-                    xs={12}
-                    sm={4}
-                    md={3}
-                    justifyContent="flex-end"
-                    textAlign={{ sm: 'right' }}
+                    size={{
+                      xs: 12,
+                      sm: 4,
+                      md: 3
+                    }}
+                    sx={{
+                      justifyContent: 'flex-end',
+                      textAlign: { sm: 'right' }
+                    }}
                   >
                     <Box
-                      pr={3}
                       sx={{
+                        pr: 3,
+                        alignSelf: 'center',
                         pt: `${theme.spacing(2)}`,
                         pb: { xs: 1, md: 0 }
                       }}
-                      alignSelf="center"
                     >
                       <b>{t('Due Date')}:</b>
                     </Box>
@@ -573,40 +612,39 @@ function PageHeader() {
                     sx={{
                       mb: `${theme.spacing(3)}`
                     }}
-                    item
-                    xs={12}
-                    sm={8}
-                    md={9}
+                    size={{
+                      xs: 12,
+                      sm: 8,
+                      md: 9
+                    }}
                   >
                     <DatePicker
                       value={value}
                       onChange={(newValue) => {
                         setValue(newValue);
                       }}
-                      renderInput={(params) => (
-                        <TextField
-                          placeholder={t('Select due date...')}
-                          {...params}
-                        />
-                      )}
                     />
                   </Grid>
 
                   <Grid
-                    item
-                    xs={12}
-                    sm={4}
-                    md={3}
-                    textAlign={{ sm: 'right' }}
+                    size={{
+                      xs: 12,
+                      sm: 4,
+                      md: 3
+                    }}
+                    sx={{
+                      textAlign: { sm: 'right' }
+                    }}
                   />
                   <Grid
                     sx={{
                       mb: `${theme.spacing(3)}`
                     }}
-                    item
-                    xs={12}
-                    sm={8}
-                    md={9}
+                    size={{
+                      xs: 12,
+                      sm: 8,
+                      md: 9
+                    }}
                   >
                     <Button
                       sx={{

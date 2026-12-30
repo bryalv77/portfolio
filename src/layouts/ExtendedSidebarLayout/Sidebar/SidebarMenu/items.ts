@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import type { ElementType } from 'react';
 
 import AnalyticsTwoToneIcon from '@mui/icons-material/AnalyticsTwoTone';
 import HealthAndSafetyTwoToneIcon from '@mui/icons-material/HealthAndSafetyTwoTone';
@@ -15,7 +15,7 @@ import SmartToyTwoToneIcon from '@mui/icons-material/SmartToyTwoTone';
 
 export interface MenuItem {
   link?: string;
-  icon?: ReactNode;
+  icon?: ElementType;
   badge?: string;
   badgeTooltip?: string;
 

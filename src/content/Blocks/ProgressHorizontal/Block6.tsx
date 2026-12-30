@@ -136,7 +136,6 @@ const LabelWrapper = styled(Box)(
     display: inline-block;
     background: ${theme.palette.secondary.main};
     color: ${theme.palette.secondary.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -154,15 +153,21 @@ function Block6() {
     <Card variant="outlined">
       <Box
         sx={{
+          p: 2,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
           background: `${theme.colors.alpha.black[5]}`
         }}
-        p={2}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
       >
         <Box>
-          <Typography gutterBottom variant="caption" fontWeight="bold">
+          <Typography
+            gutterBottom
+            variant="caption"
+            sx={{
+              fontWeight: 'bold'
+            }}
+          >
             {t('Progress')}
           </Typography>
           <Typography variant="h4">{t('Users Analytics')}</Typography>
@@ -184,7 +189,14 @@ function Block6() {
                 px: 2
               }}
             >
-              <Box py={1} flex={1} display="flex" alignItems="center">
+              <Box
+                sx={{
+                  py: 1,
+                  flex: 1,
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Box>
                   <Tooltip arrow placement="top" title="Travis Howard">
                     <Avatar
@@ -212,7 +224,12 @@ function Block6() {
                     textAlign: 'right'
                   }}
                 >
-                  <Typography variant="caption" fontWeight="bold">
+                  <Typography
+                    variant="caption"
+                    sx={{
+                      fontWeight: 'bold'
+                    }}
+                  >
                     {t('Total')}
                   </Typography>
                   <Typography variant="h4">$1,375</Typography>
@@ -227,7 +244,14 @@ function Block6() {
                 px: 2
               }}
             >
-              <Box py={1} flex={1} display="flex" alignItems="center">
+              <Box
+                sx={{
+                  py: 1,
+                  flex: 1,
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Box>
                   <Tooltip arrow placement="top" title="Chad Wright">
                     <Avatar
@@ -255,7 +279,12 @@ function Block6() {
                     textAlign: 'right'
                   }}
                 >
-                  <Typography variant="caption" fontWeight="bold">
+                  <Typography
+                    variant="caption"
+                    sx={{
+                      fontWeight: 'bold'
+                    }}
+                  >
                     {t('Total')}
                   </Typography>
                   <Typography variant="h4">$786</Typography>
@@ -270,7 +299,14 @@ function Block6() {
                 px: 2
               }}
             >
-              <Box py={1} flex={1} display="flex" alignItems="center">
+              <Box
+                sx={{
+                  py: 1,
+                  flex: 1,
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Box>
                   <Tooltip arrow placement="top" title="Alaina Henry">
                     <Avatar
@@ -298,7 +334,12 @@ function Block6() {
                     textAlign: 'right'
                   }}
                 >
-                  <Typography variant="caption" fontWeight="bold">
+                  <Typography
+                    variant="caption"
+                    sx={{
+                      fontWeight: 'bold'
+                    }}
+                  >
                     {t('Total')}
                   </Typography>
                   <Typography variant="h4">$5,695</Typography>
@@ -313,7 +354,14 @@ function Block6() {
                 px: 2
               }}
             >
-              <Box py={1} flex={1} display="flex" alignItems="center">
+              <Box
+                sx={{
+                  py: 1,
+                  flex: 1,
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Box>
                   <Tooltip arrow placement="top" title="Vlad Jacobson">
                     <Avatar
@@ -341,7 +389,12 @@ function Block6() {
                     textAlign: 'right'
                   }}
                 >
-                  <Typography variant="caption" fontWeight="bold">
+                  <Typography
+                    variant="caption"
+                    sx={{
+                      fontWeight: 'bold'
+                    }}
+                  >
                     {t('Total')}
                   </Typography>
                   <Typography variant="h4">$2,685</Typography>
@@ -356,7 +409,14 @@ function Block6() {
                 px: 2
               }}
             >
-              <Box py={1} flex={1} display="flex" alignItems="center">
+              <Box
+                sx={{
+                  py: 1,
+                  flex: 1,
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Box>
                   <Tooltip arrow placement="top" title="Cerys Mckinney">
                     <Avatar
@@ -384,7 +444,12 @@ function Block6() {
                     textAlign: 'right'
                   }}
                 >
-                  <Typography variant="caption" fontWeight="bold">
+                  <Typography
+                    variant="caption"
+                    sx={{
+                      fontWeight: 'bold'
+                    }}
+                  >
                     {t('Total')}
                   </Typography>
                   <Typography variant="h4">$8,684</Typography>

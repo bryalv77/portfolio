@@ -81,16 +81,21 @@ function Block9() {
       }}
     >
       <Stack
-        sx={{
-          textAlign: 'center'
-        }}
         direction="row"
         divider={<Divider orientation="vertical" flexItem />}
-        justifyContent="space-evenly"
-        alignItems="center"
         spacing={2}
+        sx={{
+          justifyContent: 'space-evenly',
+          alignItems: 'center',
+          textAlign: 'center'
+        }}
       >
-        <Box p={3} flexGrow={1}>
+        <Box
+          sx={{
+            p: 3,
+            flexGrow: 1
+          }}
+        >
           <Typography
             variant="h3"
             sx={{
@@ -107,17 +112,22 @@ function Block9() {
             value={76}
           />
           <Typography
-            fontWeight="bold"
             gutterBottom
             variant="subtitle2"
             sx={{
+              fontWeight: 'bold',
               color: `${theme.colors.alpha.trueWhite[70]}`
             }}
           >
             {t('Sales')}
           </Typography>
         </Box>
-        <Box p={3} flexGrow={1}>
+        <Box
+          sx={{
+            p: 3,
+            flexGrow: 1
+          }}
+        >
           <Typography
             sx={{
               color: `${theme.colors.warning.main}`
@@ -134,17 +144,22 @@ function Block9() {
             value={43}
           />
           <Typography
-            fontWeight="bold"
             gutterBottom
             variant="subtitle2"
             sx={{
+              fontWeight: 'bold',
               color: `${theme.colors.alpha.trueWhite[70]}`
             }}
           >
             {t('Profiles')}
           </Typography>
         </Box>
-        <Box p={3} flexGrow={1}>
+        <Box
+          sx={{
+            p: 3,
+            flexGrow: 1
+          }}
+        >
           <Typography
             variant="h3"
             sx={{
@@ -161,10 +176,10 @@ function Block9() {
             value={59}
           />
           <Typography
-            fontWeight="bold"
             gutterBottom
             variant="subtitle2"
             sx={{
+              fontWeight: 'bold',
               color: `${theme.colors.alpha.trueWhite[70]}`
             }}
           >

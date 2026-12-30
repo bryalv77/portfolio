@@ -9,7 +9,7 @@ function VisitorsOverview() {
 
   const chartOptions: ApexOptions = {
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       width: [0, 5]
     },
     theme: {
@@ -28,7 +28,7 @@ function VisitorsOverview() {
       hover: {
         sizeOffset: 2
       },
-      shape: 'circle',
+      shape: 'square',
       size: 6,
       strokeWidth: 3,
       strokeOpacity: 1,
@@ -143,19 +143,31 @@ function VisitorsOverview() {
           }}
         >
           <Grid spacing={3} container>
-            <Grid item md={4}>
+            <Grid
+              size={{
+                md: 4
+              }}
+            >
               <Typography variant="caption" gutterBottom>
                 {t('Visitors')}
               </Typography>
               <Typography variant="h3">{data.visitors}</Typography>
             </Grid>
-            <Grid item md={4}>
+            <Grid
+              size={{
+                md: 4
+              }}
+            >
               <Typography variant="caption" gutterBottom>
                 {t('Conversion')}
               </Typography>
               <Typography variant="h3">{data.conversion}</Typography>
             </Grid>
-            <Grid item md={4}>
+            <Grid
+              size={{
+                md: 4
+              }}
+            >
               <Typography variant="caption" gutterBottom>
                 {t('Revenue/Visitor')}
               </Typography>

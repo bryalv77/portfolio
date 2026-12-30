@@ -22,11 +22,19 @@ function SecondaryAccounts() {
     <Grid
       container
       direction="row"
-      justifyContent="center"
-      alignItems="stretch"
       spacing={3}
+      sx={{
+        justifyContent: 'center',
+        alignItems: 'stretch'
+      }}
     >
-      <Grid item sm={6} md={12} xs={12}>
+      <Grid
+        size={{
+          sm: 6,
+          md: 12,
+          xs: 12
+        }}
+      >
         <Card
           sx={{
             height: '100%',
@@ -62,17 +70,30 @@ function SecondaryAccounts() {
                 pb: 2
               }}
             >
-              <Typography variant="body2" color="text.secondary" gutterBottom>
+              <Typography
+                variant="body2"
+                gutterBottom
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 ACC: <b>6855 37495</b>
               </Typography>
-              <Typography variant="body2" color="text.secondary">
+              <Typography
+                variant="body2"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 BSB: <b>346 773</b>
               </Typography>
             </Box>
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
               <Typography variant="h3" component="div">
                 $22,674.32
@@ -84,7 +105,13 @@ function SecondaryAccounts() {
           </Box>
         </Card>
       </Grid>
-      <Grid item sm={6} md={12} xs={12}>
+      <Grid
+        size={{
+          sm: 6,
+          md: 12,
+          xs: 12
+        }}
+      >
         <Card
           sx={{
             height: '100%',
@@ -120,17 +147,30 @@ function SecondaryAccounts() {
                 pb: 2
               }}
             >
-              <Typography variant="body2" color="text.secondary" gutterBottom>
+              <Typography
+                variant="body2"
+                gutterBottom
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 ACC: <b>645 45456</b>
               </Typography>
-              <Typography variant="body2" color="text.secondary">
+              <Typography
+                variant="body2"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 BSB: <b>845 284</b>
               </Typography>
             </Box>
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
               <Typography variant="h3" component="div">
                 $$,854.00

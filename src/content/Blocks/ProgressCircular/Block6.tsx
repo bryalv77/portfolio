@@ -86,7 +86,12 @@ function Block6() {
 
   return (
     <Card>
-      <Box py={2} px={3}>
+      <Box
+        sx={{
+          py: 2,
+          px: 3
+        }}
+      >
         <Typography variant="h4" gutterBottom>
           {t('Recent Customers')}
         </Typography>
@@ -118,7 +123,12 @@ function Block6() {
                       mr: 1.5
                     }}
                   >
-                    <Box display="inline-flex" position="relative">
+                    <Box
+                      sx={{
+                        display: 'inline-flex',
+                        position: 'relative'
+                      }}
+                    >
                       <Box
                         sx={{
                           animationDuration: '550ms',
@@ -193,12 +203,19 @@ function Block6() {
                         </Typography>
                       </>
                     }
-                    secondaryTypographyProps={{
-                      variant: 'subtitle2',
-                      noWrap: true
+                    slotProps={{
+                      secondary: {
+                        variant: 'subtitle2',
+                        noWrap: true
+                      }
                     }}
                   />
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Typography variant="h5">${item.sales}</Typography>
                     {item.arrow ? (
                       <Typography

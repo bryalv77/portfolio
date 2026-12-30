@@ -40,13 +40,20 @@ function Overview() {
       </Head>
       <HeaderWrapper>
         <Container maxWidth="lg">
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Logo />
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
-              flex={1}
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                flex: 1
+              }}
             >
               <Box />
               <Box>

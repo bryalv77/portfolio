@@ -1,3 +1,4 @@
+import Box from '@mui/material/Box';
 import { Card, Typography, useTheme, alpha } from '@mui/material';
 import { useTranslation } from 'react-i18next';
 import { Chart } from 'src/components/Chart';
@@ -36,11 +37,6 @@ function StorageUsage() {
       }
     },
     states: {
-      normal: {
-        filter: {
-          type: 'none'
-        }
-      },
       hover: {
         filter: {
           type: 'none'
@@ -78,13 +74,15 @@ function StorageUsage() {
         alignItems: 'center'
       }}
     >
-      <Chart
-        height={300}
-        options={chartOptions}
-        series={chartSeries}
-        type="radialBar"
-      />
-      <Typography variant="h1">
+      <Box sx={{ flex: 1, minWidth: 0 }}>
+        <Chart
+          height={300}
+          options={chartOptions}
+          series={chartSeries}
+          type="radialBar"
+        />
+      </Box>
+      <Typography sx={{ flexShrink: 0, pr: 1 }} variant="h1">
         {t('Storage')}
         <br />
         {t('Usage')}

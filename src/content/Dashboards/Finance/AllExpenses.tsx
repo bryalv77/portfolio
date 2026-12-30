@@ -170,19 +170,31 @@ function AllExpenses() {
           }}
         >
           <Grid spacing={3} container>
-            <Grid item sm={4}>
+            <Grid
+              size={{
+                sm: 4
+              }}
+            >
               <Typography variant="caption" gutterBottom>
                 {t('Daily')}
               </Typography>
               <Typography variant="h3">{data.daily}</Typography>
             </Grid>
-            <Grid item sm={4}>
+            <Grid
+              size={{
+                sm: 4
+              }}
+            >
               <Typography variant="caption" gutterBottom>
                 {t('Weekly')}
               </Typography>
               <Typography variant="h3">{data.weekly}</Typography>
             </Grid>
-            <Grid item sm={4}>
+            <Grid
+              size={{
+                sm: 4
+              }}
+            >
               <Typography variant="caption" gutterBottom>
                 {t('Monthly')}
               </Typography>
@@ -231,13 +243,22 @@ function AllExpenses() {
           ))}
         </Menu>
 
-        <Grid pt={3} container spacing={3}>
+        <Grid
+          container
+          spacing={3}
+          sx={{
+            pt: 3
+          }}
+        >
           <Grid
-            md={6}
-            item
-            display="flex"
-            justifyContent="center"
-            alignItems="center"
+            size={{
+              md: 6
+            }}
+            sx={{
+              display: 'flex',
+              justifyContent: 'center',
+              alignItems: 'center'
+            }}
           >
             <Chart
               height={218}
@@ -246,7 +267,15 @@ function AllExpenses() {
               type="donut"
             />
           </Grid>
-          <Grid md={6} item display="flex" alignItems="center">
+          <Grid
+            size={{
+              md: 6
+            }}
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Box>
               {expenses.labels.map((label: string, i: number) => (
                 <Typography

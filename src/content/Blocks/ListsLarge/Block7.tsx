@@ -94,14 +94,14 @@ function Block7() {
     >
       <Box
         sx={{
+          p: 2,
           textAlign: 'center'
         }}
-        p={2}
       >
         <Typography
           variant="caption"
-          fontWeight="bold"
           sx={{
+            fontWeight: 'bold',
             fontSize: `${theme.typography.pxToRem(12)}`
           }}
         >
@@ -140,7 +140,12 @@ function Block7() {
               <ListItemText
                 disableTypography
                 primary={
-                  <Typography color="text.primary" variant="h5">
+                  <Typography
+                    variant="h5"
+                    sx={{
+                      color: 'text.primary'
+                    }}
+                  >
                     {item.title}
                   </Typography>
                 }
@@ -158,7 +163,11 @@ function Block7() {
                   display: { xs: 'none', sm: 'inline-block' }
                 }}
               >
-                <Box textAlign="right">
+                <Box
+                  sx={{
+                    textAlign: 'right'
+                  }}
+                >
                   {item.budget ? (
                     <Label color="error">${item.value}</Label>
                   ) : (

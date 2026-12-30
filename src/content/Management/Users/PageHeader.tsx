@@ -114,18 +114,19 @@ function PageHeader() {
 
   return (
     <>
-      <Grid container justifyContent="space-between" alignItems="center">
-        <Grid item>
+      <Grid
+        container
+        sx={{
+          justifyContent: 'space-between',
+          alignItems: 'center'
+        }}
+      >
+        <Grid>
           <Typography variant="h3" component="h3" gutterBottom>
             {t('Users Management')}
           </Typography>
-          <Typography variant="subtitle2">
-            {t(
-              'All aspects related to the app users can be managed from this page'
-            )}
-          </Typography>
         </Grid>
-        <Grid item>
+        <Grid>
           <Button
             sx={{
               mt: { xs: 2, sm: 0 }
@@ -151,11 +152,6 @@ function PageHeader() {
         >
           <Typography variant="h4" gutterBottom>
             {t('Add new user')}
-          </Typography>
-          <Typography variant="subtitle2">
-            {t(
-              'Fill in the fields below to create and add a new user to the site'
-            )}
           </Typography>
         </DialogTitle>
         <Formik
@@ -220,9 +216,14 @@ function PageHeader() {
                 }}
               >
                 <Grid container spacing={3}>
-                  <Grid item xs={12} lg={7}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      lg: 7
+                    }}
+                  >
                     <Grid container spacing={3}>
-                      <Grid item xs={12}>
+                      <Grid size={12}>
                         <TextField
                           error={Boolean(touched.username && errors.username)}
                           fullWidth
@@ -235,7 +236,12 @@ function PageHeader() {
                           variant="outlined"
                         />
                       </Grid>
-                      <Grid item xs={12} md={6}>
+                      <Grid
+                        size={{
+                          xs: 12,
+                          md: 6
+                        }}
+                      >
                         <TextField
                           error={Boolean(
                             touched.first_name && errors.first_name
@@ -250,7 +256,12 @@ function PageHeader() {
                           variant="outlined"
                         />
                       </Grid>
-                      <Grid item xs={12} md={6}>
+                      <Grid
+                        size={{
+                          xs: 12,
+                          md: 6
+                        }}
+                      >
                         <TextField
                           error={Boolean(touched.last_name && errors.last_name)}
                           fullWidth
@@ -263,7 +274,7 @@ function PageHeader() {
                           variant="outlined"
                         />
                       </Grid>
-                      <Grid item xs={12}>
+                      <Grid size={12}>
                         <TextField
                           error={Boolean(touched.email && errors.email)}
                           fullWidth
@@ -277,7 +288,7 @@ function PageHeader() {
                           variant="outlined"
                         />
                       </Grid>
-                      <Grid item xs={12}>
+                      <Grid size={12}>
                         <TextField
                           error={Boolean(touched.password && errors.password)}
                           fullWidth
@@ -292,7 +303,12 @@ function PageHeader() {
                           variant="outlined"
                         />
                       </Grid>
-                      <Grid item xs={12} md={6}>
+                      <Grid
+                        size={{
+                          xs: 12,
+                          md: 6
+                        }}
+                      >
                         <Autocomplete
                           disablePortal
                           options={roles}
@@ -307,13 +323,23 @@ function PageHeader() {
                       </Grid>
                     </Grid>
                   </Grid>
-                  <Grid item xs={12} lg={5} justifyContent="center">
+                  <Grid
+                    size={{
+                      xs: 12,
+                      lg: 5
+                    }}
+                    sx={{
+                      justifyContent: 'center'
+                    }}
+                  >
                     <Box
-                      display="flex"
-                      alignItems="center"
-                      justifyContent="center"
-                      flexDirection="column"
-                      mt={3}
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        flexDirection: 'column',
+                        mt: 3
+                      }}
                     >
                       <AvatarWrapper>
                         <Avatar
@@ -342,10 +368,12 @@ function PageHeader() {
                         }}
                       />
                       <Box
-                        display="flex"
-                        alignItems="center"
-                        flexDirection="column"
-                        justifyContent="space-between"
+                        sx={{
+                          display: 'flex',
+                          alignItems: 'center',
+                          flexDirection: 'column',
+                          justifyContent: 'space-between'
+                        }}
                       >
                         <Typography
                           variant="h4"

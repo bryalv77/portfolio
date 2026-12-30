@@ -68,7 +68,7 @@ function Investments() {
       }
     },
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       width: [3, 3]
     },
     theme: {
@@ -78,7 +78,7 @@ function Investments() {
       hover: {
         sizeOffset: 3
       },
-      shape: 'circle',
+      shape: 'square',
       size: 6,
       strokeWidth: 3,
       strokeOpacity: 1,
@@ -150,9 +150,11 @@ function Investments() {
         }}
       >
         <Box
-          display="flex"
-          alignItems="flex-start"
-          justifyContent="space-between"
+          sx={{
+            display: 'flex',
+            alignItems: 'flex-start',
+            justifyContent: 'space-between'
+          }}
         >
           <Box>
             <Typography
@@ -163,12 +165,17 @@ function Investments() {
             >
               {data.amount}
             </Typography>
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Label color="success">{data.amountIncrease}</Label>
               <Typography
                 variant="subtitle1"
-                fontWeight="bold"
                 sx={{
+                  fontWeight: 'bold',
                   ml: 1
                 }}
               >
@@ -192,18 +199,18 @@ function Investments() {
         </Box>
 
         <Box
-          display="flex"
-          alignItems="center"
-          flexWrap="wrap"
           sx={{
+            display: 'flex',
+            alignItems: 'center',
+            flexWrap: 'wrap',
             pt: 5,
             pb: 4
           }}
         >
           <Box
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               mr: 5
             }}
           >
@@ -223,7 +230,12 @@ function Investments() {
             </Box>
           </Box>
 
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <AvatarLabelWarning
               sx={{
                 mr: 1

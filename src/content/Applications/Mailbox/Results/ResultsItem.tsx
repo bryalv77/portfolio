@@ -111,19 +111,19 @@ export const ResultsItem: FC<ResultsItemProps> = (props) => {
       })}
     >
       <Box
-        display="flex"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
           mb: { xs: 2, sm: 0 }
         }}
-        alignItems="center"
       >
         <Checkbox checked={selected} onChange={handleCheckboxChange} />
         <Box
           sx={{
+            display: 'flex',
+            mr: 1,
             minWidth: 80
           }}
-          display="flex"
-          mr={1}
         >
           {mailbox.tagIds.length > 0 ? (
             <>
@@ -152,77 +152,82 @@ export const ResultsItem: FC<ResultsItemProps> = (props) => {
           )}
         </Box>
       </Box>
-      <NextLink href={href} passHref>
+
+      <Box
+        sx={{
+          flex: 1,
+          alignItems: 'center',
+          display: { md: 'flex' }
+        }}
+        component={NextLink}
+        href={href}
+      >
         <Box
           sx={{
             flex: 1,
             alignItems: 'center',
             display: { md: 'flex' }
           }}
-          component="a"
         >
           <Box
             sx={{
-              display: { md: 'flex' }
+              display: 'flex',
+              alignItems: 'center',
+              minWidth: { md: 175 }
             }}
-            flex={1}
-            alignItems="center"
           >
-            <Box
+            <Avatar
+              src={mailbox.from.avatar}
               sx={{
-                minWidth: { md: 175 }
+                mb: { xs: 2, md: 0 },
+                mr: 1
               }}
-              display="flex"
-              alignItems="center"
+            />
+            <Box
+              component="span"
+              sx={{
+                display: { xs: 'none', md: 'inline-block' }
+              }}
             >
-              <Avatar
-                src={mailbox.from.avatar}
-                sx={{
-                  mb: { xs: 2, md: 0 },
-                  mr: 1
-                }}
-              />
-              <Box
-                component="span"
-                sx={{
-                  display: { xs: 'none', md: 'inline-block' }
-                }}
-              >
-                <Typography
-                  variant="h5"
-                  noWrap
-                  fontWeight={mailbox.opened ? 'normal' : 'bold'}
-                >
-                  {mailbox.from.name}
-                </Typography>
-              </Box>
-            </Box>
-            <Box>
               <Typography
                 variant="h5"
-                fontWeight={mailbox.opened ? 'normal' : 'bold'}
+                noWrap
+                sx={{
+                  fontWeight: mailbox.opened ? 'normal' : 'bold'
+                }}
               >
-                {mailbox.subject}
+                {mailbox.from.name}
               </Typography>
-              <Typography variant="subtitle1">{mailbox.summary}</Typography>
             </Box>
           </Box>
-          <Box
-            sx={{
-              minWidth: 100
-            }}
-          >
+          <Box>
             <Typography
-              variant="subtitle2"
+              variant="h5"
               sx={{
-                textAlign: { md: 'right' }
+                fontWeight: mailbox.opened ? 'normal' : 'bold'
               }}
             >
-              {format(mailbox.date, 'dd MMMM')}
+              {mailbox.subject}
             </Typography>
+            <Typography variant="subtitle1">{mailbox.summary}</Typography>
           </Box>
         </Box>
-      </NextLink>
+        <Box
+          sx={{
+            minWidth: 100
+          }}
+        >
+          <Typography
+            variant="subtitle2"
+            sx={{
+              textAlign: { md: 'right' }
+            }}
+          >
+            {format(mailbox.date, 'dd MMMM')}
+          </Typography>
+        </Box>
+      </Box>
+
       <Card className="Mui-mailboxRow">
         <Tooltip arrow placement="top" title={t('Archive')}>
           <IconButton
@@ -265,9 +270,4 @@ ResultsItem.propTypes = {
   onDeselect: PropTypes.func,
   onSelect: PropTypes.func,
   selected: PropTypes.bool.isRequired
-};
-
-ResultsItem.defaultProps = {
-  onDeselect: () => {},
-  onSelect: () => {}
 };

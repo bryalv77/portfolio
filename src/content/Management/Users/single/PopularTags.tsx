@@ -1,10 +1,10 @@
+import ListItemButton from '@mui/material/ListItemButton';
 import {
   Typography,
   Card,
   CardHeader,
   Divider,
   List,
-  ListItem,
   ListItemAvatar,
   ListSubheader,
   ListItemText,
@@ -16,7 +16,7 @@ import { useTranslation } from 'react-i18next';
 
 const ListWrapper = styled(List)(
   () => `
-      .MuiListItem-root {
+      .MuiListItemButton-root {
         border-radius: 0;
         margin: 0;
       }
@@ -36,59 +36,55 @@ function PopularTags() {
       <CardHeader title={t('Popular Tags')} />
       <Divider />
       <ListWrapper disablePadding>
-        <ListItem
+        <ListItemButton
           sx={{
             color: `${theme.colors.primary.main}`,
             '&:hover': { color: `${theme.colors.primary.dark}` }
           }}
-          button
         >
           <ListItemText primary="#HTML" />
-        </ListItem>
+        </ListItemButton>
         <Divider />
-        <ListItem
+        <ListItemButton
           sx={{
             color: `${theme.colors.primary.main}`,
             '&:hover': { color: `${theme.colors.primary.dark}` }
           }}
-          button
         >
           <ListItemText primary="#software_development" />
-        </ListItem>
+        </ListItemButton>
         <Divider />
-        <ListItem
+        <ListItemButton
           sx={{
             color: `${theme.colors.primary.main}`,
             '&:hover': { color: `${theme.colors.primary.dark}` }
           }}
-          button
         >
           <ListItemText primary="#TrendingInfuencers" />
-        </ListItem>
+        </ListItemButton>
         <Divider />
-        <ListItem
+        <ListItemButton
           sx={{
             color: `${theme.colors.primary.main}`,
             '&:hover': { color: `${theme.colors.primary.dark}` }
           }}
-          button
         >
           <ListItemText primary="#investorsWatch2022" />
-        </ListItem>
+        </ListItemButton>
         <Divider />
         <ListSubheader>
           <Typography
+            variant="h4"
             sx={{
+              color: 'text.primary',
               py: 1.5
             }}
-            variant="h4"
-            color="text.primary"
           >
             {t('Groups')}
           </Typography>
         </ListSubheader>
         <Divider />
-        <ListItem button>
+        <ListItemButton>
           <ListItemAvatar>
             <Avatar
               sx={{
@@ -102,15 +98,17 @@ function PopularTags() {
             </Avatar>
           </ListItemAvatar>
           <ListItemText
-            primaryTypographyProps={{
-              variant: 'h5',
-              color: `${theme.colors.alpha.black[100]}`
-            }}
             primary="Web Designers Lounge"
+            slotProps={{
+              primary: {
+                variant: 'h5',
+                color: `${theme.colors.alpha.black[100]}`
+              }
+            }}
           />
-        </ListItem>
+        </ListItemButton>
         <Divider />
-        <ListItem button>
+        <ListItemButton>
           <ListItemAvatar>
             <Avatar
               sx={{
@@ -124,15 +122,17 @@ function PopularTags() {
             </Avatar>
           </ListItemAvatar>
           <ListItemText
-            primaryTypographyProps={{
-              variant: 'h5',
-              color: `${theme.colors.alpha.black[100]}`
-            }}
             primary="Writer’s Digest Daily"
+            slotProps={{
+              primary: {
+                variant: 'h5',
+                color: `${theme.colors.alpha.black[100]}`
+              }
+            }}
           />
-        </ListItem>
+        </ListItemButton>
         <Divider />
-        <ListItem button>
+        <ListItemButton>
           <ListItemAvatar>
             <Avatar
               sx={{
@@ -143,13 +143,15 @@ function PopularTags() {
             />
           </ListItemAvatar>
           <ListItemText
-            primaryTypographyProps={{
-              variant: 'h5',
-              color: `${theme.colors.alpha.black[100]}`
-            }}
             primary="Google Developers"
+            slotProps={{
+              primary: {
+                variant: 'h5',
+                color: `${theme.colors.alpha.black[100]}`
+              }
+            }}
           />
-        </ListItem>
+        </ListItemButton>
       </ListWrapper>
     </Card>
   );

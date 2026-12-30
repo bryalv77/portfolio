@@ -88,7 +88,13 @@ function TopAgents1() {
         >
           <DotLegend style={{ background: theme.colors.error.main }} />
           {t('online')}
-          <Typography variant="body1" color="text.secondary" component="span">
+          <Typography
+            variant="body1"
+            component="span"
+            sx={{
+              color: 'text.secondary'
+            }}
+          >
             &nbsp; - 3:53
           </Typography>
         </Typography>
@@ -100,7 +106,11 @@ function TopAgents1() {
         }}
       >
         <Grid spacing={3} container>
-          <Grid item sm={6}>
+          <Grid
+            size={{
+              sm: 6
+            }}
+          >
             <Typography
               variant="caption"
               sx={{
@@ -112,9 +122,9 @@ function TopAgents1() {
             </Typography>
             <Box>
               <Typography
-                color="text.primary"
                 variant="h2"
                 sx={{
+                  color: 'text.primary',
                   pr: 0.5,
                   display: 'inline-flex'
                 }}
@@ -122,9 +132,9 @@ function TopAgents1() {
                 3
               </Typography>
               <Typography
-                color="text.secondary"
                 variant="h4"
                 sx={{
+                  color: 'text.secondary',
                   pr: 2,
                   display: 'inline-flex'
                 }}
@@ -138,7 +148,11 @@ function TopAgents1() {
               />
             </Box>
           </Grid>
-          <Grid item sm={6}>
+          <Grid
+            size={{
+              sm: 6
+            }}
+          >
             <Typography
               variant="caption"
               sx={{
@@ -148,7 +162,12 @@ function TopAgents1() {
             >
               {t('Productivity')}
             </Typography>
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarPrimary>
                 <WorkTwoToneIcon />
               </AvatarPrimary>

@@ -51,8 +51,8 @@ const BoxUpgrade = styled(Box)(
   ({ theme }) => `
     background: ${theme.colors.gradients.black1};
     padding: ${theme.spacing(3)} ${theme.spacing(17)} ${theme.spacing(
-    3
-  )} ${theme.spacing(3)};
+      3
+    )} ${theme.spacing(3)};
     position: relative;
     border-radius: ${theme.general.borderRadius};
     
@@ -74,7 +74,11 @@ function HealthcareSidebar() {
   };
 
   return (
-    <Box p={3}>
+    <Box
+      sx={{
+        p: 3
+      }}
+    >
       <Button
         href="/dashboards/healthcare/hospital"
         variant="contained"
@@ -101,7 +105,14 @@ function HealthcareSidebar() {
           alt={user.name}
           src={user.avatar}
         />
-        <Typography variant="h3" lineHeight={1} gutterBottom noWrap>
+        <Typography
+          variant="h3"
+          gutterBottom
+          noWrap
+          sx={{
+            lineHeight: 1
+          }}
+        >
           {user.name}
         </Typography>
         <Typography variant="subtitle2" noWrap>
@@ -115,8 +126,12 @@ function HealthcareSidebar() {
       />
       <Box>
         <Grid container spacing={0}>
-          <Grid xs={12} md item>
-            <Box p={2}>
+          <Grid size={12}>
+            <Box
+              sx={{
+                p: 2
+              }}
+            >
               <Typography
                 variant="h4"
                 sx={{
@@ -152,8 +167,12 @@ function HealthcareSidebar() {
               flexItem
             />
           </Box>
-          <Grid xs={12} md item>
-            <Box p={2}>
+          <Grid size={12}>
+            <Box
+              sx={{
+                p: 2
+              }}
+            >
               <Typography
                 variant="h4"
                 sx={{

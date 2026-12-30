@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useEffect } from 'react';
 
 import { ListSubheader, Box, List, styled } from '@mui/material';
@@ -18,7 +19,6 @@ const MenuWrapper = styled(Box)(
     }
 
     .MuiListSubheader-root {
-      text-transform: uppercase;
       font-weight: bold;
       font-size: ${theme.typography.pxToRem(12)};
       color: ${theme.sidebar.menuItemIconColor};
@@ -45,7 +45,6 @@ const SubMenuWrapper = styled(Box)(
             background: ${theme.colors.primary.main};
             font-size: ${theme.typography.pxToRem(10)};
             font-weight: bold;
-            text-transform: uppercase;
             color: ${theme.palette.primary.contrastText};
           }
         }

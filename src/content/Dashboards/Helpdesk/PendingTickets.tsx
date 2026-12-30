@@ -174,7 +174,12 @@ function PendingTickets() {
                   </Box>
                 </TableCell>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Badge
                       anchorOrigin={{
                         vertical: 'bottom',
@@ -269,7 +274,12 @@ function PendingTickets() {
                   </Box>
                 </TableCell>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Badge
                       anchorOrigin={{
                         vertical: 'bottom',
@@ -366,7 +376,12 @@ function PendingTickets() {
                   </Box>
                 </TableCell>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Badge
                       anchorOrigin={{
                         vertical: 'bottom',
@@ -452,7 +467,11 @@ function PendingTickets() {
           </Table>
         </TableContainer>
       </Box>
-      <Box p={2}>
+      <Box
+        sx={{
+          p: 2
+        }}
+      >
         <TablePagination
           component="div"
           count={100}

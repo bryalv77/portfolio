@@ -112,8 +112,8 @@ const NavigationMenuItem: FC<NavigationMenuItemProps> = ({
   link,
   icon: Icon,
   badge,
-  open: openParent,
-  active,
+  open: openParent = false,
+  active = false,
   name,
   ...rest
 }) => {
@@ -193,22 +193,21 @@ const NavigationMenuItem: FC<NavigationMenuItemProps> = ({
 
   return (
     <ListItem component="div" key={name} {...rest}>
-      <NextLink href={link} passHref>
-        <IconButton
-          disableRipple
-          component="a"
-          className={clsx({ 'Mui-active': active })}
-          onClick={closeSidebar}
-        >
-          {Icon && <Icon />}
-          <span className="name-wrapper">{name}</span>
-          {badge === '' ? (
-            <Badge color="primary" variant="dot" />
-          ) : (
-            <Badge badgeContent={badge} />
-          )}
-        </IconButton>
-      </NextLink>
+      <IconButton
+        disableRipple
+        component={NextLink}
+        href={link}
+        className={clsx({ 'Mui-active': active })}
+        onClick={closeSidebar}
+      >
+        {Icon && <Icon />}
+        <span className="name-wrapper">{name}</span>
+        {badge === '' ? (
+          <Badge color="primary" variant="dot" />
+        ) : (
+          <Badge badgeContent={badge} />
+        )}
+      </IconButton>
     </ListItem>
   );
 };
@@ -221,11 +220,6 @@ NavigationMenuItem.propTypes = {
   badge: PropTypes.string,
   open: PropTypes.bool,
   name: PropTypes.string.isRequired
-};
-
-NavigationMenuItem.defaultProps = {
-  open: false,
-  active: false
 };
 
 export default NavigationMenuItem;

@@ -75,25 +75,35 @@ function DashboardHealthcareContent() {
   );
 
   return (
-    <Box display="flex">
+    <Box
+      sx={{
+        display: 'flex'
+      }}
+    >
       <MainContentWrapper>
         <Grid
-          sx={{
-            px: 4
-          }}
           container
           direction="row"
-          justifyContent="center"
-          alignItems="stretch"
           spacing={4}
+          sx={{
+            justifyContent: 'center',
+            alignItems: 'stretch',
+            px: 4
+          }}
         >
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
-              <Box mt={3}>
+              <Box
+                sx={{
+                  mt: 3
+                }}
+              >
                 <PageHeader />
               </Box>
               <IconButtonToggle
@@ -108,19 +118,29 @@ function DashboardHealthcareContent() {
               </IconButtonToggle>
             </Box>
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <AccountVerification />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Appointments />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <PrescriptionRequests />
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Consultations />
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Cancelled />
           </Grid>
         </Grid>

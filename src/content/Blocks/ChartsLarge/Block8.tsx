@@ -36,7 +36,7 @@ function Block8() {
 
   const chart3Options: ApexOptions = {
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       colors: [
         theme.colors.info.main,
         theme.colors.error.main,
@@ -114,10 +114,12 @@ function Block8() {
   return (
     <Card>
       <Box
-        display="flex"
-        alignItems="center"
-        p={3}
-        justifyContent="space-between"
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          p: 3,
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography
@@ -132,9 +134,11 @@ function Block8() {
           </Typography>
           <Typography
             component="div"
-            fontWeight="normal"
-            color="text.secondary"
             variant="h5"
+            sx={{
+              fontWeight: 'normal',
+              color: 'text.secondary'
+            }}
           >
             {t('Last 7 days sales statistics report')}
           </Typography>
@@ -164,73 +168,133 @@ function Block8() {
               flexItem
             />
           }
-          justifyContent="space-evenly"
-          alignItems="center"
           spacing={4}
+          sx={{
+            justifyContent: 'space-evenly',
+            alignItems: 'center'
+          }}
         >
-          <Box py={2} textAlign="center">
+          <Box
+            sx={{
+              py: 2,
+              textAlign: 'center'
+            }}
+          >
             <Typography
               variant="h4"
-              fontWeight="normal"
-              color="text.secondary"
               gutterBottom
+              sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary'
+              }}
             >
               {t("Today's Earnings")}
             </Typography>
-            <Box display="flex" alignItems="center" justifyContent="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
+            >
               <DotLegend
                 style={{
                   background: `${theme.colors.info.main}`
                 }}
               />
-              <Typography color="text.primary" variant="h4">
+              <Typography
+                variant="h4"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 <small>$</small>8,685
               </Typography>
             </Box>
           </Box>
-          <Box py={2} textAlign="center">
+          <Box
+            sx={{
+              py: 2,
+              textAlign: 'center'
+            }}
+          >
             <Typography
               variant="h4"
-              fontWeight="normal"
-              color="text.secondary"
               gutterBottom
+              sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary'
+              }}
             >
               {t('Current Week')}
             </Typography>
-            <Box display="flex" alignItems="center" justifyContent="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
+            >
               <DotLegend
                 style={{
                   background: `${theme.colors.success.main}`
                 }}
               />
-              <Typography color="text.primary" variant="h4">
+              <Typography
+                variant="h4"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 <small>$</small>34,543
               </Typography>
             </Box>
           </Box>
-          <Box py={2} textAlign="center">
+          <Box
+            sx={{
+              py: 2,
+              textAlign: 'center'
+            }}
+          >
             <Typography
               variant="h4"
-              fontWeight="normal"
-              color="text.secondary"
               gutterBottom
+              sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary'
+              }}
             >
               {t('Previous Week')}
             </Typography>
-            <Box display="flex" alignItems="center" justifyContent="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
+            >
               <DotLegend
                 style={{
                   background: `${theme.colors.error.main}`
                 }}
               />
-              <Typography color="text.primary" variant="h4">
+              <Typography
+                variant="h4"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 <small>$</small>76,645
               </Typography>
             </Box>
           </Box>
         </Stack>
       </CardWrapper>
-      <Box px={3}>
+      <Box
+        sx={{
+          px: 3
+        }}
+      >
         <Chart
           options={chart3Options}
           series={chart3Data}

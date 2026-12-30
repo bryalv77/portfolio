@@ -19,8 +19,10 @@ function PageHeader() {
       <Typography
         align="center"
         variant="h4"
-        fontWeight="normal"
-        color="text.secondary"
+        sx={{
+          fontWeight: 'normal',
+          color: 'text.secondary'
+        }}
       >
         {t('Find your dream job, fast and easy!')}
       </Typography>

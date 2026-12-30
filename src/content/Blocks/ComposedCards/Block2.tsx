@@ -98,24 +98,30 @@ function Block2() {
             backgroundImage: 'url("/static/images/placeholders/covers/5.jpg")'
           }}
         />
-        <BoxComposedContent py={3}>
+        <BoxComposedContent sx={{ py: 3 }}>
           <Typography
-            textAlign="center"
+            variant="h3"
             sx={{
+              textAlign: 'center',
               pb: 1
             }}
-            variant="h3"
           >
             {t('Recent Orders')}
           </Typography>
-          <Typography textAlign="center" fontWeight="normal" variant="h4">
+          <Typography
+            variant="h4"
+            sx={{
+              textAlign: 'center',
+              fontWeight: 'normal'
+            }}
+          >
             {t('Check latest status updates')}
           </Typography>
         </BoxComposedContent>
       </BoxComposed>
       <Box
-        py={2}
         sx={{
+          py: 2,
           height: 493
         }}
       >
@@ -136,7 +142,13 @@ function Block2() {
                       pl: 0
                     }}
                   >
-                    <Box pb={0.5} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        pb: 0.5,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Text color="success">
                         <ArrowUpwardTwoToneIcon fontSize="small" />
                       </Text>
@@ -170,7 +182,13 @@ function Block2() {
                       pl: 0
                     }}
                   >
-                    <Box pb={0.5} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        pb: 0.5,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Text color="error">
                         <ArrowDownwardTwoToneIcon fontSize="small" />
                       </Text>
@@ -204,7 +222,13 @@ function Block2() {
                       pl: 0
                     }}
                   >
-                    <Box pb={0.5} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        pb: 0.5,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Text color="success">
                         <ArrowUpwardTwoToneIcon fontSize="small" />
                       </Text>
@@ -238,7 +262,13 @@ function Block2() {
                       pl: 0
                     }}
                   >
-                    <Box pb={0.5} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        pb: 0.5,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Text color="success">
                         <ArrowUpwardTwoToneIcon fontSize="small" />
                       </Text>
@@ -273,7 +303,13 @@ function Block2() {
                       pl: 0
                     }}
                   >
-                    <Box pb={0.5} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        pb: 0.5,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Text color="success">
                         <ArrowUpwardTwoToneIcon fontSize="small" />
                       </Text>
@@ -307,7 +343,13 @@ function Block2() {
                       pl: 0
                     }}
                   >
-                    <Box pb={0.5} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        pb: 0.5,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Text color="error">
                         <ArrowDownwardTwoToneIcon fontSize="small" />
                       </Text>
@@ -341,7 +383,13 @@ function Block2() {
                       pl: 0
                     }}
                   >
-                    <Box pb={0.5} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        pb: 0.5,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Text color="success">
                         <ArrowUpwardTwoToneIcon fontSize="small" />
                       </Text>
@@ -375,7 +423,13 @@ function Block2() {
                       pl: 0
                     }}
                   >
-                    <Box pb={0.5} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        pb: 0.5,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Text color="success">
                         <ArrowUpwardTwoToneIcon fontSize="small" />
                       </Text>
@@ -409,7 +463,13 @@ function Block2() {
                       pl: 0
                     }}
                   >
-                    <Box pb={0.5} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        pb: 0.5,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Text color="error">
                         <ArrowDownwardTwoToneIcon fontSize="small" />
                       </Text>
@@ -443,7 +503,13 @@ function Block2() {
                       pl: 0
                     }}
                   >
-                    <Box pb={0.5} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        pb: 0.5,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Text color="success">
                         <ArrowUpwardTwoToneIcon fontSize="small" />
                       </Text>

@@ -1,4 +1,4 @@
-import { Box, Card, Grid, Typography, alpha, useTheme } from '@mui/material';
+import { Box, Card, Grid, Typography, useTheme } from '@mui/material';
 
 import { useTranslation } from 'react-i18next';
 import CountUp from 'react-countup';
@@ -9,26 +9,27 @@ function Block1() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             p: 2,
-            boxShadow: `
-                    0 0.47rem 2.2rem ${alpha(theme.colors.success.main, 0.04)}, 
-                    0 0.94rem 1.4rem ${alpha(theme.colors.success.main, 0.04)}, 
-                    0 0.25rem 0.54rem ${alpha(
-                      theme.colors.success.main,
-                      0.06
-                    )}, 
-                    0 0.13rem 0.19rem ${alpha(theme.colors.success.main, 0.04)}`
+            boxShadow: theme.shadows[2]
           }}
         >
           <Typography variant="subtitle2">{t('Expenses')}</Typography>
           <Box
-            pt={1.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pt: 1.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               variant="h2"
@@ -59,26 +60,27 @@ function Block1() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             p: 2,
-            boxShadow: `
-                    0 0.47rem 2.2rem ${alpha(theme.colors.warning.main, 0.04)}, 
-                    0 0.94rem 1.4rem ${alpha(theme.colors.warning.main, 0.04)}, 
-                    0 0.25rem 0.54rem ${alpha(
-                      theme.colors.warning.main,
-                      0.06
-                    )}, 
-                    0 0.13rem 0.19rem ${alpha(theme.colors.warning.main, 0.04)}`
+            boxShadow: theme.shadows[2]
           }}
         >
           <Typography variant="subtitle2">{t('Expenses')}</Typography>
           <Box
-            pt={1.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pt: 1.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               variant="h2"
@@ -109,23 +111,27 @@ function Block1() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             p: 2,
-            boxShadow: `
-                    0 0.47rem 2.2rem ${alpha(theme.colors.info.main, 0.04)}, 
-                    0 0.94rem 1.4rem ${alpha(theme.colors.info.main, 0.04)}, 
-                    0 0.25rem 0.54rem ${alpha(theme.colors.info.main, 0.06)}, 
-                    0 0.13rem 0.19rem ${alpha(theme.colors.info.main, 0.04)}`
+            boxShadow: theme.shadows[2]
           }}
         >
           <Typography variant="subtitle2">{t('Income')}</Typography>
           <Box
-            pt={1.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pt: 1.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               variant="h2"
@@ -156,23 +162,27 @@ function Block1() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             p: 2,
-            boxShadow: `
-                    0 0.47rem 2.2rem ${alpha(theme.colors.error.main, 0.04)}, 
-                    0 0.94rem 1.4rem ${alpha(theme.colors.error.main, 0.04)}, 
-                    0 0.25rem 0.54rem ${alpha(theme.colors.error.main, 0.06)}, 
-                    0 0.13rem 0.19rem ${alpha(theme.colors.error.main, 0.04)}`
+            boxShadow: theme.shadows[2]
           }}
         >
           <Typography variant="subtitle2">{t('Visitors')}</Typography>
           <Box
-            pt={1.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pt: 1.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               variant="h2"

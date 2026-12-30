@@ -57,13 +57,22 @@ function Block1() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.primary.main}`
           }}
         >
-          <Box p={2}>
+          <Box
+            sx={{
+              p: 2
+            }}
+          >
             <Link
               href="#"
               color="text.primary"
@@ -80,7 +89,12 @@ function Block1() {
             >
               Create Figma design files
             </Link>
-            <Box mt={1.5} display="flex">
+            <Box
+              sx={{
+                mt: 1.5,
+                display: 'flex'
+              }}
+            >
               <Avatar
                 variant="rounded"
                 sx={{
@@ -98,7 +112,11 @@ function Block1() {
               >
                 JK
               </Avatar>
-              <Box mr={0.5}>
+              <Box
+                sx={{
+                  mr: 0.5
+                }}
+              >
                 <Badge
                   color="success"
                   anchorOrigin={{
@@ -152,15 +170,20 @@ function Block1() {
           </Box>
           <Divider />
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
-            p={2}
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              p: 2,
               background: `${theme.colors.alpha.black[5]}`
             }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <IconButtonWrapper
                 size="small"
                 sx={{
@@ -232,14 +255,23 @@ function Block1() {
           </Box>
         </CardBorderBottom>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <CardBorderTop
           sx={{
             textAlign: 'center',
             borderTopColor: `${theme.colors.success.main}`
           }}
         >
-          <Box p={2}>
+          <Box
+            sx={{
+              p: 2
+            }}
+          >
             <Link
               href="#"
               color="text.primary"
@@ -290,15 +322,20 @@ function Block1() {
           </Box>
           <Divider />
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
-            p={1.16}
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              p: 1.16,
               background: `${theme.colors.alpha.black[5]}`
             }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <IconButtonWrapper
                 size="small"
                 sx={{
@@ -370,13 +407,22 @@ function Block1() {
           </Box>
         </CardBorderTop>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.error.main}`
           }}
         >
-          <Box p={2}>
+          <Box
+            sx={{
+              p: 2
+            }}
+          >
             <Link
               href="#"
               color="text.primary"
@@ -393,8 +439,17 @@ function Block1() {
             >
               Release new features
             </Link>
-            <Box mt={1.5} display="flex">
-              <Box mr={0.5}>
+            <Box
+              sx={{
+                mt: 1.5,
+                display: 'flex'
+              }}
+            >
+              <Box
+                sx={{
+                  mr: 0.5
+                }}
+              >
                 <Badge
                   color="primary"
                   anchorOrigin={{
@@ -454,15 +509,20 @@ function Block1() {
           </Box>
           <Divider />
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
-            p={1.5}
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              p: 1.5,
               background: `${theme.colors.alpha.black[5]}`
             }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <IconButtonWrapper
                 size="small"
                 sx={{
@@ -534,14 +594,23 @@ function Block1() {
           </Box>
         </CardBorderBottom>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             background: `${theme.colors.gradients.blue3}`
           }}
           variant="outlined"
         >
-          <Box p={2}>
+          <Box
+            sx={{
+              p: 2
+            }}
+          >
             <Link
               href="#"
               sx={{
@@ -557,7 +626,12 @@ function Block1() {
             >
               Create Figma design files
             </Link>
-            <Box mt={1.5} display="flex">
+            <Box
+              sx={{
+                mt: 1.5,
+                display: 'flex'
+              }}
+            >
               <Avatar
                 variant="rounded"
                 sx={{
@@ -577,7 +651,11 @@ function Block1() {
               >
                 JK
               </Avatar>
-              <Box mr={0.5}>
+              <Box
+                sx={{
+                  mr: 0.5
+                }}
+              >
                 <Badge
                   color="success"
                   anchorOrigin={{
@@ -641,15 +719,20 @@ function Block1() {
             }}
           />
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
-            p={2}
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              p: 2,
               background: `${theme.colors.alpha.trueWhite[5]}`
             }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <IconButtonWrapper
                 size="small"
                 sx={{
@@ -724,7 +807,12 @@ function Block1() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             background: `${theme.colors.gradients.black2}`,
@@ -732,7 +820,11 @@ function Block1() {
           }}
           variant="outlined"
         >
-          <Box p={2}>
+          <Box
+            sx={{
+              p: 2
+            }}
+          >
             <Link
               href="#"
               sx={{
@@ -748,7 +840,13 @@ function Block1() {
             >
               Implements package.json update
             </Link>
-            <Box display="flex" mt={1.5} justifyContent="center">
+            <Box
+              sx={{
+                display: 'flex',
+                mt: 1.5,
+                justifyContent: 'center'
+              }}
+            >
               <Avatar
                 sx={{
                   width: 44,
@@ -788,15 +886,20 @@ function Block1() {
             }}
           />
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
-            p={1.5}
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              p: 1.5,
               background: `${theme.colors.alpha.trueWhite[5]}`
             }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <IconButtonWrapper
                 size="small"
                 sx={{
@@ -871,14 +974,23 @@ function Block1() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             background: `${theme.colors.gradients.black1}`
           }}
           variant="outlined"
         >
-          <Box p={2}>
+          <Box
+            sx={{
+              p: 2
+            }}
+          >
             <Link
               href="#"
               sx={{
@@ -894,8 +1006,17 @@ function Block1() {
             >
               Release new features
             </Link>
-            <Box mt={1.5} display="flex">
-              <Box mr={0.5}>
+            <Box
+              sx={{
+                mt: 1.5,
+                display: 'flex'
+              }}
+            >
+              <Box
+                sx={{
+                  mr: 0.5
+                }}
+              >
                 <Badge
                   color="primary"
                   anchorOrigin={{
@@ -969,15 +1090,20 @@ function Block1() {
             }}
           />
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
-            p={1.5}
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              p: 1.5,
               background: `${theme.colors.alpha.trueWhite[5]}`
             }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <IconButtonWrapper
                 size="small"
                 sx={{

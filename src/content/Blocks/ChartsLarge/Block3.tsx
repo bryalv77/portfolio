@@ -40,7 +40,7 @@ function Block3() {
 
   const chart3Options: ApexOptions = {
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       colors: [
         theme.colors.primary.main,
         theme.colors.alpha.black[70],
@@ -138,12 +138,19 @@ function Block3() {
       <Divider />
       <CardContent sx={{ p: 4 }}>
         <Grid container spacing={4}>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Typography
               component="div"
-              color="text.secondary"
               variant="h4"
               gutterBottom
+              sx={{
+                color: 'text.secondary'
+              }}
             >
               {t('YoY Income')}
             </Typography>
@@ -151,12 +158,19 @@ function Block3() {
               <small>$</small> 165,594.00
             </Typography>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Typography
               component="div"
-              color="text.secondary"
               variant="h4"
               gutterBottom
+              sx={{
+                color: 'text.secondary'
+              }}
             >
               {t('Best Seller')}
             </Typography>
@@ -164,12 +178,19 @@ function Block3() {
               Macbook PRO 14" 2021
             </Typography>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Typography
               component="div"
-              color="text.secondary"
               variant="h4"
               gutterBottom
+              sx={{
+                color: 'text.secondary'
+              }}
             >
               {t('Orders Volume')}
             </Typography>
@@ -177,12 +198,17 @@ function Block3() {
               45,954
             </Typography>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Typography
               component="div"
-              color="text.secondary"
               variant="h4"
               sx={{
+                color: 'text.secondary',
                 pb: 1
               }}
             >

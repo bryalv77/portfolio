@@ -25,12 +25,20 @@ const PageHeader: FC<PageHeaderProps> = ({ invoice }) => {
 
   return (
     <Container maxWidth="lg">
-      <Grid container justifyContent="space-between" alignItems="center">
-        <Grid item>
+      <Grid
+        container
+        sx={{
+          justifyContent: 'space-between',
+          alignItems: 'center'
+        }}
+      >
+        <Grid>
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Tooltip arrow placement="top" title={t('Go back')}>
               <IconButton
@@ -61,14 +69,18 @@ const PageHeader: FC<PageHeaderProps> = ({ invoice }) => {
                 <Link color="inherit" href="#">
                   {t('Invoices')}
                 </Link>
-                <Typography color="text.primary">
+                <Typography
+                  sx={{
+                    color: 'text.primary'
+                  }}
+                >
                   {t('Invoice')} #{invoice.number}
                 </Typography>
               </Breadcrumbs>
             </Box>
           </Box>
         </Grid>
-        <Grid item>
+        <Grid>
           <Button
             sx={{
               mt: { xs: 2, sm: 0 }

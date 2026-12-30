@@ -14,17 +14,24 @@ function Block5() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 3
           }}
         >
           <Box
-            pb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography gutterBottom component="div" variant="caption">
@@ -45,7 +52,12 @@ function Block5() {
               <AccountBoxTwoToneIcon />
             </Avatar>
           </Box>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               variant="subtitle2"
               sx={{
@@ -69,17 +81,24 @@ function Block5() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 3
           }}
         >
           <Box
-            pb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography gutterBottom component="div" variant="caption">
@@ -100,7 +119,12 @@ function Block5() {
               <AddAlertTwoToneIcon />
             </Avatar>
           </Box>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               variant="subtitle2"
               sx={{
@@ -124,17 +148,24 @@ function Block5() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 3
           }}
         >
           <Box
-            pb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography gutterBottom component="div" variant="caption">
@@ -155,7 +186,12 @@ function Block5() {
               <ThumbUpTwoToneIcon />
             </Avatar>
           </Box>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               variant="subtitle2"
               sx={{

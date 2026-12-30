@@ -117,9 +117,9 @@ function RecoverPasswordBasic() {
               </Typography>
               <Typography
                 variant="h4"
-                color="text.secondary"
-                fontWeight="normal"
                 sx={{
+                  color: 'text.secondary',
+                  fontWeight: 'normal',
                   mb: 3
                 }}
               >
@@ -202,12 +202,19 @@ function RecoverPasswordBasic() {
               )}
             </Formik>
           </Card>
-          <Box mt={3} textAlign="right">
+          <Box
+            sx={{
+              mt: 3,
+              textAlign: 'right'
+            }}
+          >
             <Typography
               component="span"
               variant="subtitle2"
-              color="text.primary"
-              fontWeight="bold"
+              sx={{
+                color: 'text.primary',
+                fontWeight: 'bold'
+              }}
             >
               {t('Want to try to sign in again?')}
             </Typography>{' '}
@@ -226,9 +233,9 @@ function RecoverPasswordBasic() {
         open={openDialog}
         maxWidth="sm"
         fullWidth
-        TransitionComponent={Transition}
         keepMounted
         onClose={handleCloseDialog}
+        slots={{ transition: Transition }}
       >
         <Box
           sx={{

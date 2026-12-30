@@ -47,15 +47,6 @@ function Traffic() {
       }
     },
     fill: {
-      gradient: {
-        shade: 'light',
-        type: 'vertical',
-        shadeIntensity: 0.6,
-        inverseColors: false,
-        opacityFrom: 0.9,
-        opacityTo: 0,
-        stops: [0, 100]
-      }
     },
     colors: [theme.colors.primary.main],
     dataLabels: {
@@ -148,7 +139,16 @@ function Traffic() {
       />
       <Divider />
       <Grid spacing={0} container>
-        <Grid xs={12} md={5} item display="flex" alignItems="center">
+        <Grid
+          size={{
+            xs: 12,
+            md: 5
+          }}
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <Grid
             container
             sx={{
@@ -156,7 +156,13 @@ function Traffic() {
             }}
             spacing={4}
           >
-            <Grid xs={12} sm={6} md={12} item>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 12
+              }}
+            >
               <Typography
                 variant="caption"
                 noWrap
@@ -187,12 +193,13 @@ function Traffic() {
                 />
               </Box>
             </Grid>
-            <Divider
-              sx={{
-                my: 3
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 12
               }}
-            />
-            <Grid xs={12} sm={6} md={12} item>
+            >
               <Typography
                 variant="caption"
                 sx={{
@@ -225,8 +232,17 @@ function Traffic() {
             </Grid>
           </Grid>
         </Grid>
-        <Grid xs={12} md={7} item>
-          <Box mr={2}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 7
+          }}
+        >
+          <Box
+            sx={{
+              mr: 2
+            }}
+          >
             <Chart
               options={chartOptions}
               series={chartData}

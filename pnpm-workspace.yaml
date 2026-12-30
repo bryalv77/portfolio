@@ -1,8 +1,11 @@
 nodeLinker: hoisted
+overrides:
+  "react-custom-scrollbars-2>react": "$react"
+  "react-custom-scrollbars-2>react-dom": "$react-dom"
 allowBuilds:
+  "@firebase/util": true
   "browser-tabs-lock": true
-  "core-js": true
-  "core-js-pure": true
-  "fsevents": true
   "protobufjs": true
-  "swiper": true
+
+minimumReleaseAgeExclude:
+  - country-flag-icons@1.6.22

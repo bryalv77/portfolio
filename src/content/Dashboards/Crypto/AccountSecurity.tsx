@@ -73,15 +73,19 @@ function AccountSecurity() {
           </ListItemAvatar>
           <ListItemText
             primary={<Text color="black">{t('2FA Authentication')}</Text>}
-            primaryTypographyProps={{
-              variant: 'body1',
-              fontWeight: 'bold',
-              color: 'textPrimary',
-              gutterBottom: true,
-              noWrap: true
-            }}
             secondary={<Text color="error">{t('Disabled')}</Text>}
-            secondaryTypographyProps={{ variant: 'body2', noWrap: true }}
+            slotProps={{
+              primary: {
+                variant: 'body1',
+
+                color: 'textPrimary',
+                gutterBottom: true,
+                noWrap: true,
+                sx: { fontWeight: 'bold' }
+              },
+
+              secondary: { variant: 'body2', noWrap: true }
+            }}
           />
           <Switch
             edge="end"
@@ -103,15 +107,19 @@ function AccountSecurity() {
           </ListItemAvatar>
           <ListItemText
             primary={<Text color="black">{t('Phone Verification')}</Text>}
-            primaryTypographyProps={{
-              variant: 'body1',
-              fontWeight: 'bold',
-              color: 'textPrimary',
-              gutterBottom: true,
-              noWrap: true
-            }}
             secondary={<Text color="success">{t('Active')}</Text>}
-            secondaryTypographyProps={{ variant: 'body2', noWrap: true }}
+            slotProps={{
+              primary: {
+                variant: 'body1',
+
+                color: 'textPrimary',
+                gutterBottom: true,
+                noWrap: true,
+                sx: { fontWeight: 'bold' }
+              },
+
+              secondary: { variant: 'body2', noWrap: true }
+            }}
           />
           <Switch
             edge="end"
@@ -133,15 +141,19 @@ function AccountSecurity() {
           </ListItemAvatar>
           <ListItemText
             primary={<Text color="black">{t('Recovery Email')}</Text>}
-            primaryTypographyProps={{
-              variant: 'body1',
-              fontWeight: 'bold',
-              color: 'textPrimary',
-              gutterBottom: true,
-              noWrap: true
-            }}
             secondary={<Text color="warning">{t('Not completed')}</Text>}
-            secondaryTypographyProps={{ variant: 'body2', noWrap: true }}
+            slotProps={{
+              primary: {
+                variant: 'body1',
+
+                color: 'textPrimary',
+                gutterBottom: true,
+                noWrap: true,
+                sx: { fontWeight: 'bold' }
+              },
+
+              secondary: { variant: 'body2', noWrap: true }
+            }}
           />
           <Switch
             edge="end"

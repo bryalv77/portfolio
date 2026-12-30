@@ -61,12 +61,19 @@ function UpcomingEvents() {
   return (
     <Card>
       <Box
-        p={2}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          p: 2,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
-        <Box display="flex" alignItems="center">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <AvatarPrimary
             sx={{
               mr: 1.5
@@ -92,7 +99,12 @@ function UpcomingEvents() {
         <ListItemWrapper alignItems="flex-start">
           <BoxWrapper className="MuiDate-wrapper">
             <Box>
-              <Typography variant="h2" color="text.primary">
+              <Typography
+                variant="h2"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 23
               </Typography>
               <Typography variant="subtitle2">{t('June')}</Typography>
@@ -101,16 +113,21 @@ function UpcomingEvents() {
           <Box>
             <Typography
               variant="h4"
-              sx={{
-                pt: 1
-              }}
-              color="text.primary"
               noWrap
               gutterBottom
+              sx={{
+                color: 'text.primary',
+                pt: 1
+              }}
             >
               {t('Healthy Body')}
             </Typography>
-            <Typography variant="body1" color="text.secondary">
+            <Typography
+              variant="body1"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t(
                 'You will learn how to have a healthy body and how to stay fit in this event.'
               )}
@@ -121,7 +138,12 @@ function UpcomingEvents() {
         <ListItemWrapper alignItems="flex-start">
           <BoxWrapper className="MuiDate-wrapper">
             <Box>
-              <Typography variant="h2" color="text.primary">
+              <Typography
+                variant="h2"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 30
               </Typography>
               <Typography variant="subtitle2">{t('July')}</Typography>
@@ -130,16 +152,21 @@ function UpcomingEvents() {
           <Box>
             <Typography
               variant="h4"
-              sx={{
-                pt: 1
-              }}
-              color="text.primary"
               noWrap
               gutterBottom
+              sx={{
+                color: 'text.primary',
+                pt: 1
+              }}
             >
               {t('Healthy Nutrition - The Power is in You')}
             </Typography>
-            <Typography variant="body1" color="text.secondary">
+            <Typography
+              variant="body1"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t(
                 'Three day course that will help you harness your inner power in order to have a healthier life.'
               )}
@@ -150,7 +177,12 @@ function UpcomingEvents() {
         <ListItemWrapper alignItems="flex-start">
           <BoxWrapper className="MuiDate-wrapper">
             <Box>
-              <Typography variant="h2" color="text.primary">
+              <Typography
+                variant="h2"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 14
               </Typography>
               <Typography variant="subtitle2">{t('August')}</Typography>
@@ -159,16 +191,21 @@ function UpcomingEvents() {
           <Box>
             <Typography
               variant="h4"
-              sx={{
-                pt: 1
-              }}
-              color="text.primary"
               noWrap
               gutterBottom
+              sx={{
+                color: 'text.primary',
+                pt: 1
+              }}
             >
               {t('Mindfulness Online Course')}
             </Typography>
-            <Typography variant="body1" color="text.secondary">
+            <Typography
+              variant="body1"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t(
                 'Learn how to better manage the stresses of daily life, improve your overall health.'
               )}
@@ -177,7 +214,11 @@ function UpcomingEvents() {
         </ListItemWrapper>
       </List>
       <Divider />
-      <Box p={2}>
+      <Box
+        sx={{
+          p: 2
+        }}
+      >
         <Button
           variant="outlined"
           size="small"

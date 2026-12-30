@@ -96,10 +96,12 @@ function Block5() {
   return (
     <Card variant="outlined">
       <Box
-        p={3}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          p: 3,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography gutterBottom variant="h4">
@@ -131,10 +133,12 @@ function Block5() {
                   }}
                 >
                   <Box
-                    display="flex"
-                    mb={0.6}
-                    alignItems="center"
-                    justifyContent="space-between"
+                    sx={{
+                      display: 'flex',
+                      mb: 0.6,
+                      alignItems: 'center',
+                      justifyContent: 'space-between'
+                    }}
                   >
                     <Typography variant="h4">{t(item.title)}</Typography>
                     <Typography
@@ -151,12 +155,12 @@ function Block5() {
                     value={item.progress}
                   />
                   <Box
-                    display="flex"
                     sx={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'space-between',
                       pt: 0.4
                     }}
-                    alignItems="center"
-                    justifyContent="space-between"
                   >
                     <Typography variant="subtitle1">0</Typography>
                     <Typography variant="subtitle1">100%</Typography>

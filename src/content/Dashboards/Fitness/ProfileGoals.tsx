@@ -86,7 +86,12 @@ function ProfileGoals() {
         p: 3
       }}
     >
-      <Box display="flex" alignItems="center">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Avatar
           sx={{
             mr: 2,
@@ -112,17 +117,21 @@ function ProfileGoals() {
       </Box>
 
       <Stack
+        direction="row"
+        divider={<Divider orientation="vertical" flexItem />}
+        spacing={0}
         sx={{
+          justifyContent: 'space-evenly',
+          alignItems: 'center',
           mt: 4,
           mb: 3
         }}
-        direction="row"
-        divider={<Divider orientation="vertical" flexItem />}
-        justifyContent="space-evenly"
-        alignItems="center"
-        spacing={0}
       >
-        <Box p={2}>
+        <Box
+          sx={{
+            p: 2
+          }}
+        >
           <Typography align="center" variant="h3" gutterBottom>
             79
             <Typography variant="h4" component="span">
@@ -133,7 +142,11 @@ function ProfileGoals() {
             {t('weight')}
           </Typography>
         </Box>
-        <Box p={2}>
+        <Box
+          sx={{
+            p: 2
+          }}
+        >
           <Typography align="center" variant="h3" gutterBottom>
             182
             <Typography variant="h4" component="span">
@@ -144,7 +157,11 @@ function ProfileGoals() {
             {t('height')}
           </Typography>
         </Box>
-        <Box p={2}>
+        <Box
+          sx={{
+            p: 2
+          }}
+        >
           <Typography align="center" variant="h3" gutterBottom>
             24
             <Typography variant="h4" component="span">
@@ -157,10 +174,12 @@ function ProfileGoals() {
         </Box>
       </Stack>
       <Box
-        mb={3}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          mb: 3,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Typography variant="h4">{t('Your Goals')}</Typography>
         <Button
@@ -200,7 +219,12 @@ function ProfileGoals() {
         </Menu>
       </Box>
       <Grid spacing={3} container>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <GoalsBox
             sx={{
               background: theme.colors.gradients.blue1
@@ -221,20 +245,13 @@ function ProfileGoals() {
               <Box>
                 <TypographyPrimary
                   variant="h3"
-                  fontWeight="bold"
-                  sx={{
-                    pr: 0.5,
-                    display: 'inline-flex'
-                  }}
+                  sx={{ fontWeight: 'bold', pr: 0.5, display: 'inline-flex' }}
                 >
                   4.2
                 </TypographyPrimary>
                 <TypographyPrimary
                   variant="body2"
-                  fontWeight="bold"
-                  sx={{
-                    display: 'inline-flex'
-                  }}
+                  sx={{ fontWeight: 'bold', display: 'inline-flex' }}
                 >
                   / 10 kg
                 </TypographyPrimary>
@@ -255,7 +272,12 @@ function ProfileGoals() {
             </Box>
           </GoalsBox>
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <GoalsBox
             sx={{
               background: theme.colors.gradients.blue3
@@ -276,20 +298,13 @@ function ProfileGoals() {
               <Box>
                 <TypographyPrimary
                   variant="h3"
-                  fontWeight="bold"
-                  sx={{
-                    pr: 0.5,
-                    display: 'inline-flex'
-                  }}
+                  sx={{ fontWeight: 'bold', pr: 0.5, display: 'inline-flex' }}
                 >
                   37
                 </TypographyPrimary>
                 <TypographyPrimary
                   variant="body2"
-                  fontWeight="bold"
-                  sx={{
-                    display: 'inline-flex'
-                  }}
+                  sx={{ fontWeight: 'bold', display: 'inline-flex' }}
                 >
                   / 59 hours
                 </TypographyPrimary>

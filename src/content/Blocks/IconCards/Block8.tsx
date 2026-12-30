@@ -76,7 +76,12 @@ function Block8() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -88,7 +93,11 @@ function Block8() {
           <AvatarSuccess variant="rounded">
             <AssessmentTwoToneIcon fontSize="large" />
           </AvatarSuccess>
-          <Box p={3.5}>
+          <Box
+            sx={{
+              p: 3.5
+            }}
+          >
             <Typography
               variant="h3"
               sx={{
@@ -118,7 +127,12 @@ function Block8() {
           </ButtonWrapper>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -130,7 +144,11 @@ function Block8() {
           <AvatarInfo variant="rounded">
             <SportsBasketballTwoToneIcon fontSize="large" />
           </AvatarInfo>
-          <Box p={3.5}>
+          <Box
+            sx={{
+              p: 3.5
+            }}
+          >
             <Typography
               variant="h3"
               sx={{
@@ -160,7 +178,12 @@ function Block8() {
           </ButtonWrapper>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -172,7 +195,11 @@ function Block8() {
           <AvatarGradient variant="rounded">
             <LocalConvenienceStoreTwoToneIcon fontSize="large" />
           </AvatarGradient>
-          <Box p={3.5}>
+          <Box
+            sx={{
+              p: 3.5
+            }}
+          >
             <Typography
               variant="h3"
               sx={{

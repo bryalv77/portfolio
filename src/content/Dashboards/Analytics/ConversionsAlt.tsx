@@ -1,7 +1,6 @@
 import {
   CardContent,
   Avatar,
-  Box,
   Typography,
   ListItemAvatar,
   Card,
@@ -40,7 +39,12 @@ function ConversionsAlt() {
   return (
     <Card>
       <CardContentWrapper>
-        <Typography variant="overline" color="text.primary">
+        <Typography
+          variant="overline"
+          sx={{
+            color: 'text.primary'
+          }}
+        >
           {t('Conversion')}
         </Typography>
 
@@ -59,12 +63,14 @@ function ConversionsAlt() {
 
           <ListItemText
             primary="55.2%"
-            primaryTypographyProps={{
-              variant: 'h1',
-              sx: {
-                ml: 2
-              },
-              noWrap: true
+            slotProps={{
+              primary: {
+                variant: 'h1',
+                sx: {
+                  ml: 2
+                },
+                noWrap: true
+              }
             }}
           />
         </ListItem>
@@ -79,20 +85,14 @@ function ConversionsAlt() {
           <ListItemText
             primary={
               <>
-                <Link fontWeight="bold" href="#">
+                <Link sx={{ fontWeight: 'bold' }} href="#">
                   {t('See products')}
                 </Link>
-                <Box
-                  component="span"
-                  sx={{
-                    pl: 0.5
-                  }}
-                >
-                  {t('with the best conversion rates.')}
-                </Box>
               </>
             }
-            primaryTypographyProps={{ variant: 'body2', noWrap: true }}
+            slotProps={{
+              primary: { variant: 'body2', noWrap: true }
+            }}
           />
         </ListItem>
       </CardContentWrapper>

@@ -27,7 +27,7 @@ import CheckCircleOutlineTwoToneIcon from '@mui/icons-material/CheckCircleOutlin
 import Scrollbar from 'src/components/Scrollbar';
 import Logo from 'src/components/LogoSign';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Pagination, Navigation } from 'swiper';
+import { Pagination, Navigation } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
@@ -185,7 +185,13 @@ function RegisterCover() {
         >
           <Scrollbar>
             <SidebarContent>
-              <Box mb={2} display="flex" justifyContent="center">
+              <Box
+                sx={{
+                  mb: 2,
+                  display: 'flex',
+                  justifyContent: 'center'
+                }}
+              >
                 <SwipeIndicator className="MuiSwipe-root MuiSwipe-left">
                   <ChevronLeftTwoToneIcon fontSize="large" />
                 </SwipeIndicator>
@@ -220,7 +226,11 @@ function RegisterCover() {
                   }}
                 >
                   <SwiperSlide>
-                    <Box textAlign="center">
+                    <Box
+                      sx={{
+                        textAlign: 'center'
+                      }}
+                    >
                       <CardImg>
                         <img
                           height={80}
@@ -250,7 +260,11 @@ function RegisterCover() {
                     </Box>
                   </SwiperSlide>
                   <SwiperSlide>
-                    <Box textAlign="center">
+                    <Box
+                      sx={{
+                        textAlign: 'center'
+                      }}
+                    >
                       <CardImg>
                         <img
                           height={80}
@@ -280,7 +294,11 @@ function RegisterCover() {
                     </Box>
                   </SwiperSlide>
                   <SwiperSlide>
-                    <Box textAlign="center">
+                    <Box
+                      sx={{
+                        textAlign: 'center'
+                      }}
+                    >
                       <CardImg>
                         <img
                           height={80}
@@ -310,7 +328,11 @@ function RegisterCover() {
                     </Box>
                   </SwiperSlide>
                   <SwiperSlide>
-                    <Box textAlign="center">
+                    <Box
+                      sx={{
+                        textAlign: 'center'
+                      }}
+                    >
                       <CardImg>
                         <img
                           height={80}
@@ -369,7 +391,7 @@ function RegisterCover() {
                       <CheckCircleOutlineTwoToneIcon />
                     </ListItemIconWrapper>
                     <ListItemTextWrapper
-                      primaryTypographyProps={{ variant: 'h6' }}
+                      slotProps={{ primary: { variant: 'h6' } }}
                       primary={t('premium features included')}
                     />
                   </ListItem>
@@ -378,7 +400,7 @@ function RegisterCover() {
                       <CheckCircleOutlineTwoToneIcon />
                     </ListItemIconWrapper>
                     <ListItemTextWrapper
-                      primaryTypographyProps={{ variant: 'h6' }}
+                      slotProps={{ primary: { variant: 'h6' } }}
                       primary={t('no credit card required')}
                     />
                   </ListItem>
@@ -387,7 +409,7 @@ function RegisterCover() {
                       <CheckCircleOutlineTwoToneIcon />
                     </ListItemIconWrapper>
                     <ListItemTextWrapper
-                      primaryTypographyProps={{ variant: 'h6' }}
+                      slotProps={{ primary: { variant: 'h6' } }}
                       primary={t('modern development solutions')}
                     />
                   </ListItem>
@@ -411,7 +433,11 @@ function RegisterCover() {
                 my: 4
               }}
             >
-              <Box textAlign="center">
+              <Box
+                sx={{
+                  textAlign: 'center'
+                }}
+              >
                 <Typography
                   variant="h2"
                   sx={{
@@ -420,31 +446,31 @@ function RegisterCover() {
                 >
                   {t('Create account')}
                 </Typography>
-                <Typography
-                  variant="h4"
-                  color="text.secondary"
-                  fontWeight="normal"
-                  sx={{
-                    mb: 3
-                  }}
-                >
-                  {t('Fill in the fields below to sign up for an account.')}
-                </Typography>
               </Box>
               {method === 'Auth0' && <RegisterAuth0 />}
               {method === 'FirebaseAuth' && <RegisterFirebaseAuth />}
               {method === 'JWT' && <RegisterJWT />}
               {method === 'Amplify' && <RegisterAmplify />}
-              <Box mt={4}>
+              <Box
+                sx={{
+                  mt: 4
+                }}
+              >
                 <Typography
                   component="span"
                   variant="subtitle2"
-                  color="text.primary"
-                  fontWeight="bold"
+                  sx={{
+                    color: 'text.primary',
+                    fontWeight: 'bold'
+                  }}
                 >
                   {t('Already have an account?')}
                 </Typography>{' '}
-                <Box display={{ xs: 'block', md: 'inline-block' }}>
+                <Box
+                  sx={{
+                    display: { xs: 'block', md: 'inline-block' }
+                  }}
+                >
                   <Link
                     href={
                       demo

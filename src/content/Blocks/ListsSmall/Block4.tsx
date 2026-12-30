@@ -93,7 +93,12 @@ function Block4() {
               </Typography>
             }
           />
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               sx={{
                 pr: 1
@@ -133,7 +138,12 @@ function Block4() {
               </Typography>
             }
           />
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               sx={{
                 pr: 1
@@ -173,7 +183,12 @@ function Block4() {
               </Typography>
             }
           />
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               sx={{
                 pr: 1
@@ -213,7 +228,12 @@ function Block4() {
               </Typography>
             }
           />
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               sx={{
                 pr: 1

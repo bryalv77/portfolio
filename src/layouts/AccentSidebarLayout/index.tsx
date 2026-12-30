@@ -38,7 +38,13 @@ const AccentSidebarLayout: FC<AccentSidebarLayoutProps> = ({ children }) => {
             width: '100%'
           }}
         >
-          <Box flexGrow={1}>{children}</Box>
+          <Box
+            sx={{
+              flexGrow: 1
+            }}
+          >
+            {children}
+          </Box>
         </Box>
         <ThemeSettings />
       </Box>

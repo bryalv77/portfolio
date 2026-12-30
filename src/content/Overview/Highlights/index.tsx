@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
-import { SetStateAction, useState } from 'react';
+import { ChangeEvent } from 'react';
+import { useUrlTab } from 'src/hooks/useUrlTab';
 import Link from 'src/components/Link';
 import {
   Box,
@@ -109,31 +110,7 @@ const BlowWrapper = styled(Box)(
 `
 );
 
-const Blob1 = styled(Box)(
-  ({ theme }) => `
-  background: ${theme.palette.background.default};
-  width: 260px;
-    height: 260px;
-    position: absolute;
-    z-index: 5;
-    top: -${theme.spacing(9)};
-    right: -${theme.spacing(7)};
-    border-radius: 30% 70% 82% 18% / 26% 22% 78% 74%;
-`
-);
 
-const Blob2 = styled(Box)(
-  ({ theme }) => `
-    background: ${theme.palette.background.default};
-    width: 140px;
-    bottom: -${theme.spacing(5)};
-    left: -${theme.spacing(5)};
-    position: absolute;
-    z-index: 5;
-    height: 140px;
-    border-radius: 77% 23% 30% 70% / 81% 47% 53% 19% ;
-`
-);
 
 const ScreenshotWrapper = styled(Card)(
   ({ theme }) => `
@@ -270,33 +247,7 @@ const BoxLayoutsContent = styled(Container)(
 `
 );
 
-const BoxWave = styled(Box)(
-  ({ theme }) => `
-    position: absolute;
-    top: -10px;
-    left: 0;
-    width: 100%;
-    z-index: 5;
 
-    svg path {
-	    fill: ${theme.colors.alpha.white[100]};
-	}
-`
-);
-
-const BoxWaveAlt = styled(Box)(
-  ({ theme }) => `
-    position: absolute;
-    bottom: -10px;
-    left: 0;
-    width: 100%;
-    z-index: 2;
-
-    svg path {
-	    fill: ${theme.colors.alpha.white[100]};
-	}
-`
-);
 
 const LayoutImgButton = styled(Link)(
   ({ theme }) => `
@@ -343,7 +294,7 @@ const icons = {
 function Highlights() {
   const { t }: { t: any } = useTranslation();
 
-  const [currentTab, setCurrentTab] = useState('performance');
+  const [currentTab, setCurrentTab] = useUrlTab('performance');
 
   const tabs = [
     { value: 'performance', label: t('Performance') },
@@ -351,25 +302,13 @@ function Highlights() {
     { value: 'rtl_languages', label: t('RTL & Languages') }
   ];
 
-  const handleTabsChange = (_event: any, value: SetStateAction<string>) => {
+  const handleTabsChange = (_event: ChangeEvent<{}>, value: string): void => {
     setCurrentTab(value);
   };
 
   return (
     <BoxHighlights>
       <BoxLayouts>
-        <BoxWave>
-          <svg
-            viewBox="0 0 1440 172"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
-              d="M0 0H1440V52.1874C1440 52.1874 873.5 172 720 172C566.5 172 0 52.1874 0 52.1874V0Z"
-              fill="white"
-            />
-          </svg>
-        </BoxWave>
         <BoxLayoutsImage
           sx={{
             backgroundImage: 'url("/static/images/placeholders/covers/7.jpg")'
@@ -377,12 +316,19 @@ function Highlights() {
         />
         <BoxLayoutsContent maxWidth="lg">
           <Grid
-            justifyContent="center"
-            alignItems="center"
             spacing={6}
             container
+            sx={{
+              justifyContent: 'center',
+              alignItems: 'center'
+            }}
           >
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <TypographyFeature
                 className="typo-feature"
                 sx={{
@@ -402,19 +348,21 @@ function Highlights() {
               </TypographyHeading>
               <TypographySubHeading
                 className="typo-subheading"
-                sx={{
-                  lineHeight: 1.5
-                }}
+                sx={{ fontWeight: 'normal', lineHeight: 1.5 }}
                 variant="h4"
                 color="text.secondary"
-                fontWeight="normal"
               >
                 {t(
-                  "Version 3.1 represents our biggest Tokyo update. We've added a brand new layout with 100% reworked and improved components. Check out the live preview to see them in action."
+                  "Open a layout blueprint in the live preview."
                 )}
               </TypographySubHeading>
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <LayoutImgButton
                 target="_blank"
                 rel="noopener"
@@ -427,7 +375,12 @@ function Highlights() {
                 />
               </LayoutImgButton>
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <LayoutImgButton
                 target="_blank"
                 rel="noopener"
@@ -440,7 +393,12 @@ function Highlights() {
                 />
               </LayoutImgButton>
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <LayoutImgButton
                 target="_blank"
                 rel="noopener"
@@ -453,7 +411,12 @@ function Highlights() {
                 />
               </LayoutImgButton>
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <LayoutImgButton
                 target="_blank"
                 rel="noopener"
@@ -466,7 +429,12 @@ function Highlights() {
                 />
               </LayoutImgButton>
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <LayoutImgButton
                 target="_blank"
                 rel="noopener"
@@ -479,7 +447,12 @@ function Highlights() {
                 />
               </LayoutImgButton>
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <LayoutImgButton
                 target="_blank"
                 rel="noopener"
@@ -492,7 +465,12 @@ function Highlights() {
                 />
               </LayoutImgButton>
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <LayoutImgButton
                 target="_blank"
                 rel="noopener"
@@ -507,18 +485,6 @@ function Highlights() {
             </Grid>
           </Grid>
         </BoxLayoutsContent>
-        <BoxWaveAlt>
-          <svg
-            viewBox="0 0 1440 172"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
-              d="M1440 172H0V119.813C0 119.813 566.5 0 720 0C873.5 0 1440 119.813 1440 119.813V172Z"
-              fill="white"
-            />
-          </svg>
-        </BoxWaveAlt>
       </BoxLayouts>
       <Container
         maxWidth="lg"
@@ -528,11 +494,18 @@ function Highlights() {
       >
         <Grid
           spacing={0}
-          direction={{ xs: 'column-reverse', md: 'row' }}
-          justifyContent="center"
           container
+          sx={{
+            flexDirection: { xs: 'column-reverse', md: 'row' },
+            justifyContent: 'center'
+          }}
         >
-          <Grid item xs={12} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 6
+            }}
+          >
             <Box
               sx={{
                 top: { xs: -50, md: 0 },
@@ -569,7 +542,6 @@ function Highlights() {
               >
                 <Box
                   sx={{
-                    animation: '2.1s 2.1s infinite alternate ease-in-out float'
                   }}
                 >
                   <ResourcesAlarm />
@@ -588,7 +560,6 @@ function Highlights() {
               >
                 <Box
                   sx={{
-                    animation: '2.8s 1.2s infinite alternate ease-in-out float'
                   }}
                 >
                   <ActiveReferrals />
@@ -607,7 +578,6 @@ function Highlights() {
               >
                 <Box
                   sx={{
-                    animation: '2.1s 1.5s infinite alternate ease-in-out float'
                   }}
                 >
                   <UnresolvedTickets />
@@ -626,7 +596,6 @@ function Highlights() {
               >
                 <Box
                   sx={{
-                    animation: '3.5s 2.4s infinite alternate ease-in-out float'
                   }}
                 >
                   <Transfers />
@@ -645,7 +614,6 @@ function Highlights() {
               >
                 <Box
                   sx={{
-                    animation: '1.5s 1s infinite alternate ease-in-out float'
                   }}
                 >
                   <Thermostat />
@@ -664,7 +632,6 @@ function Highlights() {
               >
                 <Box
                   sx={{
-                    animation: '2.5s 3s infinite alternate ease-in-out float'
                   }}
                 >
                   <RecentTransactions />
@@ -683,7 +650,6 @@ function Highlights() {
               >
                 <Box
                   sx={{
-                    animation: '2.5s 3s infinite alternate ease-in-out float'
                   }}
                 >
                   <AppointmentsAlt />
@@ -702,7 +668,6 @@ function Highlights() {
               >
                 <Box
                   sx={{
-                    animation: '3s infinite alternate ease-in-out float'
                   }}
                 >
                   <MonthlyGoalsTarget />
@@ -721,7 +686,6 @@ function Highlights() {
               >
                 <Box
                   sx={{
-                    animation: '2s 2s infinite alternate ease-in-out float'
                   }}
                 >
                   <AccountSecurity />
@@ -740,7 +704,6 @@ function Highlights() {
               >
                 <Box
                   sx={{
-                    animation: '2s 2s infinite alternate ease-in-out float'
                   }}
                 >
                   <Performance />
@@ -748,7 +711,12 @@ function Highlights() {
               </Box>
             </Box>
           </Grid>
-          <Grid item xs={12} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 6
+            }}
+          >
             <Box>
               <TypographyFeature>500+</TypographyFeature>
               <TypographyHeading
@@ -760,16 +728,12 @@ function Highlights() {
                 {t('Multi-Purpose Components')}
               </TypographyHeading>
               <TypographySubHeading
-                sx={{
-                  lineHeight: 1.5,
-                  pr: 8
-                }}
+                sx={{ fontWeight: 'normal', lineHeight: 1.5, pr: 8 }}
                 variant="h4"
                 color="text.secondary"
-                fontWeight="normal"
               >
                 {t(
-                  'With Tokyo you can build apps for any purpose, from commerce to health or learning. We’ve got you covered!'
+                  'Dashboards, applications and management pages for common product niches.'
                 )}
               </TypographySubHeading>
             </Box>
@@ -783,7 +747,11 @@ function Highlights() {
           }}
           container
         >
-          <Grid item md={4}>
+          <Grid
+            size={{
+              md: 4
+            }}
+          >
             <Box>
               <TypographyFeature>17</TypographyFeature>
               <TypographyHeading
@@ -796,13 +764,13 @@ function Highlights() {
               </TypographyHeading>
               <TypographySubHeading
                 sx={{
+                  fontWeight: 'normal',
                   maxWidth: 500,
                   lineHeight: 1.5,
                   mb: 3
                 }}
                 variant="h4"
                 color="text.secondary"
-                fontWeight="normal"
               >
                 {t(
                   'Tokyo comes integrated with 13 dashboards split across multiple popular product niches'
@@ -810,7 +778,12 @@ function Highlights() {
                 :
               </TypographySubHeading>
               <Grid container spacing={2}>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -823,7 +796,12 @@ function Highlights() {
                     {t('Reports')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -836,7 +814,12 @@ function Highlights() {
                     {t('Expenses')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -849,7 +832,12 @@ function Highlights() {
                     {t('Products')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -862,7 +850,12 @@ function Highlights() {
                     {t('Statistics')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -875,7 +868,12 @@ function Highlights() {
                     {t('Automation')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -888,7 +886,12 @@ function Highlights() {
                     {t('Analytics')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -901,7 +904,12 @@ function Highlights() {
                     {t('Banking')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -914,7 +922,12 @@ function Highlights() {
                     {t('Commerce')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -927,7 +940,12 @@ function Highlights() {
                     {t('Crypto')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -940,7 +958,12 @@ function Highlights() {
                     {t('Finance')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -953,7 +976,12 @@ function Highlights() {
                     {t('Fitness')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -966,7 +994,12 @@ function Highlights() {
                     {t('Doctor')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -979,7 +1012,12 @@ function Highlights() {
                     {t('Hospital')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -992,7 +1030,12 @@ function Highlights() {
                     {t('Helpdesk')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -1005,7 +1048,12 @@ function Highlights() {
                     {t('Learning')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -1018,7 +1066,12 @@ function Highlights() {
                     {t('Monitoring')}
                   </Button>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <Button
                     fullWidth
                     target="_blank"
@@ -1034,7 +1087,11 @@ function Highlights() {
               </Grid>
             </Box>
           </Grid>
-          <Grid item md={8}>
+          <Grid
+            size={{
+              md: 8
+            }}
+          >
             <Box
               sx={{
                 position: 'relative'
@@ -1051,16 +1108,16 @@ function Highlights() {
               </TypographyHeading>
               <TypographySubHeading
                 sx={{
+                  fontWeight: 'normal',
                   maxWidth: 500,
                   lineHeight: 1.5,
                   pr: 8
                 }}
                 variant="h4"
                 color="text.secondary"
-                fontWeight="normal"
               >
                 {t(
-                  'Use these as standalone apps or included in a bigger project. You choose!'
+                  'Standalone apps included in the template.'
                 )}
               </TypographySubHeading>
               <Typography
@@ -1073,13 +1130,18 @@ function Highlights() {
                 <Text color="warning">
                   <b>
                     {t(
-                      'Includes redux state management, working forms with validation, working filtering and more'
+                      ''
                     )}
                   </b>
                 </Text>
               </Typography>
               <Grid container spacing={4}>
-                <Grid item xs={12} lg={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    lg: 6
+                  }}
+                >
                   <Card
                     sx={{
                       mt: 2
@@ -1098,15 +1160,18 @@ function Highlights() {
                         </ListItemAvatar>
                         <ListItemText
                           primary={t('Jobs Platform')}
-                          primaryTypographyProps={{
-                            variant: 'h4',
-                            color: 'textPrimary',
-                            gutterBottom: true
-                          }}
-                          secondary={t('API calls examples included')}
-                          secondaryTypographyProps={{
-                            variant: 'subtitle2',
-                            noWrap: true
+                          secondary={t('job listings')}
+                          slotProps={{
+                            primary: {
+                              variant: 'h4',
+                              color: 'textPrimary',
+                              gutterBottom: true
+                            },
+
+                            secondary: {
+                              variant: 'subtitle2',
+                              noWrap: true
+                            }
                           }}
                         />
                         <Button
@@ -1133,17 +1198,20 @@ function Highlights() {
                         </ListItemAvatar>
                         <ListItemText
                           primary={t('Projects Board')}
-                          primaryTypographyProps={{
-                            variant: 'h4',
-                            color: 'textPrimary',
-                            gutterBottom: true
-                          }}
                           secondary={t(
-                            'editable fields, drag & drop functionality'
+                            'editable tasks with drag and drop'
                           )}
-                          secondaryTypographyProps={{
-                            variant: 'subtitle2',
-                            noWrap: true
+                          slotProps={{
+                            primary: {
+                              variant: 'h4',
+                              color: 'textPrimary',
+                              gutterBottom: true
+                            },
+
+                            secondary: {
+                              variant: 'subtitle2',
+                              noWrap: true
+                            }
                           }}
                         />
                         <Button
@@ -1170,15 +1238,18 @@ function Highlights() {
                         </ListItemAvatar>
                         <ListItemText
                           primary={t('Mailbox')}
-                          primaryTypographyProps={{
-                            variant: 'h4',
-                            color: 'textPrimary',
-                            gutterBottom: true
-                          }}
-                          secondary={t('redux, tags & filtering')}
-                          secondaryTypographyProps={{
-                            variant: 'subtitle2',
-                            noWrap: true
+                          secondary={t('tags and filtering')}
+                          slotProps={{
+                            primary: {
+                              variant: 'h4',
+                              color: 'textPrimary',
+                              gutterBottom: true
+                            },
+
+                            secondary: {
+                              variant: 'subtitle2',
+                              noWrap: true
+                            }
                           }}
                         />
                         <Button
@@ -1195,7 +1266,12 @@ function Highlights() {
                     </List>
                   </Card>
                 </Grid>
-                <Grid item xs={12} lg={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    lg: 6
+                  }}
+                >
                   <Card
                     sx={{
                       mt: 2
@@ -1214,15 +1290,18 @@ function Highlights() {
                         </ListItemAvatar>
                         <ListItemText
                           primary={t('File Manager')}
-                          primaryTypographyProps={{
-                            variant: 'h4',
-                            color: 'textPrimary',
-                            gutterBottom: true
-                          }}
-                          secondary={t('file details drawer sidebar')}
-                          secondaryTypographyProps={{
-                            variant: 'subtitle2',
-                            noWrap: true
+                          secondary={t('file details drawer')}
+                          slotProps={{
+                            primary: {
+                              variant: 'h4',
+                              color: 'textPrimary',
+                              gutterBottom: true
+                            },
+
+                            secondary: {
+                              variant: 'subtitle2',
+                              noWrap: true
+                            }
                           }}
                         />
                         <Button
@@ -1249,15 +1328,18 @@ function Highlights() {
                         </ListItemAvatar>
                         <ListItemText
                           primary={t('Messenger')}
-                          primaryTypographyProps={{
-                            variant: 'h4',
-                            color: 'textPrimary',
-                            gutterBottom: true
-                          }}
-                          secondary={t('beautiful functional design')}
-                          secondaryTypographyProps={{
-                            variant: 'subtitle2',
-                            noWrap: true
+                          secondary={t('chat interface')}
+                          slotProps={{
+                            primary: {
+                              variant: 'h4',
+                              color: 'textPrimary',
+                              gutterBottom: true
+                            },
+
+                            secondary: {
+                              variant: 'subtitle2',
+                              noWrap: true
+                            }
                           }}
                         />
                         <Button
@@ -1284,15 +1366,18 @@ function Highlights() {
                         </ListItemAvatar>
                         <ListItemText
                           primary={t('Calendar')}
-                          primaryTypographyProps={{
-                            variant: 'h4',
-                            color: 'textPrimary',
-                            gutterBottom: true
-                          }}
-                          secondary={t('working redux state management')}
-                          secondaryTypographyProps={{
-                            variant: 'subtitle2',
-                            noWrap: true
+                          secondary={t('calendar view')}
+                          slotProps={{
+                            primary: {
+                              variant: 'h4',
+                              color: 'textPrimary',
+                              gutterBottom: true
+                            },
+
+                            secondary: {
+                              variant: 'subtitle2',
+                              noWrap: true
+                            }
                           }}
                         />
                         <Button
@@ -1315,14 +1400,19 @@ function Highlights() {
         </Grid>
         <Grid
           container
-          direction={{ xs: 'column-reverse', md: 'row' }}
           sx={{
+            flexDirection: { xs: 'column-reverse', md: 'row' },
             mt: 12,
             mb: 12
           }}
           spacing={4}
         >
-          <Grid item md={6} lg={7}>
+          <Grid
+            size={{
+              md: 6,
+              lg: 7
+            }}
+          >
             <Box
               sx={{
                 transform: { xs: 'scale(.9)', md: 'scale(.85)', lg: 'none' },
@@ -1343,7 +1433,6 @@ function Highlights() {
               >
                 <Box
                   sx={{
-                    animation: '2.1s 2.1s infinite alternate ease-in-out float'
                   }}
                 >
                   <Card
@@ -1371,7 +1460,6 @@ function Highlights() {
               >
                 <Box
                   sx={{
-                    animation: '1.5s 1s infinite alternate ease-in-out float'
                   }}
                 >
                   <Card
@@ -1399,7 +1487,6 @@ function Highlights() {
               >
                 <Box
                   sx={{
-                    animation: '2.8s 1.2s infinite alternate ease-in-out float'
                   }}
                 >
                   <Card
@@ -1417,7 +1504,12 @@ function Highlights() {
               </Box>
             </Box>
           </Grid>
-          <Grid item md={6} lg={5}>
+          <Grid
+            size={{
+              md: 6,
+              lg: 5
+            }}
+          >
             <TypographyFeature>7</TypographyFeature>
             <TypographyHeading
               sx={{
@@ -1430,6 +1522,7 @@ function Highlights() {
             </TypographyHeading>
             <TypographySubHeading
               sx={{
+                fontWeight: 'normal',
                 maxWidth: 500,
                 lineHeight: 1.5,
                 pr: 8,
@@ -1437,14 +1530,18 @@ function Highlights() {
               }}
               variant="h4"
               color="text.secondary"
-              fontWeight="normal"
             >
               {t(
                 'Integrated forms with validation, API calls examples, working filters and search functionality!'
               )}
             </TypographySubHeading>
             <Grid container spacing={2}>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Button
                   fullWidth
                   target="_blank"
@@ -1457,7 +1554,12 @@ function Highlights() {
                   {t('Users')}
                 </Button>
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Button
                   fullWidth
                   target="_blank"
@@ -1470,7 +1572,12 @@ function Highlights() {
                   {t('Profile')}
                 </Button>
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Button
                   fullWidth
                   target="_blank"
@@ -1483,7 +1590,12 @@ function Highlights() {
                   {t('Projects')}
                 </Button>
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Button
                   fullWidth
                   target="_blank"
@@ -1496,7 +1608,12 @@ function Highlights() {
                   {t('View Product')}
                 </Button>
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Button
                   fullWidth
                   target="_blank"
@@ -1509,7 +1626,12 @@ function Highlights() {
                   {t('Create Product')}
                 </Button>
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Button
                   fullWidth
                   target="_blank"
@@ -1522,7 +1644,12 @@ function Highlights() {
                   {t('Shop')}
                 </Button>
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Button
                   fullWidth
                   target="_blank"
@@ -1535,7 +1662,12 @@ function Highlights() {
                   {t('Invoices')}
                 </Button>
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Button
                   fullWidth
                   target="_blank"
@@ -1553,11 +1685,7 @@ function Highlights() {
         </Grid>
         <TypographyH1Primary
           id="key-features"
-          textAlign="center"
-          sx={{
-            mt: 8,
-            mb: 2
-          }}
+          sx={{ textAlign: 'center', mt: 8, mb: 2 }}
           variant="h1"
         >
           {t('Key Features')}
@@ -1565,16 +1693,16 @@ function Highlights() {
         <Container maxWidth="sm">
           <TypographyH2
             sx={{
+              textAlign: 'center',
+              fontWeight: 'normal',
               pb: 4,
               lineHeight: 1.5
             }}
-            textAlign="center"
             variant="h4"
             color="text.secondary"
-            fontWeight="normal"
           >
             {t(
-              'Some of the features that make Tokyo one of the best admin templates available today'
+              ''
             )}
           </TypographyH2>
         </Container>
@@ -1600,13 +1728,18 @@ function Highlights() {
             container
             spacing={4}
           >
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <Typography sx={{ mb: 1 }} variant="h2">
-                {t('Beautiful design is little without performance')}.
+                {t('Performance')}.
               </Typography>
               <Typography variant="subtitle2">
                 {t(
-                  "We've built Tokyo using modern industry standards all packed under MUI (Material-UI) components"
+                  "Built with MUI (Material-UI) components."
                 )}
                 .
               </Typography>
@@ -1626,7 +1759,7 @@ function Highlights() {
                   </AvatarSuccess>
                   <ListItemText
                     primary={t(
-                      '96+ Google Lighthouse performance score across all app pages.'
+                      'Responsive layout across screen sizes.'
                     )}
                   />
                 </ListItem>
@@ -1640,7 +1773,7 @@ function Highlights() {
                   </AvatarSuccess>
                   <ListItemText
                     primary={t(
-                      'Perfectly responsive. Go ahead, browse the live preview and resize any page.'
+                      'Accessible MUI components.'
                     )}
                   />
                 </ListItem>
@@ -1654,7 +1787,7 @@ function Highlights() {
                   </AvatarSuccess>
                   <ListItemText
                     primary={t(
-                      'Progressive Web App Optimized. You can view Tokyo offline on any screen size.'
+                      'Light and dark color schemes.'
                     )}
                   />
                 </ListItem>
@@ -1668,17 +1801,20 @@ function Highlights() {
                   </AvatarSuccess>
                   <ListItemText
                     primary={t(
-                      'Google Lighthouse Best Practices and SEO scrores over 95 for all pages.'
+                      'RTL layout and translations.'
                     )}
                   />
                 </ListItem>
               </List>
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <BlowWrapper>
-                <Blob1 />
-                <Blob2 />
-                <CardImageWrapper>
+                                                <CardImageWrapper>
                   <img
                     src="/static/images/overview/performance.png"
                     alt="Tokyo Performance"
@@ -1691,12 +1827,12 @@ function Highlights() {
         {currentTab === 'auth_services' && (
           <>
             <Typography
-              textAlign="center"
+              variant="h2"
               sx={{
+                textAlign: 'center',
                 mt: 14,
                 mb: 2
               }}
-              variant="h2"
             >
               {t('Integrated Auth Services')}
             </Typography>
@@ -1757,16 +1893,16 @@ function Highlights() {
               </Tooltip>
               <TypographyH2
                 sx={{
+                  textAlign: 'center',
+                  fontWeight: 'normal',
                   pb: 4,
                   lineHeight: 1.5
                 }}
-                textAlign="center"
                 variant="h4"
                 color="text.secondary"
-                fontWeight="normal"
               >
                 {t(
-                  'Easily switch between multiple integrated auth methods based on your app needs'
+                  'Choose an auth provider for your app.'
                 )}
                 .
               </TypographyH2>
@@ -1779,7 +1915,12 @@ function Highlights() {
               }}
               spacing={4}
             >
-              <Grid item xs={12} md={4}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 4
+                }}
+              >
                 <AvatarSuccess
                   sx={{
                     mx: 'auto',
@@ -1803,7 +1944,12 @@ function Highlights() {
                   )}
                 </Typography>
               </Grid>
-              <Grid item xs={12} md={4}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 4
+                }}
+              >
                 <AvatarSuccess
                   sx={{
                     mx: 'auto',
@@ -1827,7 +1973,12 @@ function Highlights() {
                   )}
                 </Typography>
               </Grid>
-              <Grid item xs={12} md={4}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 4
+                }}
+              >
                 <AvatarSuccess
                   sx={{
                     mx: 'auto',
@@ -1863,12 +2014,13 @@ function Highlights() {
             <Container maxWidth="lg">
               <Grid container spacing={8}>
                 <Grid
-                  item
-                  xs={12}
-                  md={5}
                   sx={{
                     display: 'flex',
                     alignItems: 'center'
+                  }}
+                  size={{
+                    xs: 12,
+                    md: 5
                   }}
                 >
                   <Box>
@@ -1882,7 +2034,7 @@ function Highlights() {
                       }}
                     >
                       {t(
-                        "Follow our documentation files to find out how to switch to a RTL layout. It's easy!"
+                        "Follow our documentation files to find out how to switch to a RTL layout. "
                       )}
                     </Typography>
                     <Typography
@@ -1920,7 +2072,12 @@ function Highlights() {
                     </Typography>
                   </Box>
                 </Grid>
-                <Grid item xs={12} md={7}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    md: 7
+                  }}
+                >
                   <ScreenshotWrapper>
                     <Screenshot
                       src="/static/images/overview/rtl-preview.jpg"
@@ -1941,13 +2098,7 @@ function Highlights() {
         }}
         maxWidth="md"
       >
-        <TypographyH1Primary
-          textAlign="center"
-          sx={{
-            mb: 2
-          }}
-          variant="h1"
-        >
+        <TypographyH1Primary sx={{ textAlign: 'center', mb: 2 }} variant="h1">
           {t('Design Source Files')}
         </TypographyH1Primary>
         <Container
@@ -1959,27 +2110,27 @@ function Highlights() {
         >
           <TypographyH2
             sx={{
+              textAlign: 'center',
+              fontWeight: 'normal',
               pb: 4,
               lineHeight: 1.5
             }}
-            textAlign="center"
             variant="h4"
             color="text.secondary"
-            fontWeight="normal"
           >
             {t(
-              'Start working on your project directly from one of the included starter kits or use the Figma/Sketch files to create a prototype first'
+              'Starter kits and design files are included.'
             )}
           </TypographyH2>
           <TypographyH2
             sx={{
+              textAlign: 'center',
+              fontWeight: 'normal',
               pb: 4,
               lineHeight: 1.5
             }}
-            textAlign="center"
             variant="h4"
             color="text.secondary"
-            fontWeight="normal"
           >
             <Text color="error">
               {t('Only available with certain pricing plans!')}
@@ -1998,7 +2149,12 @@ function Highlights() {
           </Button>
         </Container>
         <Grid container spacing={4}>
-          <Grid item xs={12} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 6
+            }}
+          >
             <Card
               sx={{
                 overflow: 'visible'
@@ -2016,10 +2172,12 @@ function Highlights() {
                 <CheckTwoToneIcon />
               </AvatarSuccess>
               <Box
-                px={4}
-                pb={4}
-                display={{ xs: 'block', md: 'flex' }}
-                alignItems="flex-start"
+                sx={{
+                  px: 4,
+                  pb: 4,
+                  display: { xs: 'block', md: 'flex' },
+                  alignItems: 'flex-start'
+                }}
               >
                 <img
                   src="/static/images/overview/figma.svg"
@@ -2048,7 +2206,12 @@ function Highlights() {
               </Box>
             </Card>
           </Grid>
-          <Grid item xs={12} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 6
+            }}
+          >
             <Card
               sx={{
                 mt: { xs: 5, md: 0 },
@@ -2067,10 +2230,12 @@ function Highlights() {
                 <CheckTwoToneIcon />
               </AvatarSuccess>
               <Box
-                px={4}
-                pb={4}
-                display={{ xs: 'block', md: 'flex' }}
-                alignItems="flex-start"
+                sx={{
+                  px: 4,
+                  pb: 4,
+                  display: { xs: 'block', md: 'flex' },
+                  alignItems: 'flex-start'
+                }}
               >
                 <img
                   src="/static/images/overview/sketch.svg"

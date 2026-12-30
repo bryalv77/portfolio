@@ -31,7 +31,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
     background: ${theme.palette.success.main};
     color: ${theme.palette.success.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -58,7 +57,12 @@ function Block2() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             transition: `${theme.transitions.create([
@@ -117,9 +121,9 @@ function Block2() {
           >
             <AvatarWrapper src="/static/images/avatars/1.jpg" />
             <Link
-              lineHeight={1.5}
               href="#"
               sx={{
+                lineHeight: 1.5,
                 transition: `${theme.transitions.create(['color'])}`,
                 color: `${theme.colors.alpha.black[100]}`,
 
@@ -157,7 +161,7 @@ function Block2() {
               }}
             >
               {t(
-                'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+                'Sample card content.'
               )}
               .
             </Typography>
@@ -176,7 +180,12 @@ function Block2() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             transition: `${theme.transitions.create([
@@ -249,9 +258,9 @@ function Block2() {
               src="/static/images/avatars/2.jpg"
             />
             <Link
-              lineHeight={1.5}
               href="#"
               sx={{
+                lineHeight: 1.5,
                 transition: `${theme.transitions.create(['color'])}`,
                 color: `${theme.colors.alpha.black[100]}`,
 
@@ -291,7 +300,7 @@ function Block2() {
               }}
             >
               {t(
-                'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+                'Sample card content.'
               )}
               .
             </Typography>

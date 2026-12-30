@@ -98,10 +98,12 @@ function TaskSearch() {
         />
       </FormControl>
       <Box
-        py={3}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          py: 3,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography variant="subtitle2">
@@ -111,7 +113,12 @@ function TaskSearch() {
             </Text>
           </Typography>
         </Box>
-        <Box display="flex" alignItems="center">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <Typography
             variant="subtitle2"
             sx={{
@@ -158,7 +165,12 @@ function TaskSearch() {
         </Box>
       </Box>
       <Grid container spacing={3}>
-        <Grid item xs={12} md={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 4
+          }}
+        >
           <Card
             variant="outlined"
             sx={{
@@ -200,9 +212,9 @@ function TaskSearch() {
             </Box>
             <Typography
               sx={{
+                color: 'text.secondary',
                 pb: 2
               }}
-              color="text.secondary"
             >
               It is a long established fact that a reader will be distracted by
               the readable content of a page when looking at its layout beatae
@@ -224,9 +236,11 @@ function TaskSearch() {
               }}
             >
               <Typography
-                display="flex"
-                alignItems="center"
                 variant="subtitle2"
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
               >
                 <TodayTwoToneIcon
                   sx={{
@@ -269,7 +283,12 @@ function TaskSearch() {
             </CardActions>
           </Card>
         </Grid>
-        <Grid item xs={12} md={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 4
+          }}
+        >
           <Card
             variant="outlined"
             sx={{
@@ -311,9 +330,9 @@ function TaskSearch() {
             </Box>
             <Typography
               sx={{
+                color: 'text.secondary',
                 pb: 2
               }}
-              color="text.secondary"
             >
               Sed ut perspiciatis unde omnis iste natus error sit voluptatem
               accusantium doloremque laudantium, totam rem aperiam, eaque ipsa
@@ -335,9 +354,11 @@ function TaskSearch() {
               }}
             >
               <Typography
-                display="flex"
-                alignItems="center"
                 variant="subtitle2"
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
               >
                 <TodayTwoToneIcon
                   sx={{
@@ -392,7 +413,12 @@ function TaskSearch() {
             </CardActions>
           </Card>
         </Grid>
-        <Grid item xs={12} md={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 4
+          }}
+        >
           <Card
             variant="outlined"
             sx={{
@@ -434,9 +460,9 @@ function TaskSearch() {
             </Box>
             <Typography
               sx={{
+                color: 'text.secondary',
                 pb: 2
               }}
-              color="text.secondary"
             >
               Nemo enim ipsam voluptatem quia accusantium doloremque laudantium
               voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur
@@ -458,9 +484,11 @@ function TaskSearch() {
               }}
             >
               <Typography
-                display="flex"
-                alignItems="center"
                 variant="subtitle2"
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
               >
                 <TodayTwoToneIcon
                   sx={{
@@ -518,11 +546,11 @@ function TaskSearch() {
       </Grid>
       <Box
         sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
           pt: 4
         }}
-        display="flex"
-        alignItems="center"
-        justifyContent="center"
       >
         <Pagination
           showFirstButton

@@ -1,3 +1,4 @@
+import { useUrlTab } from 'src/hooks/useUrlTab';
 import { FC, useState, ChangeEvent } from 'react';
 import PropTypes from 'prop-types';
 import type { Product } from 'src/models/product';
@@ -30,7 +31,7 @@ import { useTranslation } from 'react-i18next';
 import ChevronRightTwoToneIcon from '@mui/icons-material/ChevronRightTwoTone';
 import ChevronLeftTwoToneIcon from '@mui/icons-material/ChevronLeftTwoTone';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { FreeMode, Navigation, Thumbs } from 'swiper';
+import { FreeMode, Navigation, Thumbs } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/free-mode';
 import 'swiper/css/navigation';
@@ -152,7 +153,7 @@ const ProductBody: FC<ProductBodyProps> = ({ product }) => {
     setOption2(event.target.value);
   };
 
-  const [currentTab, setCurrentTab] = useState<string>('reviews');
+  const [currentTab, setCurrentTab] = useUrlTab('reviews');
 
   const tabs = [
     { value: 'reviews', label: t('Reviews') },
@@ -179,19 +180,22 @@ const ProductBody: FC<ProductBodyProps> = ({ product }) => {
     <Grid
       container
       direction="row"
-      justifyContent="center"
-      alignItems="stretch"
       spacing={3}
+      sx={{
+        justifyContent: 'center',
+        alignItems: 'stretch'
+      }}
     >
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <Grid container spacing={0}>
             <Grid
-              xs={12}
-              md={6}
-              item
               sx={{
                 position: 'relative'
+              }}
+              size={{
+                xs: 12,
+                md: 6
               }}
             >
               <Box
@@ -211,11 +215,15 @@ const ProductBody: FC<ProductBodyProps> = ({ product }) => {
                   flexItem
                 />
               </Box>
-              <Box p={6}>
+              <Box
+                sx={{
+                  p: 6
+                }}
+              >
                 <SwiperWrapper>
                   <Box
-                    mb={3}
                     sx={{
+                      mb: 3,
                       position: 'relative'
                     }}
                   >
@@ -289,8 +297,18 @@ const ProductBody: FC<ProductBodyProps> = ({ product }) => {
                 </SwiperWrapper>
               </Box>
             </Grid>
-            <Grid item xs={12} md={6}>
-              <Box p={4} flex={1}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
+              <Box
+                sx={{
+                  p: 4,
+                  flex: 1
+                }}
+              >
                 <Rating
                   readOnly
                   defaultValue={product.rating}
@@ -317,21 +335,29 @@ const ProductBody: FC<ProductBodyProps> = ({ product }) => {
                   }}
                 />
                 <Box
-                  pt={3}
-                  pb={1}
                   sx={{
+                    pt: 3,
+                    pb: 1,
                     px: { xs: 0, md: 3 }
                   }}
                 >
                   <Grid container spacing={0}>
-                    <Grid item xs={12} sm={4} justifyContent="flex-end">
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 4
+                      }}
+                      sx={{
+                        justifyContent: 'flex-end'
+                      }}
+                    >
                       <Box
-                        pr={3}
                         sx={{
+                          pr: 3,
+                          alignSelf: 'center',
                           pt: `${theme.spacing(1)}`,
                           pb: { xs: 1, md: 0 }
                         }}
-                        alignSelf="center"
                       >
                         <b>{t('Option 1')}:</b>
                       </Box>
@@ -340,17 +366,13 @@ const ProductBody: FC<ProductBodyProps> = ({ product }) => {
                       sx={{
                         mb: `${theme.spacing(2)}`
                       }}
-                      item
-                      xs={12}
-                      sm={8}
-                      md={6}
+                      size={{
+                        xs: 12,
+                        sm: 8,
+                        md: 6
+                      }}
                     >
-                      <FormControl
-                        placeholder={t('Select ...')}
-                        size="small"
-                        fullWidth
-                        variant="outlined"
-                      >
+                      <FormControl size="small" fullWidth variant="outlined">
                         <Select value={option1} onChange={handleChange1}>
                           <MenuItem value={10}>{t('Option')} 1</MenuItem>
                           <MenuItem value={20}>{t('Option')} 2</MenuItem>
@@ -359,14 +381,22 @@ const ProductBody: FC<ProductBodyProps> = ({ product }) => {
                         </Select>
                       </FormControl>
                     </Grid>
-                    <Grid item xs={12} sm={4} justifyContent="flex-end">
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 4
+                      }}
+                      sx={{
+                        justifyContent: 'flex-end'
+                      }}
+                    >
                       <Box
-                        pr={3}
                         sx={{
+                          pr: 3,
+                          alignSelf: 'center',
                           pt: `${theme.spacing(1)}`,
                           pb: { xs: 1, md: 0 }
                         }}
-                        alignSelf="center"
                       >
                         <b>{t('Option 2')}:</b>
                       </Box>
@@ -375,17 +405,13 @@ const ProductBody: FC<ProductBodyProps> = ({ product }) => {
                       sx={{
                         mb: `${theme.spacing(2)}`
                       }}
-                      item
-                      xs={12}
-                      sm={8}
-                      md={6}
+                      size={{
+                        xs: 12,
+                        sm: 8,
+                        md: 6
+                      }}
                     >
-                      <FormControl
-                        placeholder={t('Select ...')}
-                        size="small"
-                        fullWidth
-                        variant="outlined"
-                      >
+                      <FormControl size="small" fullWidth variant="outlined">
                         <Select value={option2} onChange={handleChange2}>
                           <MenuItem value={10}>{t('Option')} 1</MenuItem>
                           <MenuItem value={20}>{t('Option')} 2</MenuItem>
@@ -394,14 +420,22 @@ const ProductBody: FC<ProductBodyProps> = ({ product }) => {
                         </Select>
                       </FormControl>
                     </Grid>
-                    <Grid item xs={12} sm={4} justifyContent="flex-end">
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 4
+                      }}
+                      sx={{
+                        justifyContent: 'flex-end'
+                      }}
+                    >
                       <Box
-                        pr={3}
                         sx={{
+                          pr: 3,
+                          alignSelf: 'center',
                           pt: `${theme.spacing(1)}`,
                           pb: { xs: 1, md: 0 }
                         }}
-                        alignSelf="center"
                       >
                         <b>{t('Quantity')}:</b>
                       </Box>
@@ -410,17 +444,20 @@ const ProductBody: FC<ProductBodyProps> = ({ product }) => {
                       sx={{
                         mb: `${theme.spacing(2)}`
                       }}
-                      item
-                      xs={12}
-                      sm={5}
-                      md={3}
+                      size={{
+                        xs: 12,
+                        sm: 5,
+                        md: 3
+                      }}
                     >
                       <FormControl fullWidth variant="outlined">
                         <TextField
                           type="number"
                           size="small"
-                          InputLabelProps={{
-                            shrink: true
+                          slotProps={{
+                            inputLabel: {
+                              shrink: true
+                            }
                           }}
                         />
                       </FormControl>
@@ -433,9 +470,11 @@ const ProductBody: FC<ProductBodyProps> = ({ product }) => {
                   }}
                 />
                 <Box
-                  display="flex"
-                  alignItems="center"
-                  justifyContent="space-between"
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between'
+                  }}
                 >
                   <Box>
                     <Typography component="div" variant="caption" gutterBottom>
@@ -508,7 +547,7 @@ const ProductBody: FC<ProductBodyProps> = ({ product }) => {
           </Grid>
         </Card>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <TabsContainerWrapper>
             <Tabs

@@ -36,7 +36,7 @@ function Block3() {
       }
     },
     markers: {
-      size: 0
+      size: 4
     },
     tooltip: {
       x: {
@@ -93,7 +93,7 @@ function Block3() {
       }
     },
     markers: {
-      size: 0
+      size: 4
     },
     tooltip: {
       x: {
@@ -147,7 +147,7 @@ function Block3() {
       }
     },
     markers: {
-      size: 0
+      size: 4
     },
     tooltip: {
       x: {
@@ -201,7 +201,7 @@ function Block3() {
       }
     },
     markers: {
-      size: 0
+      size: 4
     },
     tooltip: {
       x: {
@@ -231,7 +231,13 @@ function Block3() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -240,7 +246,12 @@ function Block3() {
             justifyContent: 'space-between'
           }}
         >
-          <Box py={1} px={2.5}>
+          <Box
+            sx={{
+              py: 1,
+              px: 2.5
+            }}
+          >
             <Typography
               variant="caption"
               sx={{
@@ -270,7 +281,14 @@ function Block3() {
               <KeyboardArrowUpTwoToneIcon fontSize="small" />
             </Typography>
           </Box>
-          <Box ml={2} flexGrow={1} pt={3}>
+          <Box
+            sx={{
+              ml: 2,
+              flexGrow: 1,
+              minWidth: 0,
+              pt: 3
+            }}
+          >
             <Chart
               options={chart1Options}
               series={chart1Data}
@@ -280,7 +298,13 @@ function Block3() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -289,7 +313,12 @@ function Block3() {
             justifyContent: 'space-between'
           }}
         >
-          <Box py={1} px={2.5}>
+          <Box
+            sx={{
+              py: 1,
+              px: 2.5
+            }}
+          >
             <Typography
               variant="caption"
               sx={{
@@ -319,7 +348,14 @@ function Block3() {
               <KeyboardArrowUpTwoToneIcon fontSize="small" />
             </Typography>
           </Box>
-          <Box ml={2} flexGrow={1} pt={3}>
+          <Box
+            sx={{
+              ml: 2,
+              flexGrow: 1,
+              minWidth: 0,
+              pt: 3
+            }}
+          >
             <Chart
               options={chart2Options}
               series={chart2Data}
@@ -329,7 +365,13 @@ function Block3() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -338,7 +380,12 @@ function Block3() {
             justifyContent: 'space-between'
           }}
         >
-          <Box py={1} px={2.5}>
+          <Box
+            sx={{
+              py: 1,
+              px: 2.5
+            }}
+          >
             <Typography
               variant="caption"
               sx={{
@@ -368,7 +415,14 @@ function Block3() {
               <KeyboardArrowUpTwoToneIcon fontSize="small" />
             </Typography>
           </Box>
-          <Box ml={2} flexGrow={1} pt={3}>
+          <Box
+            sx={{
+              ml: 2,
+              flexGrow: 1,
+              minWidth: 0,
+              pt: 3
+            }}
+          >
             <Chart
               options={chart3Options}
               series={chart3Data}
@@ -378,7 +432,13 @@ function Block3() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -387,7 +447,12 @@ function Block3() {
             justifyContent: 'space-between'
           }}
         >
-          <Box py={1} px={2.5}>
+          <Box
+            sx={{
+              py: 1,
+              px: 2.5
+            }}
+          >
             <Typography
               variant="caption"
               sx={{
@@ -417,7 +482,14 @@ function Block3() {
               <KeyboardArrowDownTwoToneIcon fontSize="small" />
             </Typography>
           </Box>
-          <Box ml={2} flexGrow={1} pt={3}>
+          <Box
+            sx={{
+              ml: 2,
+              flexGrow: 1,
+              minWidth: 0,
+              pt: 3
+            }}
+          >
             <Chart
               options={chart4Options}
               series={chart4Data}

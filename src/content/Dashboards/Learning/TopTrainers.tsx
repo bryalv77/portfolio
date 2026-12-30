@@ -109,11 +109,14 @@ function TopTrainers() {
               </ListItemAvatar>
               <ListItemText
                 primary="Allison Torff"
-                primaryTypographyProps={{ variant: 'h4', noWrap: true }}
                 secondary={t('React Front End Developer')}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  noWrap: true
+                slotProps={{
+                  primary: { variant: 'h4', noWrap: true },
+
+                  secondary: {
+                    variant: 'subtitle2',
+                    noWrap: true
+                  }
                 }}
               />
               <Box
@@ -180,11 +183,14 @@ function TopTrainers() {
               </ListItemAvatar>
               <ListItemText
                 primary="Brandon Jonas"
-                primaryTypographyProps={{ variant: 'h4', noWrap: true }}
                 secondary={t('Lead UX Designer')}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  noWrap: true
+                slotProps={{
+                  primary: { variant: 'h4', noWrap: true },
+
+                  secondary: {
+                    variant: 'subtitle2',
+                    noWrap: true
+                  }
                 }}
               />
               <Box
@@ -226,11 +232,14 @@ function TopTrainers() {
               </ListItemAvatar>
               <ListItemText
                 primary="Ellesse Pena"
-                primaryTypographyProps={{ variant: 'h4', noWrap: true }}
                 secondary={t('Expert Accountant')}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  noWrap: true
+                slotProps={{
+                  primary: { variant: 'h4', noWrap: true },
+
+                  secondary: {
+                    variant: 'subtitle2',
+                    noWrap: true
+                  }
                 }}
               />
               <Box
@@ -272,11 +281,14 @@ function TopTrainers() {
               </ListItemAvatar>
               <ListItemText
                 primary="Dora Alvarez"
-                primaryTypographyProps={{ variant: 'h4', noWrap: true }}
                 secondary={t('UX Designer')}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  noWrap: true
+                slotProps={{
+                  primary: { variant: 'h4', noWrap: true },
+
+                  secondary: {
+                    variant: 'subtitle2',
+                    noWrap: true
+                  }
                 }}
               />
               <Box
@@ -343,11 +355,14 @@ function TopTrainers() {
               </ListItemAvatar>
               <ListItemText
                 primary="Jaydon Madsen"
-                primaryTypographyProps={{ variant: 'h4', noWrap: true }}
                 secondary={t('Senior Project Manager')}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  noWrap: true
+                slotProps={{
+                  primary: { variant: 'h4', noWrap: true },
+
+                  secondary: {
+                    variant: 'subtitle2',
+                    noWrap: true
+                  }
                 }}
               />
               <Box

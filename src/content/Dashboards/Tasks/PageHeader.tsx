@@ -67,12 +67,19 @@ function PageHeader() {
 
   return (
     <Box
-      display="flex"
-      alignItems={{ xs: 'stretch', md: 'center' }}
-      flexDirection={{ xs: 'column', md: 'row' }}
-      justifyContent="space-between"
+      sx={{
+        display: 'flex',
+        alignItems: { xs: 'stretch', md: 'center' },
+        flexDirection: { xs: 'column', md: 'row' },
+        justifyContent: 'space-between'
+      }}
     >
-      <Box display="flex" alignItems="center">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <AvatarPageTitle variant="rounded">
           <AddAlertTwoToneIcon fontSize="large" />
         </AvatarPageTitle>
@@ -80,14 +87,13 @@ function PageHeader() {
           <Typography variant="h3" component="h3" gutterBottom>
             {t('Welcome')}, Rachael Simons!
           </Typography>
-          <Typography variant="subtitle2">
-            {t(
-              'Manage your day to day tasks with style! Enjoy a well built UI system.'
-            )}
-          </Typography>
         </Box>
       </Box>
-      <Box mt={{ xs: 3, md: 0 }}>
+      <Box
+        sx={{
+          mt: { xs: 3, md: 0 }
+        }}
+      >
         <Button
           variant="outlined"
           ref={actionRef1}

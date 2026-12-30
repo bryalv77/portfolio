@@ -123,15 +123,6 @@ function Block2() {
       show: false
     },
     fill: {
-      gradient: {
-        shade: 'light',
-        type: 'vertical',
-        shadeIntensity: 0.4,
-        inverseColors: false,
-        opacityFrom: 0.9,
-        opacityTo: 0,
-        stops: [0, 100]
-      }
     },
     labels: [
       'Monday',
@@ -196,7 +187,12 @@ function Block2() {
           </IconButton>
         </Tooltip>
       </CardActions>
-      <Box pt={3} px={3}>
+      <Box
+        sx={{
+          pt: 3,
+          px: 3
+        }}
+      >
         <Typography
           variant="h3"
           sx={{
@@ -206,17 +202,22 @@ function Block2() {
           {t('Top Grossing Products')}
         </Typography>
         <Typography
-          fontWeight="bold"
           gutterBottom
-          sx={{
-            fontSize: `${theme.typography.pxToRem(14)}`
-          }}
           component="h6"
           variant="caption"
+          sx={{
+            fontWeight: 'bold',
+            fontSize: `${theme.typography.pxToRem(14)}`
+          }}
         >
           {t('Monthly sales')}
         </Typography>
-        <Box display="flex" alignItems="center">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <Text flex color="warning">
             <FiberManualRecordTwoToneIcon />
           </Text>
@@ -235,14 +236,14 @@ function Block2() {
       </Box>
       <Chart options={Box1Options} series={Box1Data} type="area" height={120} />
       <Typography
-        fontWeight="bold"
+        component="h6"
+        variant="caption"
         sx={{
+          fontWeight: 'bold',
           py: 1,
           px: 2,
           fontSize: `${theme.typography.pxToRem(13)}`
         }}
-        component="h6"
-        variant="caption"
       >
         {t('Top Sellers')}
       </Typography>
@@ -268,7 +269,12 @@ function Block2() {
                       mr: 0.5
                     }}
                   >
-                    <Box display="inline-flex" position="relative">
+                    <Box
+                      sx={{
+                        display: 'inline-flex',
+                        position: 'relative'
+                      }}
+                    >
                       <CircularProgress
                         variant="determinate"
                         sx={{
@@ -297,14 +303,17 @@ function Block2() {
                   </ListItemAvatar>
                   <ListItemText
                     primary={<Text color="black">{item.username}</Text>}
-                    primaryTypographyProps={{
-                      variant: 'h5',
-                      noWrap: true
-                    }}
                     secondary={item.jobtitle}
-                    secondaryTypographyProps={{
-                      variant: 'subtitle2',
-                      noWrap: true
+                    slotProps={{
+                      primary: {
+                        variant: 'h5',
+                        noWrap: true
+                      },
+
+                      secondary: {
+                        variant: 'subtitle2',
+                        noWrap: true
+                      }
                     }}
                   />
                   <Typography variant="subtitle1">${item.value}</Typography>
@@ -345,8 +354,8 @@ function Block2() {
       </Box>
       <Divider />
       <Box
-        p={3}
         sx={{
+          p: 3,
           textAlign: 'center'
         }}
       >

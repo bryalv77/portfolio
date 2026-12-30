@@ -41,10 +41,20 @@ function Block4() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
           <CardActionAreaWrapper>
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Avatar
                 sx={{
                   width: 64,
@@ -55,7 +65,11 @@ function Block4() {
               >
                 <PersonTwoToneIcon />
               </Avatar>
-              <Box ml={1.5}>
+              <Box
+                sx={{
+                  ml: 1.5
+                }}
+              >
                 <Typography
                   gutterBottom
                   variant="subtitle2"
@@ -76,8 +90,8 @@ function Block4() {
             </Box>
             <Typography
               component="span"
-              color="text.secondary"
               sx={{
+                color: 'text.secondary',
                 opacity: 0.7,
                 display: 'flex'
               }}
@@ -87,10 +101,20 @@ function Block4() {
           </CardActionAreaWrapper>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
           <CardActionAreaWrapper>
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Avatar
                 sx={{
                   width: 64,
@@ -101,7 +125,11 @@ function Block4() {
               >
                 <SubscriptionsTwoToneIcon />
               </Avatar>
-              <Box ml={1.5}>
+              <Box
+                sx={{
+                  ml: 1.5
+                }}
+              >
                 <Typography
                   gutterBottom
                   variant="subtitle2"
@@ -122,8 +150,8 @@ function Block4() {
             </Box>
             <Typography
               component="span"
-              color="text.secondary"
               sx={{
+                color: 'text.secondary',
                 opacity: 0.7,
                 display: 'flex'
               }}
@@ -133,10 +161,20 @@ function Block4() {
           </CardActionAreaWrapper>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
           <CardActionAreaWrapper>
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Avatar
                 sx={{
                   width: 64,
@@ -147,7 +185,11 @@ function Block4() {
               >
                 <SubscriptionsTwoToneIcon />
               </Avatar>
-              <Box ml={1.5}>
+              <Box
+                sx={{
+                  ml: 1.5
+                }}
+              >
                 <Typography
                   gutterBottom
                   variant="subtitle2"
@@ -167,14 +209,18 @@ function Block4() {
                       component="span"
                       sx={{
                         fontSize: `${theme.typography.pxToRem(11)}`,
-                        textTransform: 'uppercase',
                         fontWeight: 'bold'
                       }}
                     >
                       23 {t('tasks')}
                     </Box>
                   </Label>
-                  <Box component="span" pl={1.5}>
+                  <Box
+                    component="span"
+                    sx={{
+                      pl: 1.5
+                    }}
+                  >
                     <Text color="error"> {t('due today')}</Text>
                   </Box>
                 </Typography>
@@ -182,8 +228,8 @@ function Block4() {
             </Box>
             <Typography
               component="span"
-              color="text.secondary"
               sx={{
+                color: 'text.secondary',
                 opacity: 0.7,
                 display: 'flex'
               }}

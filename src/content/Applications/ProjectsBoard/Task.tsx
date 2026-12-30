@@ -1,3 +1,4 @@
+import ListItemButton from '@mui/material/ListItemButton';
 import { FC, forwardRef, useState, useRef } from 'react';
 import clsx from 'clsx';
 import PropTypes from 'prop-types';
@@ -8,7 +9,6 @@ import {
   Card,
   Tooltip,
   List as ListWrapper,
-  ListItem,
   ListItemText,
   Menu,
   Button,
@@ -19,6 +19,7 @@ import {
 } from '@mui/material';
 import { formatDistance } from 'date-fns';
 import { useTranslation } from 'react-i18next';
+import { createSelector, lruMemoize } from '@reduxjs/toolkit';
 import { useSelector } from 'src/store';
 import type { RootState } from 'src/store';
 import type { Task as TaskType, List, Member } from 'src/models/projects_board';
@@ -41,15 +42,22 @@ interface PopulatedTask extends TaskType {
   members: Member[];
 }
 
-const taskSelector = (state: RootState, taskId: string): PopulatedTask => {
-  const { tasks, members } = state.projectsBoard;
-  const task = tasks.byId[taskId];
+// memoised: react-redux 9 warns when a selector returns a new object each call
+const taskSelector = createSelector(
+  (state: RootState) => state.projectsBoard.tasks,
+  (state: RootState) => state.projectsBoard.members,
+  (_: RootState, taskId: string) => taskId,
+  (tasks, members, taskId): PopulatedTask => {
+    const task = tasks.byId[taskId];
 
-  return {
-    ...task,
-    members: task.memberIds.map((memberId: string) => members.byId[memberId])
-  };
-};
+    return {
+      ...task,
+      members: task.memberIds.map((memberId: string) => members.byId[memberId])
+    };
+  },
+  // one cache slot per card on the board
+  { memoize: lruMemoize, memoizeOptions: { maxSize: 100 } }
+);
 
 const LinearProgressWrapper = styled(LinearProgress)(
   ({ theme }) => `
@@ -84,7 +92,7 @@ const ButtonWrapper = styled(Button)(
 );
 
 const Task: FC<TaskProps> = forwardRef(
-  ({ taskId, dragging, index, list, ...rest }, ref) => {
+  ({ taskId, dragging = false, index, list, ...rest }, ref) => {
     const task = useSelector((state) => taskSelector(state, taskId));
     const { t }: { t: any } = useTranslation();
 
@@ -117,7 +125,11 @@ const Task: FC<TaskProps> = forwardRef(
             <Typography variant="subtitle1" noWrap>
               {task.description}
             </Typography>
-            <Box py={1}>
+            <Box
+              sx={{
+                py: 1
+              }}
+            >
               {task.comments > 0 && (
                 <Tooltip placement="top" arrow title={t('Comments')}>
                   <ButtonWrapper size="small" color="primary">
@@ -155,10 +167,12 @@ const Task: FC<TaskProps> = forwardRef(
               />
             </Box>
             <Box
-              pt={2}
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                pt: 2,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
               <Box>
                 {task.members.length > 0 && (
@@ -215,18 +229,18 @@ const Task: FC<TaskProps> = forwardRef(
             }}
             component="nav"
           >
-            <ListItem button>
+            <ListItemButton>
               <VisibilityTwoToneIcon />
               <ListItemText primary={t('View details')} />
-            </ListItem>
-            <ListItem button>
+            </ListItemButton>
+            <ListItemButton>
               <ArchiveTwoToneIcon />
               <ListItemText primary={t('Move to archive')} />
-            </ListItem>
-            <ListItem button>
+            </ListItemButton>
+            <ListItemButton>
               <DeleteForeverTwoToneIcon />
               <ListItemText primary={t('Delete')} />
-            </ListItem>
+            </ListItemButton>
           </ListWrapper>
         </Menu>
       </>
@@ -240,10 +254,6 @@ Task.propTypes = {
   index: PropTypes.number,
   // @ts-ignore
   list: PropTypes.object.isRequired
-};
-
-Task.defaultProps = {
-  dragging: false
 };
 
 export default Task;

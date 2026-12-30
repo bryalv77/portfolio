@@ -41,9 +41,9 @@ function Steps() {
         {t('Steps')}
       </Typography>
       <Typography
-        color="text.primary"
         variant="h1"
         sx={{
+          color: 'text.primary',
           pr: 0.5,
           display: 'inline-flex'
         }}
@@ -51,16 +51,20 @@ function Steps() {
         4500
       </Typography>
       <Typography
-        color="text.secondary"
         variant="h4"
         sx={{
+          color: 'text.secondary',
           pr: 2,
           display: 'inline-flex'
         }}
       >
         /10000
       </Typography>
-      <Box pt={3}>
+      <Box
+        sx={{
+          pt: 3
+        }}
+      >
         <LinearProgress value={45} color="primary" variant="determinate" />
       </Box>
     </Card>

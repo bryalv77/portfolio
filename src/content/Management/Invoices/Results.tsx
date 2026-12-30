@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useState, ReactElement, Ref, forwardRef } from 'react';
 import type { FC, ChangeEvent } from 'react';
 import PropTypes from 'prop-types';
@@ -170,7 +171,7 @@ const applyPagination = (
   return invoices.slice(page * limit, page * limit + limit);
 };
 
-const Results: FC<ResultsProps> = ({ invoices }) => {
+const Results: FC<ResultsProps> = ({ invoices = [] }) => {
   const [selectedItems, setSelectedInvoices] = useState<string[]>([]);
   const { t }: { t: any } = useTranslation();
   const { enqueueSnackbar } = useSnackbar();
@@ -292,16 +293,21 @@ const Results: FC<ResultsProps> = ({ invoices }) => {
           alignItems: 'center'
         }}
       >
-        <Grid alignItems="center" container spacing={3}>
-          <Grid item xs={12} lg={7} md={6}>
+        <Grid
+          container
+          spacing={3}
+          sx={{
+            alignItems: 'center'
+          }}
+        >
+          <Grid
+            size={{
+              xs: 12,
+              lg: 7,
+              md: 6
+            }}
+          >
             <TextField
-              InputProps={{
-                startAdornment: (
-                  <InputAdornment position="start">
-                    <SearchTwoToneIcon />
-                  </InputAdornment>
-                )
-              }}
               sx={{
                 m: 0
               }}
@@ -310,9 +316,24 @@ const Results: FC<ResultsProps> = ({ invoices }) => {
               value={query}
               fullWidth
               variant="outlined"
+              slotProps={{
+                input: {
+                  startAdornment: (
+                    <InputAdornment position="start">
+                      <SearchTwoToneIcon />
+                    </InputAdornment>
+                  )
+                }
+              }}
             />
           </Grid>
-          <Grid item xs={12} lg={5} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              lg: 5,
+              md: 6
+            }}
+          >
             <FormControl fullWidth variant="outlined">
               <InputLabel>{t('Status')}</InputLabel>
               <Select
@@ -331,24 +352,37 @@ const Results: FC<ResultsProps> = ({ invoices }) => {
         </Grid>
       </Card>
       <Card>
-        <Box pl={2} display="flex" alignItems="center">
+        <Box
+          sx={{
+            pl: 2,
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <Checkbox
             checked={selectedAllInvoices}
             indeterminate={selectedSomeInvoices}
             onChange={handleSelectAllInvoices}
           />
           {selectedBulkActions && (
-            <Box flex={1} p={2}>
+            <Box
+              sx={{
+                flex: 1,
+                p: 2
+              }}
+            >
               <BulkActions />
             </Box>
           )}
           {!selectedBulkActions && (
             <Box
-              flex={1}
-              p={2}
-              display={{ xs: 'block', sm: 'flex' }}
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                flex: 1,
+                p: 2,
+                display: { xs: 'block', sm: 'flex' },
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
               <Box>
                 <Typography component="span" variant="subtitle1">
@@ -372,13 +406,13 @@ const Results: FC<ResultsProps> = ({ invoices }) => {
 
         {paginatedInvoices.length === 0 ? (
           <Typography
+            variant="h3"
+            align="center"
             sx={{
+              fontWeight: 'normal',
+              color: 'text.secondary',
               py: 10
             }}
-            variant="h3"
-            fontWeight="normal"
-            color="text.secondary"
-            align="center"
           >
             {t("We couldn't find any invoices matching your search criteria")}
           </Typography>
@@ -408,7 +442,12 @@ const Results: FC<ResultsProps> = ({ invoices }) => {
                         selected={isInvoiceSelected}
                       >
                         <TableCell>
-                          <Box display="flex" alignItems="center">
+                          <Box
+                            sx={{
+                              display: 'flex',
+                              alignItems: 'center'
+                            }}
+                          >
                             <Checkbox
                               checked={isInvoiceSelected}
                               onChange={(event) =>
@@ -416,7 +455,11 @@ const Results: FC<ResultsProps> = ({ invoices }) => {
                               }
                               value={isInvoiceSelected}
                             />
-                            <Box pl={1}>
+                            <Box
+                              sx={{
+                                pl: 1
+                              }}
+                            >
                               <Typography noWrap variant="subtitle2">
                                 {invoice.number}
                               </Typography>
@@ -441,7 +484,12 @@ const Results: FC<ResultsProps> = ({ invoices }) => {
                           </Typography>
                         </TableCell>
                         <TableCell>
-                          <Box display="flex" alignItems="center">
+                          <Box
+                            sx={{
+                              display: 'flex',
+                              alignItems: 'center'
+                            }}
+                          >
                             <Avatar
                               sx={{
                                 mr: 1
@@ -490,7 +538,11 @@ const Results: FC<ResultsProps> = ({ invoices }) => {
                 </TableBody>
               </Table>
             </TableContainer>
-            <Box p={2}>
+            <Box
+              sx={{
+                p: 2
+              }}
+            >
               <TablePagination
                 component="div"
                 count={filteredInvoices.length}
@@ -509,16 +561,18 @@ const Results: FC<ResultsProps> = ({ invoices }) => {
         open={openConfirmDelete}
         maxWidth="sm"
         fullWidth
-        TransitionComponent={Transition}
         keepMounted
         onClose={closeConfirmDelete}
+        slots={{ transition: Transition }}
       >
         <Box
-          display="flex"
-          alignItems="center"
-          justifyContent="center"
-          flexDirection="column"
-          p={5}
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            flexDirection: 'column',
+            p: 5
+          }}
         >
           <AvatarError>
             <CloseIcon />
@@ -537,14 +591,14 @@ const Results: FC<ResultsProps> = ({ invoices }) => {
 
           <Typography
             align="center"
+            variant="h4"
             sx={{
+              fontWeight: 'normal',
+              color: 'text.secondary',
               pt: 2,
               pb: 4,
               px: 6
             }}
-            fontWeight="normal"
-            color="text.secondary"
-            variant="h4"
           >
             {t("You won't be able to revert after deletion")}
           </Typography>
@@ -580,10 +634,6 @@ const Results: FC<ResultsProps> = ({ invoices }) => {
 
 Results.propTypes = {
   invoices: PropTypes.array.isRequired
-};
-
-Results.defaultProps = {
-  invoices: []
 };
 
 export default Results;

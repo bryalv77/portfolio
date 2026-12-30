@@ -16,7 +16,7 @@ import Link from 'src/components/Link';
 
 import { useTranslation } from 'react-i18next';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Pagination, Navigation } from 'swiper';
+import { Pagination, Navigation } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
@@ -54,7 +54,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
   background: ${theme.palette.info.main};
   color: ${theme.palette.info.contrastText};
-  text-transform: uppercase;
   font-size: ${theme.typography.pxToRem(10)};
   font-weight: bold;
   line-height: 23px;
@@ -104,9 +103,10 @@ function TrainingPrograms() {
       />
       <Divider />
       <Box
-        px={3}
-        pb={2}
         sx={{
+          px: 3,
+          pb: 2,
+
           '.swiper-pagination-bullets': {
             bottom: '0 !important'
           }
@@ -185,9 +185,9 @@ function TrainingPrograms() {
               }}
             >
               <Link
-                lineHeight={1.5}
                 href="#"
                 sx={{
+                  lineHeight: 1.5,
                   transition: `${theme.transitions.create(['color'])}`,
                   color: `${theme.colors.alpha.black[100]}`,
 
@@ -268,9 +268,9 @@ function TrainingPrograms() {
               }}
             >
               <Link
-                lineHeight={1.5}
                 href="#"
                 sx={{
+                  lineHeight: 1.5,
                   transition: `${theme.transitions.create(['color'])}`,
                   color: `${theme.colors.alpha.black[100]}`,
 
@@ -351,9 +351,9 @@ function TrainingPrograms() {
               }}
             >
               <Link
-                lineHeight={1.5}
                 href="#"
                 sx={{
+                  lineHeight: 1.5,
                   transition: `${theme.transitions.create(['color'])}`,
                   color: `${theme.colors.alpha.black[100]}`,
 
@@ -434,9 +434,9 @@ function TrainingPrograms() {
               }}
             >
               <Link
-                lineHeight={1.5}
                 href="#"
                 sx={{
+                  lineHeight: 1.5,
                   transition: `${theme.transitions.create(['color'])}`,
                   color: `${theme.colors.alpha.black[100]}`,
 

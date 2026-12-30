@@ -86,7 +86,6 @@ const Label = styled(Box)(
   ({ theme }) => `
     background: ${theme.palette.info.main};
     color: ${theme.palette.info.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -101,7 +100,6 @@ const LabelWarning = styled(Box)(
     display: inline-block;
     background: ${theme.palette.warning.main};
     color: ${theme.palette.warning.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -116,7 +114,6 @@ const LabelError = styled(Box)(
     display: inline-block;
     background: ${theme.palette.error.main};
     color: ${theme.palette.error.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -131,7 +128,6 @@ const LabelSuccess = styled(Box)(
     display: inline-block;
     background: ${theme.palette.success.main};
     color: ${theme.palette.success.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -189,17 +185,23 @@ function Block1() {
             backgroundImage: 'url("/static/images/placeholders/covers/2.jpg")'
           }}
         />
-        <BoxComposedContent pb={9} pt={7}>
+        <BoxComposedContent sx={{ pb: 9, pt: 7 }}>
           <Typography
-            textAlign="center"
+            variant="h3"
             sx={{
+              textAlign: 'center',
               pb: 1
             }}
-            variant="h3"
           >
             {t('Technical Support')}
           </Typography>
-          <Typography textAlign="center" fontWeight="normal" variant="h4">
+          <Typography
+            variant="h4"
+            sx={{
+              textAlign: 'center',
+              fontWeight: 'normal'
+            }}
+          >
             {t(
               'If you have questions regarding you order, you can send us a message'
             )}
@@ -211,9 +213,18 @@ function Block1() {
           {t('Send message')}
         </Button>
       </BoxOverlineButton>
-      <Box p={3}>
+      <Box
+        sx={{
+          p: 3
+        }}
+      >
         <Grid container spacing={6}>
-          <Grid item xs={12} sm={4}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 4
+            }}
+          >
             <CardWrapper
               elevation={0}
               sx={{
@@ -236,7 +247,12 @@ function Block1() {
               <Typography variant="subtitle2">{t('users')}</Typography>
             </CardWrapper>
           </Grid>
-          <Grid item xs={12} sm={4}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 4
+            }}
+          >
             <CardWrapper
               elevation={0}
               sx={{
@@ -259,7 +275,12 @@ function Block1() {
               <Typography variant="subtitle2">{t('sales')}</Typography>
             </CardWrapper>
           </Grid>
-          <Grid item xs={12} sm={4}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 4
+            }}
+          >
             <CardWrapper
               elevation={0}
               sx={{
@@ -318,19 +339,19 @@ function Block1() {
               <TableCell align="right">
                 <Typography
                   sx={{
+                    color: 'text.secondary',
                     display: 'flex',
                     justifyContent: 'flex-end',
                     alignItems: 'center'
                   }}
-                  color="text.secondary"
                 >
                   <Typography
-                    sx={{
-                      pr: 0.5
-                    }}
                     component="span"
                     variant="h4"
-                    color="text.primary"
+                    sx={{
+                      color: 'text.primary',
+                      pr: 0.5
+                    }}
                   >
                     $68,492
                   </Typography>
@@ -372,19 +393,19 @@ function Block1() {
               <TableCell align="right">
                 <Typography
                   sx={{
+                    color: 'text.secondary',
                     display: 'flex',
                     justifyContent: 'flex-end',
                     alignItems: 'center'
                   }}
-                  color="text.secondary"
                 >
                   <Typography
-                    sx={{
-                      pr: 0.5
-                    }}
                     component="span"
                     variant="h4"
-                    color="text.primary"
+                    sx={{
+                      color: 'text.primary',
+                      pr: 0.5
+                    }}
                   >
                     483
                   </Typography>
@@ -426,19 +447,19 @@ function Block1() {
               <TableCell align="right">
                 <Typography
                   sx={{
+                    color: 'text.secondary',
                     display: 'flex',
                     justifyContent: 'flex-end',
                     alignItems: 'center'
                   }}
-                  color="text.secondary"
                 >
                   <Typography
-                    sx={{
-                      pr: 0.5
-                    }}
                     component="span"
                     variant="h4"
-                    color="text.primary"
+                    sx={{
+                      color: 'text.primary',
+                      pr: 0.5
+                    }}
                   >
                     $12,1M
                   </Typography>

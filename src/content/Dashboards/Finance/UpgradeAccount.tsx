@@ -107,7 +107,7 @@ function UpgradeAccount() {
       }
     },
     markers: {
-      size: 0
+      size: 4
     },
     tooltip: {
       x: {
@@ -137,7 +137,12 @@ function UpgradeAccount() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} lg={9}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 9
+        }}
+      >
         <Card
           sx={{
             display: 'flex',
@@ -165,12 +170,12 @@ function UpgradeAccount() {
             </Typography>
             <Typography
               variant="h4"
-              fontWeight="normal"
-              sx={{
-                pb: 4
-              }}
               color="primary"
               component="p"
+              sx={{
+                fontWeight: 'normal',
+                pb: 4
+              }}
             >
               {t('Manage your finances in style!')}
             </Typography>
@@ -201,9 +206,14 @@ function UpgradeAccount() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 3
+        }}
+      >
         <Grid container spacing={4}>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Card
               sx={{
                 overflow: 'visible',
@@ -212,7 +222,12 @@ function UpgradeAccount() {
                 justifyContent: 'space-between'
               }}
             >
-              <Box py={1} px={2.5}>
+              <Box
+                sx={{
+                  py: 1,
+                  px: 2.5
+                }}
+              >
                 <Typography
                   variant="caption"
                   sx={{
@@ -242,7 +257,13 @@ function UpgradeAccount() {
                   <KeyboardArrowUpTwoToneIcon fontSize="small" />
                 </Typography>
               </Box>
-              <Box flexGrow={1} pt={3}>
+              <Box
+                sx={{
+                  flexGrow: 1,
+                  minWidth: 0,
+                  pt: 3
+                }}
+              >
                 <Chart
                   options={chart3Options}
                   series={chart3Data}
@@ -252,7 +273,7 @@ function UpgradeAccount() {
               </Box>
             </Card>
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <CardWrapper>
               <CardActionAreaWrapper
                 sx={{
@@ -278,10 +299,9 @@ function UpgradeAccount() {
                   />
                   <Typography
                     variant="h3"
-                    fontWeight="bold"
                     sx={{
+                      fontWeight: 'bold',
                       fontSize: `${theme.typography.pxToRem(14)}`,
-                      textTransform: 'uppercase'
                     }}
                   >
                     {t('Requests sent')}

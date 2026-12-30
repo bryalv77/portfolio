@@ -99,12 +99,6 @@ function RecentQuestions() {
                 Can I use this template in React apps?
               </>
             }
-            primaryTypographyProps={{
-              variant: 'h3',
-              sx: {
-                pb: 2
-              }
-            }}
             secondary={
               <>
                 <div>
@@ -114,13 +108,20 @@ function RecentQuestions() {
                   procure him some great pleasure.
                 </div>
                 <BoxWrapper
-                  display="flex"
-                  alignItems="stretch"
-                  justifyContent="space-between"
-                  mt={2}
-                  p={1}
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'stretch',
+                    justifyContent: 'space-between',
+                    mt: 2,
+                    p: 1
+                  }}
                 >
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <ButtonWrapper
                       size="small"
                       color="secondary"
@@ -135,7 +136,12 @@ function RecentQuestions() {
                       orientation="vertical"
                       flexItem
                     />
-                    <Typography variant="body2" color="text.primary">
+                    <Typography
+                      variant="body2"
+                      sx={{
+                        color: 'text.primary'
+                      }}
+                    >
                       <b>420</b> {t('views')}
                     </Typography>
                   </Box>
@@ -145,9 +151,18 @@ function RecentQuestions() {
                 </BoxWrapper>
               </>
             }
-            secondaryTypographyProps={{
-              variant: 'body1',
-              color: 'textPrimary'
+            slotProps={{
+              primary: {
+                variant: 'h3',
+                sx: {
+                  pb: 2
+                }
+              },
+
+              secondary: {
+                variant: 'body1',
+                color: 'textPrimary'
+              }
             }}
           />
         </ListItem>
@@ -192,12 +207,6 @@ function RecentQuestions() {
                 How should I proceed with integration?
               </>
             }
-            primaryTypographyProps={{
-              variant: 'h3',
-              sx: {
-                pb: 2
-              }
-            }}
             secondary={
               <>
                 <div>
@@ -208,13 +217,20 @@ function RecentQuestions() {
                   here, content here', making it look like readable English.
                 </div>
                 <BoxWrapper
-                  display="flex"
-                  alignItems="stretch"
-                  justifyContent="space-between"
-                  mt={2}
-                  p={1}
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'stretch',
+                    justifyContent: 'space-between',
+                    mt: 2,
+                    p: 1
+                  }}
                 >
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <ButtonWrapper
                       size="small"
                       color="secondary"
@@ -229,7 +245,12 @@ function RecentQuestions() {
                       orientation="vertical"
                       flexItem
                     />
-                    <Typography variant="body2" color="text.primary">
+                    <Typography
+                      variant="body2"
+                      sx={{
+                        color: 'text.primary'
+                      }}
+                    >
                       <b>323</b> {t('views')}
                     </Typography>
                   </Box>
@@ -239,9 +260,18 @@ function RecentQuestions() {
                 </BoxWrapper>
               </>
             }
-            secondaryTypographyProps={{
-              variant: 'body1',
-              color: 'textPrimary'
+            slotProps={{
+              primary: {
+                variant: 'h3',
+                sx: {
+                  pb: 2
+                }
+              },
+
+              secondary: {
+                variant: 'body1',
+                color: 'textPrimary'
+              }
             }}
           />
         </ListItem>

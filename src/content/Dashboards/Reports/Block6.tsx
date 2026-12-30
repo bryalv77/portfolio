@@ -35,7 +35,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
     font-size: ${theme.typography.pxToRem(13)};
     font-weight: bold;
-    text-transform: uppercase;
     border-radius: ${theme.general.borderRadiusSm};
     padding: ${theme.spacing(0.9, 1.5, 0.7)};
     line-height: 1;
@@ -150,7 +149,12 @@ function Block6() {
         >
           Shania O'Brien
         </Link>
-        <Box mt={1} mb={1.5}>
+        <Box
+          sx={{
+            mt: 1,
+            mb: 1.5
+          }}
+        >
           <LabelWrapper
             sx={{
               background: `${theme.colors.error.main}`,
@@ -162,12 +166,16 @@ function Block6() {
         </Box>
         <Typography variant="subtitle2">
           {t(
-            'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+            'Sample card content.'
           )}
           .
         </Typography>
       </CardWrapper>
-      <Box p={3}>
+      <Box
+        sx={{
+          p: 3
+        }}
+      >
         <Box
           sx={{
             textAlign: 'center',
@@ -252,9 +260,18 @@ function Block6() {
             </IconButtonWrapper>
           </Tooltip>
         </Box>
-        <Box p={2}>
+        <Box
+          sx={{
+            p: 2
+          }}
+        >
           <Grid container spacing={4}>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Card variant="outlined">
                 <CardActionAreaWrapper
                   sx={{
@@ -275,7 +292,12 @@ function Block6() {
                 </CardActionAreaWrapper>
               </Card>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Card variant="outlined">
                 <CardActionAreaWrapper
                   sx={{

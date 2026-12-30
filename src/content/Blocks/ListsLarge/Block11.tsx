@@ -86,19 +86,19 @@ function Block11() {
       }}
     >
       <Box
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          p: 2,
           background: `${theme.colors.alpha.black[5]}`
         }}
-        p={2}
       >
         <Box>
           <Typography
             variant="caption"
-            fontWeight="bold"
             sx={{
+              fontWeight: 'bold',
               color: `${theme.colors.alpha.trueWhite[70]}`,
               fontSize: `${theme.typography.pxToRem(12)}`
             }}

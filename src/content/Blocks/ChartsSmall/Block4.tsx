@@ -65,7 +65,7 @@ function Block4() {
     ],
     stroke: {
       colors: [theme.colors.error.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.error.main]
@@ -105,7 +105,7 @@ function Block4() {
     ],
     stroke: {
       colors: [theme.colors.success.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.success.main]
@@ -145,7 +145,7 @@ function Block4() {
     ],
     stroke: {
       colors: [theme.colors.primary.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.primary.main]
@@ -159,9 +159,20 @@ function Block4() {
 
   return (
     <Grid container spacing={3}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
-          <Box display="flex" alignItems="center" p={2}>
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              p: 2
+            }}
+          >
             <Badge
               anchorOrigin={{
                 vertical: 'bottom',
@@ -179,7 +190,11 @@ function Block4() {
                 src="/static/images/placeholders/logo/spotify.svg"
               />
             </Badge>
-            <Box pl={1}>
+            <Box
+              sx={{
+                pl: 1
+              }}
+            >
               <Typography variant="h4" noWrap>
                 Spotify
               </Typography>
@@ -189,7 +204,11 @@ function Block4() {
             </Box>
           </Box>
           <Divider />
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Chart
               options={Box1Options}
               series={Box1Data}
@@ -199,10 +218,12 @@ function Block4() {
           </Box>
           <Divider />
           <Box
-            p={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              p: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Button variant="outlined" size="small" color="error">
               {t('Delete')}
@@ -213,9 +234,20 @@ function Block4() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
-          <Box display="flex" alignItems="center" p={2}>
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              p: 2
+            }}
+          >
             <AvatarWrapper
               sx={{
                 fontSize: `${theme.typography.pxToRem(16)}`,
@@ -224,7 +256,11 @@ function Block4() {
             >
               EJ
             </AvatarWrapper>
-            <Box pl={1}>
+            <Box
+              sx={{
+                pl: 1
+              }}
+            >
               <Typography variant="h4" noWrap>
                 Eric Johnson
               </Typography>
@@ -234,7 +270,11 @@ function Block4() {
             </Box>
           </Box>
           <Divider />
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Chart
               options={Box2Options}
               series={Box2Data}
@@ -244,10 +284,12 @@ function Block4() {
           </Box>
           <Divider />
           <Box
-            p={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              p: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Button variant="outlined" size="small" color="error">
               {t('Delete')}
@@ -258,14 +300,29 @@ function Block4() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
-          <Box display="flex" alignItems="center" p={2}>
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              p: 2
+            }}
+          >
             <AvatarWrapper
               alt="Slack"
               src="/static/images/placeholders/logo/slack.svg"
             />
-            <Box pl={1}>
+            <Box
+              sx={{
+                pl: 1
+              }}
+            >
               <Typography variant="h4" noWrap>
                 Slack
               </Typography>
@@ -275,7 +332,11 @@ function Block4() {
             </Box>
           </Box>
           <Divider />
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Chart
               options={Box3Options}
               series={Box3Data}
@@ -285,10 +346,12 @@ function Block4() {
           </Box>
           <Divider />
           <Box
-            p={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              p: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Button variant="outlined" size="small" color="error">
               {t('Delete')}

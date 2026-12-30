@@ -208,7 +208,7 @@ function AudienceOverview() {
       hover: {
         sizeOffset: 2
       },
-      shape: 'circle',
+      shape: 'square',
       size: 6,
       strokeWidth: 3,
       strokeOpacity: 1,
@@ -216,7 +216,7 @@ function AudienceOverview() {
       colors: [theme.colors.alpha.white[100]]
     },
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       lineCap: 'butt',
       width: 3
     },
@@ -342,7 +342,11 @@ function AudienceOverview() {
             </MenuItem>
           ))}
         </Menu>
-        <Box mt={2}>
+        <Box
+          sx={{
+            mt: 2
+          }}
+        >
           <Chart
             options={ChartAudienceOptions}
             series={[
@@ -361,14 +365,20 @@ function AudienceOverview() {
       <Divider />
       <CardActionsWrapper>
         <Box>
-          <Grid container alignItems="center">
+          <Grid
+            container
+            sx={{
+              alignItems: 'center'
+            }}
+          >
             <Grid
-              xs={12}
-              sm={6}
-              md={4}
-              item
               sx={{
                 position: 'relative'
+              }}
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 4
               }}
             >
               <Box
@@ -409,12 +419,13 @@ function AudienceOverview() {
               <Divider />
             </Grid>
             <Grid
-              xs={12}
-              sm={6}
-              md={4}
-              item
               sx={{
                 position: 'relative'
+              }}
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 4
               }}
             >
               <Box
@@ -454,12 +465,13 @@ function AudienceOverview() {
               <Divider />
             </Grid>
             <Grid
-              xs={12}
-              sm={6}
-              md={4}
-              item
               sx={{
                 position: 'relative'
+              }}
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 4
               }}
             >
               <Box
@@ -500,12 +512,13 @@ function AudienceOverview() {
               <Divider />
             </Grid>
             <Grid
-              xs={12}
-              sm={6}
-              md={4}
-              item
               sx={{
                 position: 'relative'
+              }}
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 4
               }}
             >
               <Box
@@ -548,12 +561,13 @@ function AudienceOverview() {
               <Divider />
             </Grid>
             <Grid
-              xs={12}
-              sm={6}
-              md={4}
-              item
               sx={{
                 position: 'relative'
+              }}
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 4
               }}
             >
               <Box
@@ -594,12 +608,13 @@ function AudienceOverview() {
               <Divider />
             </Grid>
             <Grid
-              xs={12}
-              sm={6}
-              md={4}
-              item
               sx={{
                 position: 'relative'
+              }}
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 4
               }}
             >
               <Box

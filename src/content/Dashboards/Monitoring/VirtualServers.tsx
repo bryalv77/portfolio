@@ -99,15 +99,27 @@ function VirtualServers() {
         {t('Virtual Servers')}
       </Typography>
       <Grid container spacing={3}>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <Card>
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
-              p={2}
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                p: 2
+              }}
             >
-              <Typography variant="h5" lineHeight={1}>
+              <Typography
+                variant="h5"
+                sx={{
+                  lineHeight: 1
+                }}
+              >
                 App Staging
               </Typography>
               <Label color="success">
@@ -161,15 +173,22 @@ function VirtualServers() {
                 <Divider component="li" />
               </List>
               <Box
-                display="flex"
-                alignItems="center"
-                pt={2}
-                justifyContent="space-between"
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  pt: 2,
+                  justifyContent: 'space-between'
+                }}
               >
                 <Box>
                   <Button variant="text">{t('More information')}</Button>
                 </Box>
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Tooltip arrow title={t('Share')}>
                     <IconButton
                       sx={{
@@ -210,15 +229,27 @@ function VirtualServers() {
             </Box>
           </Card>
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <Card>
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
-              p={2}
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                p: 2
+              }}
             >
-              <Typography variant="h5" lineHeight={1}>
+              <Typography
+                variant="h5"
+                sx={{
+                  lineHeight: 1
+                }}
+              >
                 Ubuntu Server
               </Typography>
               <Label color="error">
@@ -272,15 +303,22 @@ function VirtualServers() {
                 <Divider component="li" />
               </List>
               <Box
-                display="flex"
-                alignItems="center"
-                pt={2}
-                justifyContent="space-between"
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  pt: 2,
+                  justifyContent: 'space-between'
+                }}
               >
                 <Box>
                   <Button variant="text">{t('More information')}</Button>
                 </Box>
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Tooltip arrow title={t('Share')}>
                     <IconButton
                       sx={{

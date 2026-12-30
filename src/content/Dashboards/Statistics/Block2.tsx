@@ -135,16 +135,18 @@ function Block2() {
   return (
     <Card>
       <Box
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
-        p={2}
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          p: 2
+        }}
       >
         <Box>
           <Typography
             variant="caption"
-            fontWeight="bold"
             sx={{
+              fontWeight: 'bold',
               fontSize: `${theme.typography.pxToRem(12)}`
             }}
           >
@@ -166,19 +168,24 @@ function Block2() {
       </Box>
       <Divider />
       <Box
-        py={1}
-        px={2}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
         sx={{
+          py: 1,
+          px: 2,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
           background: `${theme.colors.alpha.black[5]}`
         }}
       >
         <Button size="small" color="error">
           {t('Delete all')}
         </Button>
-        <Typography variant="body2" fontWeight="bold">
+        <Typography
+          variant="body2"
+          sx={{
+            fontWeight: 'bold'
+          }}
+        >
           Emma Taylor
         </Typography>
       </Box>
@@ -222,7 +229,6 @@ function Block2() {
                         alignSelf: 'center',
                         padding: `${theme.spacing(0.5, 1.6, 0.5, 1.2)}`,
                         backgroundColor: `${theme.colors.secondary.lighter}`,
-                        textTransform: 'uppercase',
                         fontSize: `${theme.typography.pxToRem(11)}`,
                         '&:hover': {
                           backgroundColor: `${theme.colors.secondary.main}`,
@@ -259,18 +265,23 @@ function Block2() {
                     disableTypography
                     primary={
                       <Typography
+                        variant="h5"
                         sx={{
+                          color: 'text.primary',
                           pb: 0.6
                         }}
-                        color="text.primary"
-                        variant="h5"
                       >
                         {item.name}
                       </Typography>
                     }
                     secondary={
                       <>
-                        <Box display="flex" alignItems="flex-start">
+                        <Box
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'flex-start'
+                          }}
+                        >
                           <DotLegend
                             style={{
                               background: `${theme.colors.success.main}`
@@ -299,10 +310,10 @@ function Block2() {
       <Divider />
       <Box
         sx={{
+          p: 2,
           background: `${theme.colors.alpha.black[5]}`,
           textAlign: 'center'
         }}
-        p={2}
       >
         <Button
           size="small"

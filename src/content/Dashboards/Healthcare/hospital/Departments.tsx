@@ -57,12 +57,6 @@ function Departments() {
       }
     },
     states: {
-      normal: {
-        filter: {
-          type: 'none',
-          value: 0
-        }
-      },
       hover: {
         filter: {
           type: 'none',
@@ -123,33 +117,54 @@ function Departments() {
     >
       <CardHeader title={t('Departments')} />
       <Divider />
-      <Box py={3}>
-        <Grid container spacing={0} justifyContent="center" alignItems="center">
+      <Box
+        sx={{
+          py: 3
+        }}
+      >
+        <Grid
+          container
+          spacing={0}
+          sx={{
+            justifyContent: 'center',
+            alignItems: 'center'
+          }}
+        >
           <Grid
-            display="flex"
-            alignItems="center"
-            justifyContent="center"
-            xs={12}
-            sm={4}
-            item
+            size={{
+              xs: 12,
+              sm: 4
+            }}
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
           >
             <Box
               sx={{
                 maxWidth: 150
               }}
             >
-              <Typography align="center" variant="h4" lineHeight="1.5">
+              <Typography
+                align="center"
+                variant="h4"
+                sx={{
+                  lineHeight: '1.5'
+                }}
+              >
                 {t('Obstetrics and Gynaecology')}
               </Typography>
             </Box>
           </Grid>
           <Grid
-            xs={12}
-            sm={4}
             sx={{
               position: 'relative'
             }}
-            item
+            size={{
+              xs: 12,
+              sm: 4
+            }}
           >
             <Box
               component="span"
@@ -174,12 +189,13 @@ function Departments() {
             </BoxChartWrapper>
           </Grid>
           <Grid
-            xs={12}
-            sm={4}
             sx={{
               position: 'relative'
             }}
-            item
+            size={{
+              xs: 12,
+              sm: 4
+            }}
           >
             <Box
               component="span"
@@ -206,33 +222,54 @@ function Departments() {
         </Grid>
       </Box>
       <Divider />
-      <Box py={3}>
-        <Grid container spacing={0} justifyContent="center" alignItems="center">
+      <Box
+        sx={{
+          py: 3
+        }}
+      >
+        <Grid
+          container
+          spacing={0}
+          sx={{
+            justifyContent: 'center',
+            alignItems: 'center'
+          }}
+        >
           <Grid
-            display="flex"
-            alignItems="center"
-            justifyContent="center"
-            xs={12}
-            sm={4}
-            item
+            size={{
+              xs: 12,
+              sm: 4
+            }}
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
           >
             <Box
               sx={{
                 maxWidth: 150
               }}
             >
-              <Typography align="center" variant="h4" lineHeight="1.5">
+              <Typography
+                align="center"
+                variant="h4"
+                sx={{
+                  lineHeight: '1.5'
+                }}
+              >
                 {t('Medical Gastroenterology')}
               </Typography>
             </Box>
           </Grid>
           <Grid
-            xs={12}
-            sm={4}
             sx={{
               position: 'relative'
             }}
-            item
+            size={{
+              xs: 12,
+              sm: 4
+            }}
           >
             <Box
               component="span"
@@ -257,12 +294,13 @@ function Departments() {
             </BoxChartWrapper>
           </Grid>
           <Grid
-            xs={12}
-            sm={4}
             sx={{
               position: 'relative'
             }}
-            item
+            size={{
+              xs: 12,
+              sm: 4
+            }}
           >
             <Box
               component="span"

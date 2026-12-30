@@ -19,7 +19,13 @@ function Block6() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.success.main}`,
@@ -30,7 +36,11 @@ function Block6() {
           <Text color="success">
             <PersonTwoToneIcon fontSize="large" />
           </Text>
-          <Box mt={0.5}>
+          <Box
+            sx={{
+              mt: 0.5
+            }}
+          >
             <Typography component="span" variant="h4">
               1,585
             </Typography>{' '}
@@ -40,7 +50,13 @@ function Block6() {
           </Box>
         </CardBorderBottom>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.warning.main}`,
@@ -51,7 +67,11 @@ function Block6() {
           <Text color="warning">
             <MonetizationOnTwoToneIcon fontSize="large" />
           </Text>
-          <Box mt={0.5}>
+          <Box
+            sx={{
+              mt: 0.5
+            }}
+          >
             <Typography component="span" variant="h4">
               32,595
             </Typography>{' '}
@@ -61,7 +81,13 @@ function Block6() {
           </Box>
         </CardBorderBottom>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.primary.main}`,
@@ -72,7 +98,11 @@ function Block6() {
           <Text color="primary">
             <AccountBalanceWalletTwoToneIcon fontSize="large" />
           </Text>
-          <Box mt={0.5}>
+          <Box
+            sx={{
+              mt: 0.5
+            }}
+          >
             <Typography component="span" variant="h4">
               $12,634
             </Typography>{' '}
@@ -82,7 +112,13 @@ function Block6() {
           </Box>
         </CardBorderBottom>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.error.main}`,
@@ -93,7 +129,11 @@ function Block6() {
           <Text color="error">
             <SubscriptionsTwoToneIcon fontSize="large" />
           </Text>
-          <Box mt={0.5}>
+          <Box
+            sx={{
+              mt: 0.5
+            }}
+          >
             <Typography component="span" variant="h4">
               643
             </Typography>{' '}

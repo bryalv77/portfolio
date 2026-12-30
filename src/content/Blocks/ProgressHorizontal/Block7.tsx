@@ -42,24 +42,36 @@ function Block7() {
       <Stack
         direction={{ xs: 'column', md: 'row' }}
         divider={<Divider orientation="vertical" flexItem />}
-        justifyContent="space-between"
-        alignItems="stretch"
         spacing={0}
+        sx={{
+          justifyContent: 'space-between',
+          alignItems: 'stretch'
+        }}
       >
-        <Box p={3} flexGrow={1}>
-          <Typography variant="h4" textAlign="center">
+        <Box
+          sx={{
+            p: 3,
+            flexGrow: 1
+          }}
+        >
+          <Typography
+            variant="h4"
+            sx={{
+              textAlign: 'center'
+            }}
+          >
             {t('Project management')}
           </Typography>
           <Stack
+            direction="row"
+            divider={<Divider orientation="vertical" flexItem />}
+            spacing={2}
             sx={{
+              justifyContent: 'space-evenly',
+              alignItems: 'center',
               mt: 2.5,
               textAlign: 'center'
             }}
-            direction="row"
-            divider={<Divider orientation="vertical" flexItem />}
-            justifyContent="space-evenly"
-            alignItems="center"
-            spacing={2}
           >
             <Box>
               <Typography gutterBottom variant="subtitle2">
@@ -88,23 +100,35 @@ function Block7() {
             </Box>
           </Stack>
         </Box>
-        <Box p={3} flexGrow={1}>
-          <Typography variant="h4" textAlign="center">
+        <Box
+          sx={{
+            p: 3,
+            flexGrow: 1
+          }}
+        >
+          <Typography
+            variant="h4"
+            sx={{
+              textAlign: 'center'
+            }}
+          >
             {t('Current progress')}
           </Typography>
           <Box
-            display="flex"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
               pt: 2.5
             }}
-            alignItems="center"
-            justifyContent="space-between"
           >
             <Typography variant="subtitle2">Orders</Typography>
             <Typography
               variant="subtitle2"
-              fontWeight="bold"
-              color="text.primary"
+              sx={{
+                fontWeight: 'bold',
+                color: 'text.primary'
+              }}
             >
               765
             </Typography>
@@ -117,15 +141,19 @@ function Block7() {
             value={67.5}
           />
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography variant="subtitle1">0</Typography>
             <Typography
               variant="subtitle1"
-              fontWeight="bold"
-              color="text.primary"
+              sx={{
+                fontWeight: 'bold',
+                color: 'text.primary'
+              }}
             >
               100%
             </Typography>

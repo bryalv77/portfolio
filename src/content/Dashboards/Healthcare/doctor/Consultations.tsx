@@ -105,12 +105,12 @@ function Consultations() {
         type="donut"
       />
       <Box
-        display="flex"
-        alignItems="center"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
           py: 2
         }}
-        justifyContent="center"
       >
         <Typography
           variant="h3"
@@ -125,18 +125,29 @@ function Consultations() {
           <b>+10%</b>
         </Label>
       </Box>
-      <Box display="flex" alignItems="center" justifyContent="center">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center'
+        }}
+      >
         <Typography
           variant="h1"
           align="center"
-          lineHeight={1}
           sx={{
+            lineHeight: 1,
             mr: 1
           }}
         >
           21
         </Typography>
-        <Typography variant="subtitle2" fontWeight="bold">
+        <Typography
+          variant="subtitle2"
+          sx={{
+            fontWeight: 'bold'
+          }}
+        >
           {t('Today')}
         </Typography>
       </Box>

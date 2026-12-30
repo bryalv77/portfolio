@@ -52,7 +52,11 @@ function Sidebar() {
           }}
         >
           <Scrollbar>
-            <Box pt={1}>
+            <Box
+              sx={{
+                pt: 1
+              }}
+            >
               <SidebarMenu />
             </Box>
           </Scrollbar>

@@ -123,12 +123,12 @@ function Block6() {
         title={
           <>
             <Typography
-              sx={{
-                fontSize: `${theme.typography.pxToRem(17)}`
-              }}
               gutterBottom
               variant="h3"
-              textAlign="center"
+              sx={{
+                textAlign: 'center',
+                fontSize: `${theme.typography.pxToRem(17)}`
+              }}
             >
               {t('Shopping Cart')}
             </Typography>
@@ -136,7 +136,12 @@ function Block6() {
         }
         subheader={
           <>
-            <Typography variant="subtitle2" textAlign="center">
+            <Typography
+              variant="subtitle2"
+              sx={{
+                textAlign: 'center'
+              }}
+            >
               {t('Checkout is almost done')}
             </Typography>
           </>
@@ -205,7 +210,12 @@ function Block6() {
                       display: { xs: 'none', md: 'inline-block' }
                     }}
                   >
-                    <Box ml={3} textAlign="right">
+                    <Box
+                      sx={{
+                        ml: 3,
+                        textAlign: 'right'
+                      }}
+                    >
                       <IconButtonWrapper
                         sx={{
                           backgroundColor: `${theme.colors.primary.main}`,
@@ -260,15 +270,20 @@ function Block6() {
           p: 2
         }}
       >
-        <Typography variant="caption" fontWeight="bold">
+        <Typography
+          variant="caption"
+          sx={{
+            fontWeight: 'bold'
+          }}
+        >
           {t('Total')}
           <Typography
-            sx={{
-              pl: 1
-            }}
             component="span"
             variant="h4"
-            color="text.primary"
+            sx={{
+              color: 'text.primary',
+              pl: 1
+            }}
           >
             <b>$12,685</b>
           </Typography>
@@ -277,8 +292,8 @@ function Block6() {
       <Divider />
 
       <Box
-        p={2}
         sx={{
+          p: 2,
           textAlign: 'center'
         }}
       >
@@ -288,7 +303,6 @@ function Block6() {
           sx={{
             py: 2,
             fontSize: `${theme.typography.pxToRem(12)}`,
-            textTransform: 'uppercase'
           }}
         >
           {t('Proceed to checkout')}

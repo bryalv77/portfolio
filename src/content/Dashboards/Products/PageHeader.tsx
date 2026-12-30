@@ -46,12 +46,19 @@ function PageHeader() {
 
   return (
     <Box
-      display="flex"
-      alignItems={{ xs: 'stretch', md: 'center' }}
-      flexDirection={{ xs: 'column', md: 'row' }}
-      justifyContent="space-between"
+      sx={{
+        display: 'flex',
+        alignItems: { xs: 'stretch', md: 'center' },
+        flexDirection: { xs: 'column', md: 'row' },
+        justifyContent: 'space-between'
+      }}
     >
-      <Box display="flex" alignItems="center">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <AvatarPageTitle variant="rounded">
           <WhatshotTwoToneIcon fontSize="large" />
         </AvatarPageTitle>
@@ -59,26 +66,32 @@ function PageHeader() {
           <Typography variant="h3" component="h3" gutterBottom>
             {t('Products')}
           </Typography>
-          <Typography variant="subtitle2">
-            {t('Manage your store overview panel with ease and style')}
-          </Typography>
         </Box>
       </Box>
       <Stack
-        sx={{
-          mt: { xs: 3, md: 0 }
-        }}
         direction="row"
-        justifyContent="space-evenly"
-        alignItems="stretch"
         divider={<Divider orientation="vertical" flexItem />}
         spacing={2}
+        sx={{
+          justifyContent: 'space-evenly',
+          alignItems: 'stretch',
+          mt: { xs: 3, md: 0 }
+        }}
       >
-        <Box display="flex" alignItems="flex-start">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'flex-start'
+          }}
+        >
           <Text color="success">
             <TrendingUpTwoToneIcon fontSize="large" />
           </Text>
-          <Box ml={1}>
+          <Box
+            sx={{
+              ml: 1
+            }}
+          >
             <Typography
               variant="h3"
               sx={{
@@ -87,16 +100,22 @@ function PageHeader() {
             >
               $14,264
             </Typography>
-            <Typography noWrap variant="subtitle2">
-              {t('gross income')}
-            </Typography>
           </Box>
         </Box>
-        <Box display="flex" alignItems="flex-start">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'flex-start'
+          }}
+        >
           <Text color="error">
             <TrendingDownTwoToneIcon fontSize="large" />
           </Text>
-          <Box ml={1}>
+          <Box
+            sx={{
+              ml: 1
+            }}
+          >
             <Typography
               variant="h3"
               sx={{
@@ -104,9 +123,6 @@ function PageHeader() {
               }}
             >
               $6,598
-            </Typography>
-            <Typography noWrap variant="subtitle2">
-              {t('net profit')}
             </Typography>
           </Box>
         </Box>

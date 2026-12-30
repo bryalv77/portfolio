@@ -169,7 +169,13 @@ function TransactionsStatistics() {
       <CardHeader title={t('Transactions Statistics')} />
       <Divider />
       <CardContent>
-        <Box display="flex" alignItems="center" justifyContent="space-between">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
+        >
           <Button
             size="small"
             variant="outlined"
@@ -179,11 +185,16 @@ function TransactionsStatistics() {
           >
             {period}
           </Button>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               variant="body2"
-              color="text.secondary"
               sx={{
+                color: 'text.secondary',
                 display: 'flex',
                 alignItems: 'center',
                 mr: 2
@@ -194,8 +205,8 @@ function TransactionsStatistics() {
             </Typography>
             <Typography
               variant="body2"
-              color="text.secondary"
               sx={{
+                color: 'text.secondary',
                 display: 'flex',
                 alignItems: 'center'
               }}
@@ -253,25 +264,41 @@ function TransactionsStatistics() {
           }}
         >
           <Grid spacing={4} container>
-            <Grid item sm={6}>
+            <Grid
+              size={{
+                sm: 6
+              }}
+            >
               <Typography variant="subtitle2" gutterBottom>
                 {t('Income')}
               </Typography>
               <Typography variant="h3">{data.income}</Typography>
             </Grid>
-            <Grid item sm={6}>
+            <Grid
+              size={{
+                sm: 6
+              }}
+            >
               <Typography variant="subtitle2" gutterBottom>
                 {t('Expenses')}
               </Typography>
               <Typography variant="h3">{data.expenses}</Typography>
             </Grid>
-            <Grid item sm={6}>
+            <Grid
+              size={{
+                sm: 6
+              }}
+            >
               <Typography variant="subtitle2" gutterBottom>
                 {t('Taxes')}
               </Typography>
               <Typography variant="h3">{data.taxes}</Typography>
             </Grid>
-            <Grid item sm={6}>
+            <Grid
+              size={{
+                sm: 6
+              }}
+            >
               <Typography variant="subtitle2" gutterBottom>
                 {t('Bills')}
               </Typography>

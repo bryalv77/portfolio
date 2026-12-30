@@ -12,6 +12,7 @@ import { useAuth } from 'src/hooks/useAuth';
 import { useTranslation } from 'react-i18next';
 import AttachFileTwoToneIcon from '@mui/icons-material/AttachFileTwoTone';
 import SendTwoToneIcon from '@mui/icons-material/SendTwoTone';
+import EmojiEmotionsTwoToneIcon from '@mui/icons-material/EmojiEmotionsTwoTone';
 
 const MessageInputWrapper = styled(InputBase)(
   ({ theme }) => `
@@ -39,7 +40,13 @@ function BottomBarContent() {
         p: 2
       }}
     >
-      <Box flexGrow={1} display="flex" alignItems="center">
+      <Box
+        sx={{
+          flexGrow: 1,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Avatar
           sx={{ display: { xs: 'none', sm: 'flex' }, mr: 1 }}
           alt={user.name}
@@ -57,7 +64,7 @@ function BottomBarContent() {
             sx={{ fontSize: theme.typography.pxToRem(16) }}
             color="primary"
           >
-            😀
+            <EmojiEmotionsTwoToneIcon fontSize="small" />
           </IconButton>
         </Tooltip>
         <Input accept="image/*" id="messenger-upload-file" type="file" />

@@ -1,3 +1,4 @@
+import ListItemButton from '@mui/material/ListItemButton';
 import type { FC } from 'react';
 import { useEffect, useState, useRef } from 'react';
 import { format, formatDistance } from 'date-fns';
@@ -9,7 +10,6 @@ import {
   Tooltip,
   Typography,
   ListItemText,
-  ListItem,
   Card,
   List,
   Menu,
@@ -31,6 +31,7 @@ import MarkEmailReadTwoToneIcon from '@mui/icons-material/MarkEmailReadTwoTone';
 import MoreVertTwoToneIcon from '@mui/icons-material/MoreVertTwoTone';
 import AttachFileTwoToneIcon from '@mui/icons-material/AttachFileTwoTone';
 import ReplyTwoToneIcon from '@mui/icons-material/ReplyTwoTone';
+import EmojiEmotionsTwoToneIcon from '@mui/icons-material/EmojiEmotionsTwoTone';
 
 interface MailboxSingleProps {
   mailId: string;
@@ -106,28 +107,27 @@ export const MailboxSingle: FC<MailboxSingleProps> = (props) => {
   return (
     <>
       <Box
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
-        px={3}
         sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          px: 3,
+          pb: 3,
           pt: { lg: 3 }
         }}
-        pb={3}
       >
-        <NextLink href={handleBack} passHref>
-          <Tooltip arrow placement="top" title={t('Go back')}>
-            <IconButton
-              color="primary"
-              sx={{
-                p: 1
-              }}
-              component="a"
-            >
-              <ArrowBackTwoToneIcon />
-            </IconButton>
-          </Tooltip>
-        </NextLink>
+        <Tooltip arrow placement="top" title={t('Go back')}>
+          <IconButton
+            color="primary"
+            sx={{
+              p: 1
+            }}
+            component={NextLink}
+            href={handleBack}
+          >
+            <ArrowBackTwoToneIcon />
+          </IconButton>
+        </Tooltip>
 
         <Box>
           <Tooltip arrow placement="top" title={t('Archive')}>
@@ -185,12 +185,19 @@ export const MailboxSingle: FC<MailboxSingleProps> = (props) => {
         {mailbox.subject}
       </Typography>
       <Box
-        px={3}
-        display="flex"
-        alignItems="flex-start"
-        justifyContent="space-between"
+        sx={{
+          px: 3,
+          display: 'flex',
+          alignItems: 'flex-start',
+          justifyContent: 'space-between'
+        }}
       >
-        <Box display="flex" alignItems="center">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <Avatar
             sx={{
               mr: 2
@@ -203,13 +210,21 @@ export const MailboxSingle: FC<MailboxSingleProps> = (props) => {
               <Typography
                 component="span"
                 variant="h5"
-                color="text.secondary"
-                fontWeight="normal"
+                sx={{
+                  color: 'text.secondary',
+                  fontWeight: 'normal'
+                }}
               >
                 ({mailbox.from.name})
               </Typography>
             </Typography>
-            <Typography variant="h5" color="text.secondary" fontWeight="normal">
+            <Typography
+              variant="h5"
+              sx={{
+                color: 'text.secondary',
+                fontWeight: 'normal'
+              }}
+            >
               {t('to')}{' '}
               {mailbox.to.map((to) => (
                 <span key={to.name}>
@@ -220,7 +235,13 @@ export const MailboxSingle: FC<MailboxSingleProps> = (props) => {
           </Box>
         </Box>
         <Box>
-          <Typography align="right" variant="subtitle2" color="text.primary">
+          <Typography
+            align="right"
+            variant="subtitle2"
+            sx={{
+              color: 'text.primary'
+            }}
+          >
             {format(mailbox.date, 'MMMM dd yyyy, h:mm:ss a')}
           </Typography>
           <Typography align="right" variant="subtitle1">
@@ -230,30 +251,46 @@ export const MailboxSingle: FC<MailboxSingleProps> = (props) => {
           </Typography>
         </Box>
       </Box>
-      <BoxContent px={4} py={3} mt={3} mb={4} ml={10} mr={3}>
+      <BoxContent sx={{ px: 4, py: 3, mt: 3, mb: 4, ml: 10, mr: 3 }}>
         <div dangerouslySetInnerHTML={{ __html: mailbox.content }} />
       </BoxContent>
       <Divider />
-      <BoxReply px={3} py={4} display="flex" alignItems="flex-start">
+      <BoxReply
+        sx={{ px: 3, py: 4, display: 'flex', alignItems: 'flex-start' }}
+      >
         <Avatar alt={user.name} src={user.avatar} />
-        <Box ml={2} flexGrow={1}>
+        <Box
+          sx={{
+            ml: 2,
+            flexGrow: 1
+          }}
+        >
           <Card>
-            <Box px={3} pt={2}>
+            <Box
+              sx={{
+                px: 3,
+                pt: 2
+              }}
+            >
               <Typography component="span" variant="subtitle1">
                 {t('Sending to')}:{' '}
               </Typography>
               <Typography
                 component="span"
                 variant="h5"
-                color="text.primary"
-                fontWeight="bold"
+                sx={{
+                  color: 'text.primary',
+                  fontWeight: 'bold'
+                }}
               >
                 {mailbox.from.email}{' '}
                 <Typography
                   component="span"
                   variant="h5"
-                  color="text.secondary"
-                  fontWeight="normal"
+                  sx={{
+                    color: 'text.secondary',
+                    fontWeight: 'normal'
+                  }}
                 >
                   ({mailbox.from.name})
                 </Typography>
@@ -271,14 +308,21 @@ export const MailboxSingle: FC<MailboxSingleProps> = (props) => {
               />
             </Box>
             <Box
-              px={3}
-              pb={3}
-              pt={2}
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                px: 3,
+                pb: 3,
+                pt: 2,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Button startIcon={<ReplyTwoToneIcon />} variant="contained">
                   {t('Reply')}
                 </Button>
@@ -290,7 +334,7 @@ export const MailboxSingle: FC<MailboxSingleProps> = (props) => {
                     }}
                     color="primary"
                   >
-                    😀
+                    <EmojiEmotionsTwoToneIcon fontSize="small" />
                   </IconButton>
                 </Tooltip>
                 <Input
@@ -341,38 +385,46 @@ export const MailboxSingle: FC<MailboxSingleProps> = (props) => {
           }}
           component="nav"
         >
-          <ListItem button>
+          <ListItemButton>
             <ListItemText
-              primaryTypographyProps={{
-                noWrap: true
-              }}
               primary={t('Mark as read')}
-            />
-          </ListItem>
-          <ListItem button>
-            <ListItemText
-              primaryTypographyProps={{
-                noWrap: true
+              slotProps={{
+                primary: {
+                  noWrap: true
+                }
               }}
+            />
+          </ListItemButton>
+          <ListItemButton>
+            <ListItemText
               primary={t('Mark as important')}
-            />
-          </ListItem>
-          <ListItem button>
-            <ListItemText
-              primaryTypographyProps={{
-                noWrap: true
+              slotProps={{
+                primary: {
+                  noWrap: true
+                }
               }}
+            />
+          </ListItemButton>
+          <ListItemButton>
+            <ListItemText
               primary={t('Show similar emails')}
-            />
-          </ListItem>
-          <ListItem button>
-            <ListItemText
-              primaryTypographyProps={{
-                noWrap: true
+              slotProps={{
+                primary: {
+                  noWrap: true
+                }
               }}
-              primary={t('Forward as attachment')}
             />
-          </ListItem>
+          </ListItemButton>
+          <ListItemButton>
+            <ListItemText
+              primary={t('Forward as attachment')}
+              slotProps={{
+                primary: {
+                  noWrap: true
+                }
+              }}
+            />
+          </ListItemButton>
         </List>
       </Menu>
     </>

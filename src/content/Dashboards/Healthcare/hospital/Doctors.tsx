@@ -107,9 +107,15 @@ function Doctors() {
               </>
             }
             secondary={t('Pediatrician')}
-            secondaryTypographyProps={{ variant: 'subtitle2' }}
+            slotProps={{
+              secondary: { variant: 'subtitle2' }
+            }}
           />
-          <Box alignSelf="center">
+          <Box
+            sx={{
+              alignSelf: 'center'
+            }}
+          >
             <Button size="small" variant="outlined">
               {t('View Profile')}
             </Button>
@@ -159,9 +165,15 @@ function Doctors() {
               </>
             }
             secondary={t('Neurologist')}
-            secondaryTypographyProps={{ variant: 'subtitle2' }}
+            slotProps={{
+              secondary: { variant: 'subtitle2' }
+            }}
           />
-          <Box alignSelf="center">
+          <Box
+            sx={{
+              alignSelf: 'center'
+            }}
+          >
             <Button size="small" variant="outlined">
               {t('View Profile')}
             </Button>
@@ -198,9 +210,15 @@ function Doctors() {
               </>
             }
             secondary={t('Cardiologist')}
-            secondaryTypographyProps={{ variant: 'subtitle2' }}
+            slotProps={{
+              secondary: { variant: 'subtitle2' }
+            }}
           />
-          <Box alignSelf="center">
+          <Box
+            sx={{
+              alignSelf: 'center'
+            }}
+          >
             <Button size="small" variant="outlined">
               {t('View Profile')}
             </Button>
@@ -237,9 +255,15 @@ function Doctors() {
               </>
             }
             secondary={t('Ophthalmologist')}
-            secondaryTypographyProps={{ variant: 'subtitle2' }}
+            slotProps={{
+              secondary: { variant: 'subtitle2' }
+            }}
           />
-          <Box alignSelf="center">
+          <Box
+            sx={{
+              alignSelf: 'center'
+            }}
+          >
             <Button size="small" variant="outlined">
               {t('View Profile')}
             </Button>

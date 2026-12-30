@@ -45,7 +45,6 @@ const AvatarError = styled(Avatar)(
         width: ${theme.spacing(7)};
         height: ${theme.spacing(7)};
         box-shadow: ${theme.colors.shadows.error};
-        animation: pulse 1.2s infinite ease-in-out;
 
   `
 );
@@ -66,7 +65,12 @@ function Block1() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} lg={4}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 4
+        }}
+      >
         <Card
           sx={{
             p: 3.5,
@@ -74,7 +78,7 @@ function Block1() {
             position: 'relative'
           }}
         >
-          <CardActions display="flex" alignItems="center">
+          <CardActions sx={{ display: 'flex', alignItems: 'center' }}>
             <Label color="success">+0.32%</Label>
           </CardActions>
           <AvatarSuccess variant="rounded">
@@ -148,7 +152,12 @@ function Block1() {
           </Button>
         </Card>
       </Grid>
-      <Grid item xs={12} lg={4}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 4
+        }}
+      >
         <Card
           sx={{
             p: 3.5,
@@ -156,7 +165,7 @@ function Block1() {
             position: 'relative'
           }}
         >
-          <CardActions display="flex" alignItems="center">
+          <CardActions sx={{ display: 'flex', alignItems: 'center' }}>
             <Label color="warning">+76.55%</Label>
           </CardActions>
           <AvatarError variant="rounded">
@@ -226,7 +235,12 @@ function Block1() {
           </Button>
         </Card>
       </Grid>
-      <Grid item xs={12} lg={4}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 4
+        }}
+      >
         <Card
           sx={{
             p: 3.5,
@@ -235,7 +249,7 @@ function Block1() {
             background: `${theme.colors.gradients.blue1}`
           }}
         >
-          <CardActions display="flex" alignItems="center">
+          <CardActions sx={{ display: 'flex', alignItems: 'center' }}>
             <Label color="black">+3.22%</Label>
           </CardActions>
           <AvatarGradient variant="rounded">

@@ -5,15 +5,16 @@ function PageHeader() {
   const { t }: { t: any } = useTranslation();
 
   return (
-    <Grid container justifyContent="space-between" alignItems="center">
-      <Grid item>
+    <Grid
+      container
+      sx={{
+        justifyContent: 'space-between',
+        alignItems: 'center'
+      }}
+    >
+      <Grid>
         <Typography variant="h3" component="h3" gutterBottom>
           {t('File Manager')}
-        </Typography>
-        <Typography variant="subtitle2">
-          {t(
-            'This is an example file manager that can be used to manage your files and folders'
-          )}
         </Typography>
       </Grid>
     </Grid>

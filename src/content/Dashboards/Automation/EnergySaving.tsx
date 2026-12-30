@@ -76,12 +76,12 @@ function EnergySaving() {
     },
     stroke: {
       colors: [theme.colors.alpha.trueWhite[100]],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.alpha.trueWhite[100]],
     markers: {
-      size: 0
+      size: 4
     },
     grid: {
       padding: {
@@ -126,10 +126,12 @@ function EnergySaving() {
   return (
     <>
       <Box
-        mb={1}
-        display="flex"
-        justifyContent="space-between"
-        alignItems="center"
+        sx={{
+          mb: 1,
+          display: 'flex',
+          justifyContent: 'space-between',
+          alignItems: 'center'
+        }}
       >
         <Typography variant="h3">{t('Energy')}</Typography>
         <Tooltip placement="top" title={t('Add new scene')} arrow>
@@ -143,10 +145,6 @@ function EnergySaving() {
           sx={{
             p: 0
           }}
-          titleTypographyProps={{
-            variant: 'h5',
-            fontWeight: 'normal'
-          }}
           action={
             <Tooltip
               placement="top"
@@ -159,6 +157,12 @@ function EnergySaving() {
             </Tooltip>
           }
           title={t('2022 Energy Status')}
+          slotProps={{
+            title: {
+              variant: 'h5',
+              fontWeight: 'normal'
+            }
+          }}
         />
         <Box
           sx={{

@@ -13,13 +13,13 @@ import {
   styled
 } from '@mui/material';
 import { useTranslation } from 'react-i18next';
-import AdapterDateFns from '@mui/lab/AdapterDateFns';
-import LocalizaitonProvider from '@mui/lab/LocalizationProvider';
-import CalendarPicker from '@mui/lab/CalendarPicker';
+import { AdapterDateFns } from '@mui/x-date-pickers/AdapterDateFns';
+import { LocalizationProvider as LocalizaitonProvider } from '@mui/x-date-pickers/LocalizationProvider';
+import { DateCalendar } from '@mui/x-date-pickers/DateCalendar';
 import Label from 'src/components/Label';
 import EventSeatTwoToneIcon from '@mui/icons-material/EventSeatTwoTone';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Pagination, Navigation } from 'swiper';
+import { Pagination, Navigation } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
@@ -84,10 +84,10 @@ function UpcomingConferences() {
   return (
     <>
       <Box
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
           pb: 3
         }}
       >
@@ -102,17 +102,27 @@ function UpcomingConferences() {
         </Box>
       </Box>
       <Grid container spacing={3}>
-        <Grid item xs={12} md={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 4
+          }}
+        >
           <CardCalendarWrapper>
             <LocalizaitonProvider dateAdapter={AdapterDateFns}>
-              <CalendarPicker
-                date={date}
+              <DateCalendar
+                value={date}
                 onChange={(newDate) => setDate(newDate)}
               />
             </LocalizaitonProvider>
           </CardCalendarWrapper>
         </Grid>
-        <Grid item xs={12} md={8}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 8
+          }}
+        >
           <Swiper
             spaceBetween={30}
             slidesPerView={1}
@@ -191,9 +201,9 @@ function UpcomingConferences() {
                   </Box>
                   <Typography variant="subtitle1">{t('Hosted by')}:</Typography>
                   <Box
-                    display="flex"
-                    justifyContent="flex-start"
                     sx={{
+                      display: 'flex',
+                      justifyContent: 'flex-start',
                       pb: 3
                     }}
                   >
@@ -342,9 +352,9 @@ function UpcomingConferences() {
                   </Box>
                   <Typography variant="subtitle1">{t('Hosted by')}:</Typography>
                   <Box
-                    display="flex"
-                    justifyContent="flex-start"
                     sx={{
+                      display: 'flex',
+                      justifyContent: 'flex-start',
                       pb: 3
                     }}
                   >
@@ -479,9 +489,9 @@ function UpcomingConferences() {
                   </Box>
                   <Typography variant="subtitle1">{t('Hosted by')}:</Typography>
                   <Box
-                    display="flex"
-                    justifyContent="flex-start"
                     sx={{
+                      display: 'flex',
+                      justifyContent: 'flex-start',
                       pb: 3
                     }}
                   >
@@ -630,9 +640,9 @@ function UpcomingConferences() {
                   </Box>
                   <Typography variant="subtitle1">{t('Hosted by')}:</Typography>
                   <Box
-                    display="flex"
-                    justifyContent="flex-start"
                     sx={{
+                      display: 'flex',
+                      justifyContent: 'flex-start',
                       pb: 3
                     }}
                   >
@@ -767,9 +777,9 @@ function UpcomingConferences() {
                   </Box>
                   <Typography variant="subtitle1">{t('Hosted by')}:</Typography>
                   <Box
-                    display="flex"
-                    justifyContent="flex-start"
                     sx={{
+                      display: 'flex',
+                      justifyContent: 'flex-start',
                       pb: 3
                     }}
                   >
@@ -918,9 +928,9 @@ function UpcomingConferences() {
                   </Box>
                   <Typography variant="subtitle1">{t('Hosted by')}:</Typography>
                   <Box
-                    display="flex"
-                    justifyContent="flex-start"
                     sx={{
+                      display: 'flex',
+                      justifyContent: 'flex-start',
                       pb: 3
                     }}
                   >

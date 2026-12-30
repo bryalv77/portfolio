@@ -53,7 +53,7 @@ function Block4() {
     },
     stroke: {
       colors: [theme.colors.error.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     grid: {
@@ -91,12 +91,18 @@ function Block4() {
 
   return (
     <Card>
-      <Box p={3}>
+      <Box
+        sx={{
+          p: 3
+        }}
+      >
         <Stack
           direction="row"
-          justifyContent="space-evenly"
-          alignItems="stretch"
           spacing={0}
+          sx={{
+            justifyContent: 'space-evenly',
+            alignItems: 'stretch'
+          }}
         >
           <Box
             sx={{
@@ -154,7 +160,12 @@ function Block4() {
           </Box>
         </Stack>
       </Box>
-      <Box px={3} pb={3}>
+      <Box
+        sx={{
+          px: 3,
+          pb: 3
+        }}
+      >
         <Chart
           options={Box1Options}
           series={Box1Data}
@@ -164,13 +175,13 @@ function Block4() {
       </Box>
       <Divider />
       <Box
-        p={1.5}
         sx={{
+          p: 1.5,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
           background: `${theme.colors.alpha.black[5]}`
         }}
-        display="flex"
-        alignItems="center"
-        justifyContent="center"
       >
         <Typography
           sx={{
@@ -194,8 +205,8 @@ function Block4() {
       </Box>
       <Divider />
       <Box
-        p={3}
         sx={{
+          p: 3,
           textAlign: 'center'
         }}
       >

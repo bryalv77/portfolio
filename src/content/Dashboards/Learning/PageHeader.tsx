@@ -109,15 +109,6 @@ function PageHeader() {
     },
     fill: {
       colors: [theme.colors.alpha.trueWhite[100]],
-      gradient: {
-        shade: 'light',
-        type: 'vertical',
-        shadeIntensity: 0.4,
-        inverseColors: false,
-        opacityFrom: 0.5,
-        opacityTo: 0,
-        stops: [0, 85, 100]
-      }
     },
     grid: {
       padding: {
@@ -208,7 +199,13 @@ function PageHeader() {
 
   return (
     <RootWrapper>
-      <Box display="flex" alignItems="center" justifyContent="flex-end">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'flex-end'
+        }}
+      >
         <ButtonPeriod
           variant="contained"
           color="secondary"
@@ -245,9 +242,20 @@ function PageHeader() {
           ))}
         </Menu>
       </Box>
-      <Grid container alignItems="center">
-        <Grid item>
-          <Box display="inline-flex" mr={2} position="relative">
+      <Grid
+        container
+        sx={{
+          alignItems: 'center'
+        }}
+      >
+        <Grid>
+          <Box
+            sx={{
+              display: 'inline-flex',
+              mr: 2,
+              position: 'relative'
+            }}
+          >
             <Box
               sx={{
                 animationDuration: '550ms',
@@ -292,17 +300,23 @@ function PageHeader() {
           </Box>
         </Grid>
         <Grid
-          item
           sx={{
             flexGrow: 1
           }}
         >
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
-            <Box display="flex" alignItems="flex-start">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'flex-start'
+              }}
+            >
               <AvatarWrapper
                 sx={{
                   mr: 1.5,
@@ -322,8 +336,8 @@ function PageHeader() {
                 </TypographyPrimary>
                 <TypographySecondary
                   variant="h3"
-                  fontWeight="normal"
                   sx={{
+                    fontWeight: 'normal',
                     pb: 2,
                     fontSize: `${theme.typography.pxToRem(21)}`
                   }}
@@ -336,14 +350,11 @@ function PageHeader() {
                     fontSize: `${theme.typography.pxToRem(24)}`
                   }}
                 >
-                  Chris Melton, {t('you did a great job last week!')}
+                  Chris Melton
                 </TypographyPrimary>
               </Box>
             </Box>
             <Stack
-              sx={{
-                pt: 3
-              }}
               direction="row"
               divider={
                 <Divider
@@ -354,9 +365,12 @@ function PageHeader() {
                   flexItem
                 />
               }
-              justifyContent="space-evenly"
-              alignItems="center"
               spacing={4}
+              sx={{
+                justifyContent: 'space-evenly',
+                alignItems: 'center',
+                pt: 3
+              }}
             >
               <Box
                 sx={{
@@ -364,10 +378,10 @@ function PageHeader() {
                 }}
               >
                 <Box
-                  display="flex"
-                  alignItems="center"
-                  justifyContent="space-between"
                   sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between',
                     mt: 2,
                     mb: 0.5
                   }}
@@ -376,7 +390,10 @@ function PageHeader() {
                     <TypographyPrimary variant="h4" gutterBottom>
                       3.5h
                     </TypographyPrimary>
-                    <TypographySecondary variant="h5" fontWeight="normal">
+                    <TypographySecondary
+                      variant="h5"
+                      sx={{ fontWeight: 'normal' }}
+                    >
                       {t('last week')}
                     </TypographySecondary>
                   </Box>
@@ -397,10 +414,10 @@ function PageHeader() {
                 }}
               >
                 <Box
-                  display="flex"
-                  alignItems="center"
-                  justifyContent="space-between"
                   sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between',
                     mt: 2,
                     mb: 0.5
                   }}
@@ -409,7 +426,10 @@ function PageHeader() {
                     <TypographyPrimary variant="h4" gutterBottom>
                       317h
                     </TypographyPrimary>
-                    <TypographySecondary variant="h5" fontWeight="normal">
+                    <TypographySecondary
+                      variant="h5"
+                      sx={{ fontWeight: 'normal' }}
+                    >
                       {t('all semester')}
                     </TypographySecondary>
                   </Box>
@@ -431,12 +451,18 @@ function PageHeader() {
       <Grid
         container
         spacing={3}
-        alignItems="center"
         sx={{
+          alignItems: 'center',
           mt: 3
         }}
       >
-        <Grid xs={12} sm={6} lg={3} item>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            lg: 3
+          }}
+        >
           <Card
             sx={{
               p: 3
@@ -454,17 +480,23 @@ function PageHeader() {
             <TypographyWrapper
               align="center"
               sx={{
+                fontWeight: 'normal',
                 fontSize: `${theme.typography.pxToRem(21)}`
               }}
               variant="h3"
-              fontWeight="normal"
               color="text.secondary"
             >
               {t('certificates earned')}
             </TypographyWrapper>
           </Card>
         </Grid>
-        <Grid xs={12} sm={6} lg={3} item>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            lg: 3
+          }}
+        >
           <Card
             sx={{
               p: 3
@@ -482,9 +514,9 @@ function PageHeader() {
             <TypographyWrapper
               align="center"
               variant="h3"
-              fontWeight="normal"
               color="text.secondary"
               sx={{
+                fontWeight: 'normal',
                 fontSize: `${theme.typography.pxToRem(21)}`
               }}
             >
@@ -492,7 +524,13 @@ function PageHeader() {
             </TypographyWrapper>
           </Card>
         </Grid>
-        <Grid xs={12} sm={6} lg={3} item>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            lg: 3
+          }}
+        >
           <Card
             sx={{
               p: 3
@@ -510,17 +548,23 @@ function PageHeader() {
             <TypographyWrapper
               align="center"
               sx={{
+                fontWeight: 'normal',
                 fontSize: `${theme.typography.pxToRem(21)}`
               }}
               variant="h3"
-              fontWeight="normal"
               color="text.secondary"
             >
               {t('courses completed')}
             </TypographyWrapper>
           </Card>
         </Grid>
-        <Grid xs={12} sm={6} lg={3} item>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            lg: 3
+          }}
+        >
           <Card
             sx={{
               p: 3
@@ -537,11 +581,11 @@ function PageHeader() {
             </Typography>
             <TypographyWrapper
               sx={{
+                fontWeight: 'normal',
                 fontSize: `${theme.typography.pxToRem(21)}`
               }}
               align="center"
               variant="h3"
-              fontWeight="normal"
               color="text.secondary"
             >
               {t('forum discussions')}

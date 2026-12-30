@@ -46,7 +46,7 @@ const CameraActions = styled(Box)(
    height: 100%;
    z-index: 5;
    padding: ${theme.spacing(3)};
-   background: linear-gradient(to right, rgba(0,0,0,0) 0%,rgba(0,0,0,0) 0%,rgba(0,0,0,0.65) 95%,rgba(0,0,0,0.65) 100%);
+   background: rgba(0, 0, 0, 0.65);
 `
 );
 
@@ -254,14 +254,27 @@ function VideoCameras() {
   return (
     <>
       <Grid container spacing={3}>
-        <Grid item xs={12} md={6} lg={12}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+            lg: 12
+          }}
+        >
           <Box
-            mb={3}
-            display="flex"
-            justifyContent="space-between"
-            alignItems="center"
+            sx={{
+              mb: 3,
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center'
+            }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Typography variant="h3">{location}</Typography>
             </Box>
             <Button
@@ -301,11 +314,18 @@ function VideoCameras() {
           </Box>
           <CardCamera>
             <CameraActions
-              display="flex"
-              flexDirection="column"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                flexDirection: 'column',
+                justifyContent: 'space-between'
+              }}
             >
-              <Box display="flex" justifyContent="space-between">
+              <Box
+                sx={{
+                  display: 'flex',
+                  justifyContent: 'space-between'
+                }}
+              >
                 <Box>
                   <ButtonDark startIcon={<Dot />} size="small">
                     {t('LIVE')}
@@ -315,27 +335,21 @@ function VideoCameras() {
                   </ButtonDark>
                 </Box>
                 <Box
-                  display="flex"
-                  alignItems="center"
-                  justifyContent="center"
-                  flexDirection="column"
                   sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    flexDirection: 'column',
                     maxWidth: 170
                   }}
                 >
                   <TypographyMain
                     gutterBottom
-                    fontWeight="bold"
-                    textAlign="center"
+                    sx={{ fontWeight: 'bold', textAlign: 'center' }}
                   >
                     2249 Armory Road
                   </TypographyMain>
-                  <TypographyShade
-                    sx={{
-                      mb: 2
-                    }}
-                    textAlign="center"
-                  >
+                  <TypographyShade sx={{ textAlign: 'center', mb: 2 }}>
                     Mike Dwyer is ringing the doorbell
                   </TypographyShade>
                   <Tooltip arrow placement="top" title={t('Unlock front door')}>
@@ -347,12 +361,12 @@ function VideoCameras() {
               </Box>
               <Box
                 sx={{
+                  display: 'flex',
+                  alignSelf: 'flex-end',
+                  alignItems: 'flex-end',
+                  justifyContent: 'space-between',
                   width: '100%'
                 }}
-                display="flex"
-                alignSelf="flex-end"
-                alignItems="flex-end"
-                justifyContent="space-between"
               >
                 <Box>
                   <TalkButton
@@ -375,7 +389,14 @@ function VideoCameras() {
             />
           </CardCamera>
         </Grid>
-        <Grid item xs={12} sm={6} md={3} lg={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            md: 3,
+            lg: 6
+          }}
+        >
           <CardWrapper
             sx={{
               mt: { md: 7, lg: 0 },
@@ -388,7 +409,12 @@ function VideoCameras() {
             <Typography variant="h1">
               45 <small>min</small>
             </Typography>
-            <Typography textAlign="center" variant="h5">
+            <Typography
+              variant="h5"
+              sx={{
+                textAlign: 'center'
+              }}
+            >
               {t('Last charged to 100%')}
             </Typography>
             <Box sx={{ width: '100%' }}>
@@ -401,7 +427,14 @@ function VideoCameras() {
             </Box>
           </CardWrapper>
         </Grid>
-        <Grid item xs={12} sm={6} md={3} lg={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            md: 3,
+            lg: 6
+          }}
+        >
           <CardWrapper
             sx={{
               mt: { md: 7, lg: 0 },
@@ -414,7 +447,12 @@ function VideoCameras() {
             <Typography variant="h1">
               82 <small>%</small>
             </Typography>
-            <Typography textAlign="center" variant="h5">
+            <Typography
+              variant="h5"
+              sx={{
+                textAlign: 'center'
+              }}
+            >
               {t('Remaining battery')}
             </Typography>
             <Box sx={{ width: '100%' }}>

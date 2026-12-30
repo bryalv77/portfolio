@@ -160,27 +160,30 @@ function Block1() {
     <Card>
       <Grid container spacing={0}>
         <Grid
-          item
-          xs={12}
-          lg={4}
           sx={{
             display: 'flex',
             flexDirection: 'column'
           }}
+          size={{
+            xs: 12,
+            lg: 4
+          }}
         >
           <Box
-            display="flex"
-            justifyContent="center"
-            alignItems="center"
-            flexGrow={1}
+            sx={{
+              display: 'flex',
+              justifyContent: 'center',
+              alignItems: 'center',
+              flexGrow: 1
+            }}
           >
             <Box>
               <Box
                 sx={{
+                  py: 5,
+                  px: 2,
                   textAlign: 'center'
                 }}
-                py={5}
-                px={2}
               >
                 <Avatar
                   variant="square"
@@ -197,14 +200,14 @@ function Block1() {
                 />
                 <Rating defaultValue={4} precision={0.5} />
                 <Typography
+                  variant="subtitle2"
                   sx={{
+                    textAlign: 'center',
                     pt: 1
                   }}
-                  variant="subtitle2"
-                  textAlign="center"
                 >
                   {t(
-                    'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+                    'Sample card content.'
                   )}
                   .
                 </Typography>
@@ -240,7 +243,12 @@ function Block1() {
                       <ListItemText
                         disableTypography
                         primary={
-                          <Typography color="text.primary" variant="h5">
+                          <Typography
+                            variant="h5"
+                            sx={{
+                              color: 'text.primary'
+                            }}
+                          >
                             {item.title}
                           </Typography>
                         }
@@ -258,7 +266,11 @@ function Block1() {
                           display: { xs: 'none', sm: 'inline-block' }
                         }}
                       >
-                        <Box textAlign="right">
+                        <Box
+                          sx={{
+                            textAlign: 'right'
+                          }}
+                        >
                           {item.budget ? (
                             <Label color="error">${item.value}</Label>
                           ) : (
@@ -274,24 +286,25 @@ function Block1() {
           </Box>
         </Grid>
         <Grid
-          item
-          xs={12}
-          lg={8}
           sx={{
             display: 'flex'
           }}
+          size={{
+            xs: 12,
+            lg: 8
+          }}
         >
           <BoxComposed
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               width: '100%',
               position: 'relative',
               minHeight: '100%',
               background: `${theme.colors.gradients.orange3}`
             }}
           >
-            <CardActions display="flex" alignItems="center">
+            <CardActions sx={{ display: 'flex', alignItems: 'center' }}>
               <Tooltip
                 arrow
                 title={t('This is a helper placeholder')}
@@ -332,14 +345,21 @@ function Block1() {
               }}
             />
             <BoxComposedContent
-              display="flex"
-              flexGrow={1}
-              alignItems="center"
-              flexDirection="column"
-              p={{ xs: 4, xl: 8 }}
+              sx={{
+                display: 'flex',
+                flexGrow: 1,
+                alignItems: 'center',
+                flexDirection: 'column',
+                p: { xs: 4, xl: 8 }
+              }}
             >
               <Grid container spacing={4}>
-                <Grid item xs={12} md={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    md: 6
+                  }}
+                >
                   <Card
                     sx={{
                       background: '#070919',
@@ -378,7 +398,7 @@ function Block1() {
                       }}
                     >
                       {t(
-                        'High performance React template built with lots of powerful components'
+                        'Sample card content.'
                       )}
                       .
                     </Typography>
@@ -438,7 +458,12 @@ function Block1() {
                     </Badge>
                   </Card>
                 </Grid>
-                <Grid item xs={12} md={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    md: 6
+                  }}
+                >
                   <Card
                     sx={{
                       background: '#070919',
@@ -455,7 +480,6 @@ function Block1() {
                       }}
                       sx={{
                         '.MuiBadge-badge': {
-                          animation: 'pulse 1s infinite',
                           transition: `${theme.transitions.create(['all'])}`
                         }
                       }}
@@ -492,7 +516,7 @@ function Block1() {
                       }}
                     >
                       {t(
-                        'High performance React template built with lots of powerful components'
+                        'Sample card content.'
                       )}
                       .
                     </Typography>

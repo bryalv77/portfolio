@@ -110,15 +110,6 @@ function Block6() {
       show: false
     },
     fill: {
-      gradient: {
-        shade: 'light',
-        type: 'vertical',
-        shadeIntensity: 0.4,
-        inverseColors: false,
-        opacityFrom: 0.9,
-        opacityTo: 0,
-        stops: [0, 100]
-      }
     },
     labels: [
       'Monday',
@@ -156,12 +147,15 @@ function Block6() {
 
   return (
     <Card>
-      <Box pt={4}>
+      <Box
+        sx={{
+          pt: 4
+        }}
+      >
         <Typography
           variant="h4"
-          textAlign="center"
           sx={{
-            textTransform: 'uppercase'
+            textAlign: 'center',
           }}
         >
           {t('Inventory')}
@@ -177,7 +171,12 @@ function Block6() {
         }}
       >
         <Grid container spacing={6}>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Text color="warning">
               <PersonTwoToneIcon fontSize="large" />
             </Text>
@@ -191,7 +190,12 @@ function Block6() {
             </Typography>
             <Typography variant="subtitle2">{t('users')}</Typography>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Text color="success">
               <PointOfSaleTwoToneIcon fontSize="large" />
             </Text>
@@ -207,18 +211,28 @@ function Block6() {
           </Grid>
         </Grid>
       </CardWrapper>
-      <Box pb={2}>
+      <Box
+        sx={{
+          pb: 2
+        }}
+      >
         <Typography
           variant="h4"
-          textAlign="center"
           sx={{
-            textTransform: 'uppercase'
+            textAlign: 'center',
           }}
         >
           {t('Activity')}
         </Typography>
       </Box>
-      <Box px={5} py={1} display="flex" alignItems="center">
+      <Box
+        sx={{
+          px: 5,
+          py: 1,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Box>
           <Tooltip arrow title="Remy Sharp">
             <Avatar
@@ -252,7 +266,14 @@ function Block6() {
           </Typography>
         </Box>
       </Box>
-      <Box px={5} py={1} display="flex" alignItems="center">
+      <Box
+        sx={{
+          px: 5,
+          py: 1,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Box>
           <Tooltip arrow title="Cindy Baker">
             <Avatar
@@ -286,7 +307,14 @@ function Block6() {
           </Typography>
         </Box>
       </Box>
-      <Box px={5} py={1} display="flex" alignItems="center">
+      <Box
+        sx={{
+          px: 5,
+          py: 1,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Box>
           <Tooltip arrow title="Travis Howard">
             <Avatar
@@ -322,8 +350,8 @@ function Block6() {
       </Box>
       <Chart options={Box1Options} series={Box1Data} type="area" height={150} />
       <Box
-        p={1}
         sx={{
+          p: 1,
           textAlign: 'center'
         }}
       >

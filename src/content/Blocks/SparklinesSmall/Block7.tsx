@@ -118,11 +118,13 @@ function Block7() {
       }}
     >
       <Box
-        p={3}
-        mb={3}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          p: 3,
+          mb: 3,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography gutterBottom variant="h3">

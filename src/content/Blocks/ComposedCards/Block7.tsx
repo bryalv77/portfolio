@@ -99,29 +99,40 @@ function Block7() {
           p: 2
         }}
       >
-        <Box display="flex" alignItems="center" justifyContent="space-between">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
+        >
           <Typography
             variant="h3"
             sx={{
+              fontWeight: 'normal',
               fontSize: `${theme.typography.pxToRem(16)}`
             }}
-            fontWeight="normal"
           >
             <Typography
-              fontWeight="normal"
+              variant="h3"
+              component="span"
               sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary',
                 pr: 1,
                 fontSize: `${theme.typography.pxToRem(16)}`
               }}
-              variant="h3"
-              component="span"
-              color="text.secondary"
             >
               #35
             </Typography>
             Hackathon
           </Typography>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <AvatarGroup
               sx={{
                 mr: 1
@@ -171,20 +182,42 @@ function Block7() {
       </CardWrapper>
       <Divider />
       <Box
-        p={3}
         sx={{
+          p: 3,
           textAlign: 'center'
         }}
       >
         <Grid container spacing={6}>
-          <Grid item xs={12} sm={6}>
-            <Typography gutterBottom variant="h6" color="text.secondary">
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
+            <Typography
+              gutterBottom
+              variant="h6"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t('Users')}
             </Typography>
             <Typography variant="h3">1,685</Typography>
           </Grid>
-          <Grid item xs={12} sm={6}>
-            <Typography gutterBottom variant="h6" color="text.secondary">
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
+            <Typography
+              gutterBottom
+              variant="h6"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t('Revenue')}
             </Typography>
             <Typography variant="h3">
@@ -193,13 +226,21 @@ function Block7() {
           </Grid>
         </Grid>
         <Box
-          display="flex"
-          mt={2}
-          mb={1}
-          alignItems="center"
-          justifyContent="space-between"
+          sx={{
+            display: 'flex',
+            mt: 2,
+            mb: 1,
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
         >
-          <Typography variant="h5" fontWeight="normal" color="text.secondary">
+          <Typography
+            variant="h5"
+            sx={{
+              fontWeight: 'normal',
+              color: 'text.secondary'
+            }}
+          >
             {t('Progress')}:
           </Typography>
           <Typography variant="h5">
@@ -214,29 +255,40 @@ function Block7() {
           p: 2
         }}
       >
-        <Box display="flex" alignItems="center" justifyContent="space-between">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
+        >
           <Typography
             variant="h3"
             sx={{
+              fontWeight: 'normal',
               fontSize: `${theme.typography.pxToRem(16)}`
             }}
-            fontWeight="normal"
           >
             <Typography
-              fontWeight="normal"
+              variant="h3"
+              component="span"
               sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary',
                 pr: 1,
                 fontSize: `${theme.typography.pxToRem(16)}`
               }}
-              variant="h3"
-              component="span"
-              color="text.secondary"
             >
               #36
             </Typography>
             Gaming center
           </Typography>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Tooltip arrow title="Agnes Walker">
               <Avatar
                 sx={{
@@ -258,33 +310,63 @@ function Block7() {
       </CardWrapper>
       <Divider />
       <Box
-        p={3}
         sx={{
+          p: 3,
           textAlign: 'center'
         }}
       >
         <Grid container spacing={6}>
-          <Grid item xs={12} sm={6}>
-            <Typography gutterBottom variant="h6" color="text.secondary">
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
+            <Typography
+              gutterBottom
+              variant="h6"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t('Users')}
             </Typography>
             <Typography variant="h3">765</Typography>
           </Grid>
-          <Grid item xs={12} sm={6}>
-            <Typography gutterBottom variant="h6" color="text.secondary">
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
+            <Typography
+              gutterBottom
+              variant="h6"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t('Revenue')}
             </Typography>
             <Typography variant="h3">$34,654</Typography>
           </Grid>
         </Grid>
         <Box
-          display="flex"
-          mt={2}
-          mb={1}
-          alignItems="center"
-          justifyContent="space-between"
+          sx={{
+            display: 'flex',
+            mt: 2,
+            mb: 1,
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
         >
-          <Typography variant="h5" fontWeight="normal" color="text.secondary">
+          <Typography
+            variant="h5"
+            sx={{
+              fontWeight: 'normal',
+              color: 'text.secondary'
+            }}
+          >
             {t('Progress')}:
           </Typography>
           <Typography variant="h5">
@@ -299,29 +381,40 @@ function Block7() {
           p: 2
         }}
       >
-        <Box display="flex" alignItems="center" justifyContent="space-between">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
+        >
           <Typography
             variant="h3"
             sx={{
+              fontWeight: 'normal',
               fontSize: `${theme.typography.pxToRem(16)}`
             }}
-            fontWeight="normal"
           >
             <Typography
-              fontWeight="normal"
+              variant="h3"
+              component="span"
               sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary',
                 pr: 1,
                 fontSize: `${theme.typography.pxToRem(16)}`
               }}
-              variant="h3"
-              component="span"
-              color="text.secondary"
             >
               #37
             </Typography>
             2022 MUI Events
           </Typography>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <AvatarGroup
               sx={{
                 mr: 1
@@ -370,9 +463,18 @@ function Block7() {
         </Box>
       </CardWrapper>
       <Divider />
-      <Box p={3}>
+      <Box
+        sx={{
+          p: 3
+        }}
+      >
         <Grid container spacing={6}>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Typography variant="h2">45%</Typography>
             <LinearProgressError
               sx={{
@@ -381,11 +483,21 @@ function Block7() {
               variant="determinate"
               value={45}
             />
-            <Typography variant="body2" color="text.secondary">
+            <Typography
+              variant="body2"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t('Seats')}
             </Typography>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Typography variant="h2">87%</Typography>
             <LinearProgressSuccess
               sx={{
@@ -394,7 +506,12 @@ function Block7() {
               variant="determinate"
               value={87}
             />
-            <Typography variant="body2" color="text.secondary">
+            <Typography
+              variant="body2"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t('Participants')}
             </Typography>
           </Grid>

@@ -130,11 +130,17 @@ export const LoginFirebaseAuth: FC = (props) => {
           variant="outlined"
         />
         <Box
-          alignItems="center"
-          display={{ xs: 'block', md: 'flex' }}
-          justifyContent="space-between"
+          sx={{
+            alignItems: 'center',
+            display: { xs: 'block', md: 'flex' },
+            justifyContent: 'space-between'
+          }}
         >
-          <Box display={{ xs: 'block', md: 'flex' }}>
+          <Box
+            sx={{
+              display: { xs: 'block', md: 'flex' }
+            }}
+          >
             <FormControlLabel
               control={
                 <Checkbox

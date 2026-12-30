@@ -36,11 +36,6 @@ function GrossSales() {
         sx={{
           pb: 0
         }}
-        titleTypographyProps={{
-          variant: 'subtitle2',
-          fontWeight: 'bold',
-          color: 'textSecondary'
-        }}
         action={
           <Tooltip
             placement="top"
@@ -53,6 +48,13 @@ function GrossSales() {
           </Tooltip>
         }
         title={t('Gross Sales')}
+        slotProps={{
+          title: {
+            variant: 'subtitle2',
+            fontWeight: 'bold',
+            color: 'textSecondary'
+          }
+        }}
       />
       <CardContent
         sx={{

@@ -56,20 +56,24 @@ function Block4() {
     <Card>
       <Stack
         direction={{ xs: 'column', sm: 'row' }}
-        justifyContent="center"
-        alignItems="stretch"
         divider={<Divider orientation="vertical" flexItem />}
         spacing={0}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch'
+        }}
       >
         <Box
-          display="flex"
-          flex={1}
-          justifyContent="space-evenly"
-          alignItems="stretch"
+          sx={{
+            display: 'flex',
+            flex: 1,
+            justifyContent: 'space-evenly',
+            alignItems: 'stretch'
+          }}
         >
           <Box
-            p={3}
             sx={{
+              p: 3,
               textAlign: 'center'
             }}
           >
@@ -80,8 +84,8 @@ function Block4() {
             <Typography variant="subtitle2">{t('revenue')}</Typography>
           </Box>
           <Box
-            p={3}
             sx={{
+              p: 3,
               textAlign: 'center'
             }}
           >
@@ -93,14 +97,16 @@ function Block4() {
           </Box>
         </Box>
         <Box
-          display="flex"
-          flex={1}
-          justifyContent="space-evenly"
-          alignItems="stretch"
+          sx={{
+            display: 'flex',
+            flex: 1,
+            justifyContent: 'space-evenly',
+            alignItems: 'stretch'
+          }}
         >
           <Box
-            p={3}
             sx={{
+              p: 3,
               textAlign: 'center'
             }}
           >
@@ -111,8 +117,8 @@ function Block4() {
             <Typography variant="subtitle2">{t('orders')}</Typography>
           </Box>
           <Box
-            p={3}
             sx={{
+              p: 3,
               textAlign: 'center'
             }}
           >
@@ -144,20 +150,24 @@ function Block4() {
       <Divider />
       <Stack
         direction={{ xs: 'column', sm: 'row' }}
-        justifyContent="center"
-        alignItems="stretch"
         divider={<Divider orientation="vertical" flexItem />}
         spacing={0}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch'
+        }}
       >
         <Box
-          display="flex"
-          flex={1}
-          justifyContent="space-evenly"
-          alignItems="stretch"
+          sx={{
+            display: 'flex',
+            flex: 1,
+            justifyContent: 'space-evenly',
+            alignItems: 'stretch'
+          }}
         >
           <Box
-            p={3}
             sx={{
+              p: 3,
               textAlign: 'center'
             }}
           >
@@ -195,14 +205,16 @@ function Block4() {
           </Box>
         </Box>
         <Box
-          display="flex"
-          flex={1}
-          justifyContent="space-evenly"
-          alignItems="stretch"
+          sx={{
+            display: 'flex',
+            flex: 1,
+            justifyContent: 'space-evenly',
+            alignItems: 'stretch'
+          }}
         >
           <Box
-            p={3}
             sx={{
+              p: 3,
               textAlign: 'center'
             }}
           >

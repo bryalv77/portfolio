@@ -25,8 +25,13 @@ function Header() {
   const { sidebarToggle, toggleSidebar } = useContext(SidebarContext);
 
   return (
-    <HeaderWrapper display="flex" alignItems="center">
-      <Box display="flex" alignItems="center">
+    <HeaderWrapper sx={{ display: 'flex', alignItems: 'center' }}>
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Box
           component="span"
           sx={{
@@ -44,7 +49,12 @@ function Header() {
           <HeaderMenu />
         </Box>
       </Box>
-      <Box display="flex" alignItems="center">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <HeaderButtons />
         <HeaderUserbox />
         <Box

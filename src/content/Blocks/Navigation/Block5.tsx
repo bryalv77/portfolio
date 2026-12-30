@@ -113,7 +113,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
-    text-transform: uppercase;
     border-radius: ${theme.general.borderRadiusSm};
     padding: ${theme.spacing(0.5, 1, 0.4)};
   `
@@ -125,21 +124,28 @@ function Block5() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
           <Box
-            display="flex"
-            justifyContent="center"
-            alignItems="center"
-            flexGrow={1}
+            sx={{
+              display: 'flex',
+              justifyContent: 'center',
+              alignItems: 'center',
+              flexGrow: 1
+            }}
           >
             <Box>
               <Box
                 sx={{
+                  py: 5,
+                  px: 2,
                   textAlign: 'center'
                 }}
-                py={5}
-                px={2}
               >
                 <Avatar
                   variant="square"
@@ -156,14 +162,14 @@ function Block5() {
                 />
                 <Rating defaultValue={4} precision={0.5} />
                 <Typography
+                  variant="subtitle2"
                   sx={{
+                    textAlign: 'center',
                     pt: 1
                   }}
-                  variant="subtitle2"
-                  textAlign="center"
                 >
                   {t(
-                    'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+                    'Sample card content.'
                   )}
                   .
                 </Typography>
@@ -177,10 +183,12 @@ function Block5() {
               >
                 <MenuItem selected>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Analytics')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
                   <ChevronRightTwoToneIcon
                     sx={{
@@ -191,14 +199,21 @@ function Block5() {
                 </MenuItem>
                 <MenuItem>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Server Status')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <LabelWrapper
-                      component="span"
+                      as="span"
                       sx={{
                         background: `${theme.colors.primary.main}`,
                         color: `${theme.palette.getContrastText(
@@ -219,10 +234,12 @@ function Block5() {
                 </MenuItem>
                 <MenuItem disabled>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Reports Management')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
                   <ChevronRightTwoToneIcon
                     sx={{
@@ -233,10 +250,12 @@ function Block5() {
                 </MenuItem>
                 <MenuItem>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Real Estate')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
                   <ChevronRightTwoToneIcon
                     sx={{
@@ -250,21 +269,28 @@ function Block5() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
           <Box
-            display="flex"
-            justifyContent="center"
-            alignItems="center"
-            flexGrow={1}
+            sx={{
+              display: 'flex',
+              justifyContent: 'center',
+              alignItems: 'center',
+              flexGrow: 1
+            }}
           >
             <Box>
               <Box
                 sx={{
+                  py: 5,
+                  px: 2,
                   textAlign: 'center'
                 }}
-                py={5}
-                px={2}
               >
                 <Avatar
                   variant="square"
@@ -281,14 +307,14 @@ function Block5() {
                 />
                 <Rating defaultValue={3.5} precision={0.5} />
                 <Typography
+                  variant="subtitle2"
                   sx={{
+                    textAlign: 'center',
                     pt: 1
                   }}
-                  variant="subtitle2"
-                  textAlign="center"
                 >
                   {t(
-                    'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+                    'Sample card content.'
                   )}
                   .
                 </Typography>
@@ -302,10 +328,12 @@ function Block5() {
               >
                 <MenuItem selected>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Analytics')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
                   <ChevronRightTwoToneIcon
                     sx={{
@@ -316,14 +344,21 @@ function Block5() {
                 </MenuItem>
                 <MenuItem>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Server Status')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <LabelWrapper
-                      component="span"
+                      as="span"
                       sx={{
                         borderRadius: 50,
                         background: `${theme.colors.alpha.black[100]}`,
@@ -345,10 +380,12 @@ function Block5() {
                 </MenuItem>
                 <MenuItem disabled>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Reports Management')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
                   <ChevronRightTwoToneIcon
                     sx={{
@@ -359,10 +396,12 @@ function Block5() {
                 </MenuItem>
                 <MenuItem>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Real Estate')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
                   <ChevronRightTwoToneIcon
                     sx={{
@@ -376,21 +415,28 @@ function Block5() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
           <Box
-            display="flex"
-            justifyContent="center"
-            alignItems="center"
-            flexGrow={1}
+            sx={{
+              display: 'flex',
+              justifyContent: 'center',
+              alignItems: 'center',
+              flexGrow: 1
+            }}
           >
             <Box>
               <Box
                 sx={{
+                  py: 5,
+                  px: 2,
                   textAlign: 'center'
                 }}
-                py={5}
-                px={2}
               >
                 <Avatar
                   variant="square"
@@ -407,14 +453,14 @@ function Block5() {
                 />
                 <Rating defaultValue={5} precision={0.5} />
                 <Typography
+                  variant="subtitle2"
                   sx={{
+                    textAlign: 'center',
                     pt: 1
                   }}
-                  variant="subtitle2"
-                  textAlign="center"
                 >
                   {t(
-                    'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+                    'Sample card content.'
                   )}
                   .
                 </Typography>
@@ -428,10 +474,12 @@ function Block5() {
               >
                 <MenuItem selected>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Analytics')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
                   <ChevronRightTwoToneIcon
                     sx={{
@@ -442,14 +490,21 @@ function Block5() {
                 </MenuItem>
                 <MenuItem>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Server Status')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <LabelWrapper
-                      component="span"
+                      as="span"
                       sx={{
                         background: `${theme.colors.success.main}`,
                         color: `${theme.palette.getContrastText(
@@ -470,10 +525,12 @@ function Block5() {
                 </MenuItem>
                 <MenuItem disabled>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Reports Management')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
                   <ChevronRightTwoToneIcon
                     sx={{
@@ -484,10 +541,12 @@ function Block5() {
                 </MenuItem>
                 <MenuItem>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Real Estate')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
                   <ChevronRightTwoToneIcon
                     sx={{

@@ -63,7 +63,12 @@ function Header() {
 
   return (
     <HeaderWrapper>
-      <Box display="flex" alignItems="center">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <BoxLogoWrapper>
           <Logo />
         </BoxLogoWrapper>
@@ -76,7 +81,12 @@ function Header() {
           <HeaderSearch />
         </Box>
       </Box>
-      <Box display="flex" alignItems="center">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <HeaderButtons />
         <HeaderUserbox />
         <Box

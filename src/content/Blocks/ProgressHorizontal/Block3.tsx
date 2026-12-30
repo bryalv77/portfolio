@@ -82,7 +82,13 @@ function Block3() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             pt: 2.5,
@@ -92,11 +98,11 @@ function Block3() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="center"
-            flex={1}
-            mb={1}
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              flex: 1,
+              mb: 1,
               width: '100%'
             }}
           >
@@ -109,7 +115,11 @@ function Block3() {
             >
               54%
             </Typography>
-            <Box flex={1}>
+            <Box
+              sx={{
+                flex: 1
+              }}
+            >
               <LinearProgressPrimary variant="determinate" value={68} />
             </Box>
           </Box>
@@ -118,7 +128,13 @@ function Block3() {
           </Typography>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             pt: 2.5,
@@ -128,11 +144,11 @@ function Block3() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="center"
-            flex={1}
-            mb={1}
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              flex: 1,
+              mb: 1,
               width: '100%'
             }}
           >
@@ -145,7 +161,11 @@ function Block3() {
             >
               68%
             </Typography>
-            <Box flex={1}>
+            <Box
+              sx={{
+                flex: 1
+              }}
+            >
               <LinearProgressSuccess value={54} />
             </Box>
           </Box>
@@ -154,7 +174,13 @@ function Block3() {
           </Typography>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             pt: 2.5,
@@ -165,11 +191,11 @@ function Block3() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="center"
-            flex={1}
-            mb={1}
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              flex: 1,
+              mb: 1,
               width: '100%'
             }}
           >
@@ -182,23 +208,33 @@ function Block3() {
             >
               32%
             </Typography>
-            <Box flex={1}>
+            <Box
+              sx={{
+                flex: 1
+              }}
+            >
               <LinearProgressError value={32} />
             </Box>
           </Box>
           <Typography
             variant="subtitle2"
-            fontWeight="bold"
+            noWrap
             sx={{
+              fontWeight: 'bold',
               color: `${theme.colors.alpha.trueWhite[100]}`
             }}
-            noWrap
           >
             {t('Income target')}
           </Typography>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             pt: 2.5,
@@ -209,11 +245,11 @@ function Block3() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="center"
-            flex={1}
-            mb={1}
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              flex: 1,
+              mb: 1,
               width: '100%'
             }}
           >
@@ -226,7 +262,11 @@ function Block3() {
             >
               71%
             </Typography>
-            <Box flex={1}>
+            <Box
+              sx={{
+                flex: 1
+              }}
+            >
               <LinearProgressInfo variant="determinate" value={71} />
             </Box>
           </Box>

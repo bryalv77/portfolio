@@ -27,8 +27,10 @@ function MonthlyGoals() {
             <Typography
               variant="body2"
               component="span"
-              fontWeight="bold"
-              color="text.secondary"
+              sx={{
+                fontWeight: 'bold',
+                color: 'text.secondary'
+              }}
             >
               ({t('manual')})
             </Typography>
@@ -36,9 +38,13 @@ function MonthlyGoals() {
         }
         action={<Button size="small">{t('Setup')}</Button>}
       />
-      <Box mt={1.4}>
+      <Box
+        sx={{
+          mt: 1.4
+        }}
+      >
         <Grid container spacing={3}>
-          <Grid item>
+          <Grid>
             <img
               src="/static/images/placeholders/illustrations/3.svg"
               alt="..."
@@ -46,10 +52,11 @@ function MonthlyGoals() {
             />
           </Grid>
           <Grid
-            item
-            display="flex"
-            flexDirection="column"
-            justifyContent="center"
+            sx={{
+              display: 'flex',
+              flexDirection: 'column',
+              justifyContent: 'center'
+            }}
           >
             <Box>
               <Box

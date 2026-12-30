@@ -1,3 +1,5 @@
+import { useUrlTab } from 'src/hooks/useUrlTab';
+import ListItemButton from '@mui/material/ListItemButton';
 import { useState, ChangeEvent, SyntheticEvent } from 'react';
 import Link from 'src/components/Link';
 
@@ -138,7 +140,7 @@ function SidebarDrawer() {
       setExpanded(isExpanded ? section : false);
     };
 
-  const [currentTab, setCurrentTab] = useState<string>('details');
+  const [currentTab, setCurrentTab] = useUrlTab('details');
 
   const tabs = [
     { value: 'details', label: t('Details') },
@@ -206,9 +208,19 @@ function SidebarDrawer() {
 
         {currentTab === 'details' && (
           <>
-            <Box mt={3} px={3}>
+            <Box
+              sx={{
+                mt: 3,
+                px: 3
+              }}
+            >
               <Typography variant="h3">{t('Members')}</Typography>
-              <Box mt={2} display="flex">
+              <Box
+                sx={{
+                  mt: 2,
+                  display: 'flex'
+                }}
+              >
                 <AvatarGroup max={6}>
                   <Tooltip arrow title="Remy Sharp">
                     <Avatar
@@ -250,7 +262,11 @@ function SidebarDrawer() {
                 my: 3
               }}
             />
-            <Box px={3}>
+            <Box
+              sx={{
+                px: 3
+              }}
+            >
               <Typography
                 variant="h3"
                 sx={{
@@ -260,61 +276,137 @@ function SidebarDrawer() {
                 {t('Details')}
               </Typography>
               <Grid container spacing={1}>
-                <Grid item sm={3}>
+                <Grid
+                  size={{
+                    sm: 3
+                  }}
+                >
                   <Typography variant="subtitle2">{t('Type')}:</Typography>
                 </Grid>
-                <Grid item sm={9}>
-                  <Typography variant="subtitle2" color="text.primary">
+                <Grid
+                  size={{
+                    sm: 9
+                  }}
+                >
+                  <Typography
+                    variant="subtitle2"
+                    sx={{
+                      color: 'text.primary'
+                    }}
+                  >
                     PDF File
                   </Typography>
                 </Grid>
-                <Grid item sm={3}>
+                <Grid
+                  size={{
+                    sm: 3
+                  }}
+                >
                   <Typography variant="subtitle2">{t('Size')}:</Typography>
                 </Grid>
-                <Grid item sm={9}>
-                  <Typography variant="subtitle2" color="text.primary">
+                <Grid
+                  size={{
+                    sm: 9
+                  }}
+                >
+                  <Typography
+                    variant="subtitle2"
+                    sx={{
+                      color: 'text.primary'
+                    }}
+                  >
                     186MB
                   </Typography>
                 </Grid>
-                <Grid item sm={3}>
+                <Grid
+                  size={{
+                    sm: 3
+                  }}
+                >
                   <Typography variant="subtitle2">{t('Owner')}:</Typography>
                 </Grid>
-                <Grid item sm={9}>
+                <Grid
+                  size={{
+                    sm: 9
+                  }}
+                >
                   <Link href="#" variant="subtitle2" color="text.primary">
                     Kate Johnson
                   </Link>
                 </Grid>
-                <Grid item sm={3}>
+                <Grid
+                  size={{
+                    sm: 3
+                  }}
+                >
                   <Typography variant="subtitle2">{t('Modified')}:</Typography>
                 </Grid>
-                <Grid item sm={9}>
-                  <Typography variant="subtitle2" color="text.primary">
+                <Grid
+                  size={{
+                    sm: 9
+                  }}
+                >
+                  <Typography
+                    variant="subtitle2"
+                    sx={{
+                      color: 'text.primary'
+                    }}
+                  >
                     PDF File
                   </Typography>
                 </Grid>
-                <Grid item sm={3}>
+                <Grid
+                  size={{
+                    sm: 3
+                  }}
+                >
                   <Typography variant="subtitle2">{t('Opened')}:</Typography>
                 </Grid>
-                <Grid item sm={9}>
-                  <Typography variant="subtitle2" color="text.primary">
+                <Grid
+                  size={{
+                    sm: 9
+                  }}
+                >
+                  <Typography
+                    variant="subtitle2"
+                    sx={{
+                      color: 'text.primary'
+                    }}
+                  >
                     PDF File
                   </Typography>
                 </Grid>
-                <Grid item sm={3}>
+                <Grid
+                  size={{
+                    sm: 3
+                  }}
+                >
                   <Typography variant="subtitle2">{t('Created')}:</Typography>
                 </Grid>
-                <Grid item sm={9}>
-                  <Typography variant="subtitle2" color="text.primary">
+                <Grid
+                  size={{
+                    sm: 9
+                  }}
+                >
+                  <Typography
+                    variant="subtitle2"
+                    sx={{
+                      color: 'text.primary'
+                    }}
+                  >
                     PDF File
                   </Typography>
                 </Grid>
 
                 <Grid
-                  item
-                  sm={12}
-                  display="flex"
-                  alignItems="center"
-                  justifyContent="space-between"
+                  size={{
+                    sm: 12
+                  }}
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between'
+                  }}
                 >
                   <Typography variant="subtitle2">
                     {t('Description')}:
@@ -327,8 +419,17 @@ function SidebarDrawer() {
                     {t('Edit')}
                   </Button>
                 </Grid>
-                <Grid item sm={12}>
-                  <Typography variant="subtitle2" color="text.primary">
+                <Grid
+                  size={{
+                    sm: 12
+                  }}
+                >
+                  <Typography
+                    variant="subtitle2"
+                    sx={{
+                      color: 'text.primary'
+                    }}
+                  >
                     It is a long established fact that a reader will be
                     distracted by the readable content of a page when looking at
                     its layout.
@@ -341,7 +442,11 @@ function SidebarDrawer() {
                 my: 3
               }}
             />
-            <Box px={3}>
+            <Box
+              sx={{
+                px: 3
+              }}
+            >
               <Typography
                 align="center"
                 variant="h3"
@@ -351,7 +456,13 @@ function SidebarDrawer() {
               >
                 {t('Actions')}
               </Typography>
-              <Box mb={3} display="flex" justifyContent="center">
+              <Box
+                sx={{
+                  mb: 3,
+                  display: 'flex',
+                  justifyContent: 'center'
+                }}
+              >
                 <Tooltip arrow placement="top" title={t('Open')}>
                   <IconButtonWrapper>
                     <OpenInNewTwoToneIcon />
@@ -381,51 +492,61 @@ function SidebarDrawer() {
                   }}
                 >
                   <List disablePadding component="nav">
-                    <ListItem button>
+                    <ListItemButton>
                       <ListItemIconWrapper>
                         <DownloadTwoToneIcon />
                       </ListItemIconWrapper>
                       <ListItemText
                         primary={t('Download')}
-                        primaryTypographyProps={{ variant: 'h5' }}
+                        slotProps={{
+                          primary: { variant: 'h5' }
+                        }}
                       />
-                    </ListItem>
-                    <ListItem button>
+                    </ListItemButton>
+                    <ListItemButton>
                       <ListItemIconWrapper>
                         <ReportTwoToneIcon />
                       </ListItemIconWrapper>
                       <ListItemText
                         primary={t('Report abuse')}
-                        primaryTypographyProps={{ variant: 'h5' }}
+                        slotProps={{
+                          primary: { variant: 'h5' }
+                        }}
                       />
-                    </ListItem>
-                    <ListItem button>
+                    </ListItemButton>
+                    <ListItemButton>
                       <ListItemIconWrapper>
                         <ContentCopyTwoToneIcon />
                       </ListItemIconWrapper>
                       <ListItemText
                         primary={t('Make a copy')}
-                        primaryTypographyProps={{ variant: 'h5' }}
+                        slotProps={{
+                          primary: { variant: 'h5' }
+                        }}
                       />
-                    </ListItem>
-                    <ListItem button>
+                    </ListItemButton>
+                    <ListItemButton>
                       <ListItemIconWrapper>
                         <DriveFileRenameOutlineTwoToneIcon />
                       </ListItemIconWrapper>
                       <ListItemText
                         primary={t('Rename')}
-                        primaryTypographyProps={{ variant: 'h5' }}
+                        slotProps={{
+                          primary: { variant: 'h5' }
+                        }}
                       />
-                    </ListItem>
-                    <ListItem button>
+                    </ListItemButton>
+                    <ListItemButton>
                       <ListItemIconWrapper>
                         <GradeTwoToneIcon />
                       </ListItemIconWrapper>
                       <ListItemText
                         primary={t('Add to starred')}
-                        primaryTypographyProps={{ variant: 'h5' }}
+                        slotProps={{
+                          primary: { variant: 'h5' }
+                        }}
                       />
-                    </ListItem>
+                    </ListItemButton>
                   </List>
                 </AccordionDetails>
               </Accordion>
@@ -460,35 +581,40 @@ function SidebarDrawer() {
               </ListItemAvatar>
               <ListItemText
                 primary={t('You uploaded two new files')}
-                primaryTypographyProps={{
-                  variant: 'subtitle2',
-                  color: 'textPrimary',
-                  noWrap: true,
-                  fontWeight: 'bold',
-                  gutterBottom: true
-                }}
                 secondary={
                   <>
-                    <Box display="flex" alignItems="center" py={0.5}>
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        py: 0.5
+                      }}
+                    >
                       <PictureAsPdfTwoToneIcon />
                       <Typography
+                        variant="body1"
                         sx={{
+                          color: 'text.secondary',
                           pl: 1
                         }}
-                        variant="body1"
-                        color="text.secondary"
                       >
                         PresentationDeck.pdf
                       </Typography>
                     </Box>
-                    <Box display="flex" alignItems="center" py={0.5}>
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        py: 0.5
+                      }}
+                    >
                       <ArchiveTwoToneIcon />
                       <Typography
+                        variant="body1"
                         sx={{
+                          color: 'text.secondary',
                           pl: 1
                         }}
-                        variant="body1"
-                        color="text.secondary"
                       >
                         HolidayPictures.zip
                       </Typography>
@@ -500,31 +626,50 @@ function SidebarDrawer() {
                     />
                     <Typography
                       variant="subtitle2"
-                      fontWeight="bold"
                       gutterBottom
                       noWrap
-                      color="text.primary"
+                      sx={{
+                        fontWeight: 'bold',
+                        color: 'text.primary'
+                      }}
                     >
                       {t('You created a new folder')}
                     </Typography>
-                    <Box display="flex" alignItems="center" py={0.5}>
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        py: 0.5
+                      }}
+                    >
                       <FolderOpenTwoToneIcon />
                       <Typography
+                        variant="body1"
                         sx={{
+                          color: 'text.secondary',
                           pl: 1
                         }}
-                        variant="body1"
-                        color="text.secondary"
                       >
                         Clients Presentations
                       </Typography>
                     </Box>
                   </>
                 }
-                secondaryTypographyProps={{
-                  variant: 'body1',
-                  color: 'textPrimary',
-                  noWrap: true
+                slotProps={{
+                  primary: {
+                    variant: 'subtitle2',
+                    color: 'textPrimary',
+                    noWrap: true,
+
+                    gutterBottom: true,
+                    sx: { fontWeight: 'bold' }
+                  },
+
+                  secondary: {
+                    variant: 'body1',
+                    color: 'textPrimary',
+                    noWrap: true
+                  }
                 }}
               />
             </ListItem>
@@ -550,31 +695,41 @@ function SidebarDrawer() {
               </ListItemAvatar>
               <ListItemText
                 primary={t('You uploaded one file')}
-                primaryTypographyProps={{
-                  variant: 'subtitle2',
-                  color: 'textPrimary',
-                  noWrap: true,
-                  fontWeight: 'bold',
-                  gutterBottom: true
-                }}
                 secondary={
-                  <Box display="flex" alignItems="center" py={0.5}>
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      py: 0.5
+                    }}
+                  >
                     <ArchiveTwoToneIcon />
                     <Typography
+                      variant="body1"
                       sx={{
+                        color: 'text.secondary',
                         pl: 1
                       }}
-                      variant="body1"
-                      color="text.secondary"
                     >
                       InvoicesArchive.zip
                     </Typography>
                   </Box>
                 }
-                secondaryTypographyProps={{
-                  variant: 'body1',
-                  color: 'textPrimary',
-                  noWrap: true
+                slotProps={{
+                  primary: {
+                    variant: 'subtitle2',
+                    color: 'textPrimary',
+                    noWrap: true,
+
+                    gutterBottom: true,
+                    sx: { fontWeight: 'bold' }
+                  },
+
+                  secondary: {
+                    variant: 'body1',
+                    color: 'textPrimary',
+                    noWrap: true
+                  }
                 }}
               />
             </ListItem>

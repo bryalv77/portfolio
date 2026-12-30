@@ -54,19 +54,34 @@ function Block5() {
       <Stack
         direction={{ xs: 'column', md: 'row' }}
         divider={<Divider orientation="vertical" flexItem />}
-        justifyContent="space-between"
-        alignItems="stretch"
         spacing={0}
+        sx={{
+          justifyContent: 'space-between',
+          alignItems: 'stretch'
+        }}
       >
-        <Box p={2.5} flexGrow={1}>
+        <Box
+          sx={{
+            p: 2.5,
+            flexGrow: 1
+          }}
+        >
           <Box
-            mb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              mb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
-              <Typography color="text.primary" variant="h4" gutterBottom>
+              <Typography
+                variant="h4"
+                gutterBottom
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 {t('Deliveries')}
               </Typography>
               <Typography variant="subtitle2" noWrap>
@@ -84,12 +99,12 @@ function Block5() {
           </Box>
           <LinearProgressError variant="determinate" value={66.43} />
           <Box
-            display="flex"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
               mt: 0.6
             }}
-            alignItems="center"
-            justifyContent="space-between"
           >
             <Typography
               sx={{
@@ -109,15 +124,28 @@ function Block5() {
             </Typography>
           </Box>
         </Box>
-        <Box p={2.5} flexGrow={1}>
+        <Box
+          sx={{
+            p: 2.5,
+            flexGrow: 1
+          }}
+        >
           <Box
-            mb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              mb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
-              <Typography color="text.primary" variant="h4" gutterBottom>
+              <Typography
+                variant="h4"
+                gutterBottom
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 {t('Orders')}
               </Typography>
               <Typography variant="subtitle2" noWrap>
@@ -135,12 +163,12 @@ function Block5() {
           </Box>
           <LinearProgressPrimary variant="determinate" value={44.32} />
           <Box
-            display="flex"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
               mt: 0.6
             }}
-            alignItems="center"
-            justifyContent="space-between"
           >
             <Typography
               sx={{

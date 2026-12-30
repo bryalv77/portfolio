@@ -24,7 +24,6 @@ const LabelErrorAlt = styled(Box)(
     alignItems: center;
     background: ${theme.palette.error.main};
     color: ${theme.palette.error.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(11)};
     font-weight: bold;
     padding: ${theme.spacing(0.5, 1)};
@@ -53,9 +52,9 @@ function Block7() {
   const { t }: { t: any } = useTranslation();
   const theme = useTheme();
 
-  const [currentPercent1, setCurrentPercent1] = useState<number>();
-  const [currentPercent2, setCurrentPercent2] = useState<number>();
-  const [currentPercent3, setCurrentPercent3] = useState<number>();
+  const [currentPercent1, setCurrentPercent1] = useState<number>(0.4);
+  const [currentPercent2, setCurrentPercent2] = useState<number>(0.4);
+  const [currentPercent3, setCurrentPercent3] = useState<number>(0.4);
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -71,17 +70,24 @@ function Block7() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <CardWrapper
           sx={{
             p: 3
           }}
         >
           <Box
-            pb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               sx={{
@@ -113,7 +119,14 @@ function Block7() {
             />
           </Box>
           <Divider />
-          <Box pt={3} mb={2} display="flex" alignItems="center">
+          <Box
+            sx={{
+              pt: 3,
+              mb: 2,
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Avatar
               variant="rounded"
               sx={{
@@ -137,17 +150,24 @@ function Block7() {
           </Typography>
         </CardWrapper>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <CardWrapper
           sx={{
             p: 3
           }}
         >
           <Box
-            pb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               sx={{
@@ -179,7 +199,14 @@ function Block7() {
             />
           </Box>
           <Divider />
-          <Box pt={3} mb={2} display="flex" alignItems="center">
+          <Box
+            sx={{
+              pt: 3,
+              mb: 2,
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Avatar
               variant="rounded"
               sx={{
@@ -203,17 +230,24 @@ function Block7() {
           </Typography>
         </CardWrapper>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <CardWrapper
           sx={{
             p: 3
           }}
         >
           <Box
-            pb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               sx={{
@@ -245,7 +279,14 @@ function Block7() {
             />
           </Box>
           <Divider />
-          <Box pt={3} mb={2} display="flex" alignItems="center">
+          <Box
+            sx={{
+              pt: 3,
+              mb: 2,
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Avatar
               variant="rounded"
               sx={{

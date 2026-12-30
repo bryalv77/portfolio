@@ -162,10 +162,20 @@ function FileManagerSidebar() {
           p: { xs: 2, lg: 4 }
         }}
       >
-        <Box mb={3} display="flex" alignItems="center">
+        <Box
+          sx={{
+            mb: 3,
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <TypographyPrimary variant="h3">{t('Storage')}</TypographyPrimary>
         </Box>
-        <Box display="flex">
+        <Box
+          sx={{
+            display: 'flex'
+          }}
+        >
           <Gauge
             circleRatio={0.65}
             styles={buildStyles({ rotation: 1 / 2 + 1 / 5.7 })}
@@ -176,7 +186,12 @@ function FileManagerSidebar() {
             size="large"
           />
 
-          <Box pl={2} pt={2}>
+          <Box
+            sx={{
+              pl: 2,
+              pt: 2
+            }}
+          >
             <WarningTwoToneIconWrapper />
             <TypographyPrimary variant="subtitle2" gutterBottom>
               {t('Storage almost up')}!
@@ -221,7 +236,11 @@ function FileManagerSidebar() {
                 </TypographySecondary>
               }
             />
-            <Box alignSelf="center">
+            <Box
+              sx={{
+                alignSelf: 'center'
+              }}
+            >
               <TypographyPrimary variant="h4">15.23 GB</TypographyPrimary>
             </Box>
           </ListItem>
@@ -247,7 +266,11 @@ function FileManagerSidebar() {
                 </TypographySecondary>
               }
             />
-            <Box alignSelf="center">
+            <Box
+              sx={{
+                alignSelf: 'center'
+              }}
+            >
               <TypographyPrimary variant="h4">6.71 GB</TypographyPrimary>
             </Box>
           </ListItem>
@@ -273,7 +296,11 @@ function FileManagerSidebar() {
                 </TypographySecondary>
               }
             />
-            <Box alignSelf="center">
+            <Box
+              sx={{
+                alignSelf: 'center'
+              }}
+            >
               <TypographyPrimary variant="h4">9.46 GB</TypographyPrimary>
             </Box>
           </ListItem>
@@ -367,7 +394,11 @@ function FileManagerSidebar() {
             mt: 4
           }}
         >
-          <Box pr={17}>
+          <Box
+            sx={{
+              pr: 17
+            }}
+          >
             <TypographyPrimary
               variant="h2"
               sx={{

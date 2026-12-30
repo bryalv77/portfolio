@@ -105,27 +105,23 @@ function RegisterBasic() {
                 >
                   {t('Create account')}
                 </Typography>
-                <Typography
-                  variant="h4"
-                  color="text.secondary"
-                  fontWeight="normal"
-                  sx={{
-                    mb: 3
-                  }}
-                >
-                  {t('Fill in the fields below to sign up for an account.')}
-                </Typography>
               </Box>
               {method === 'Auth0' && <RegisterAuth0 />}
               {method === 'FirebaseAuth' && <RegisterFirebaseAuth />}
               {method === 'JWT' && <RegisterJWT />}
               {method === 'Amplify' && <RegisterAmplify />}
-              <Box mt={4}>
+              <Box
+                sx={{
+                  mt: 4
+                }}
+              >
                 <Typography
                   component="span"
                   variant="subtitle2"
-                  color="text.primary"
-                  fontWeight="bold"
+                  sx={{
+                    color: 'text.primary',
+                    fontWeight: 'bold'
+                  }}
                 >
                   {t('Already have an account?')}
                 </Typography>{' '}
@@ -141,7 +137,11 @@ function RegisterBasic() {
               </Box>
             </Card>
             <BottomWrapper>
-              <Box mb={3}>
+              <Box
+                sx={{
+                  mb: 3
+                }}
+              >
                 <Tooltip arrow placement="top" title="Auth0">
                   <CardImg>
                     <img height={50} alt="Auth0" src={icons['Auth0']} />

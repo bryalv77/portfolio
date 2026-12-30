@@ -46,7 +46,13 @@ const CollapsedSidebarLayout: FC<CollapsedSidebarLayoutProps> = ({
             }
           }}
         >
-          <Box display="block">{children}</Box>
+          <Box
+            sx={{
+              display: 'block'
+            }}
+          >
+            {children}
+          </Box>
           <ThemeSettings />
         </Box>
       </Box>

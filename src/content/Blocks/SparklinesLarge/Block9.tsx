@@ -41,15 +41,6 @@ function Block9() {
       mode: theme.palette.mode
     },
     fill: {
-      gradient: {
-        shade: 'light',
-        type: 'vertical',
-        shadeIntensity: 0.4,
-        inverseColors: false,
-        opacityFrom: 0.9,
-        opacityTo: 0,
-        stops: [0, 100]
-      }
     },
     stroke: {
       show: true,
@@ -102,15 +93,21 @@ function Block9() {
     >
       <Box
         sx={{
+          p: 2,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
           background: `${theme.colors.alpha.black[5]}`
         }}
-        p={2}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
       >
         <Box>
-          <Typography gutterBottom variant="caption" fontWeight="bold">
+          <Typography
+            gutterBottom
+            variant="caption"
+            sx={{
+              fontWeight: 'bold'
+            }}
+          >
             {t('Statistics')}
           </Typography>
           <Typography variant="h4">{t('Users overview')}</Typography>
@@ -121,21 +118,23 @@ function Block9() {
       </Box>
       <Divider />
       <Box
-        px={3}
-        pt={3}
-        display="flex"
-        alignItems="flex-start"
-        justifyContent="space-between"
+        sx={{
+          px: 3,
+          pt: 3,
+          display: 'flex',
+          alignItems: 'flex-start',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography
-            fontWeight="bold"
             gutterBottom
-            sx={{
-              fontSize: `${theme.typography.pxToRem(12)}`
-            }}
             component="h6"
             variant="caption"
+            sx={{
+              fontWeight: 'bold',
+              fontSize: `${theme.typography.pxToRem(12)}`
+            }}
           >
             {t('New accounts')}
           </Typography>
@@ -148,7 +147,12 @@ function Block9() {
           >
             $8,489
           </Typography>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Text flex color="error">
               <ArrowUpwardTwoToneIcon fontSize="small" />
             </Text>

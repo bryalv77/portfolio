@@ -70,10 +70,12 @@ function Scenes() {
   return (
     <>
       <Box
-        mb={1}
-        display="flex"
-        justifyContent="space-between"
-        alignItems="center"
+        sx={{
+          mb: 1,
+          display: 'flex',
+          justifyContent: 'space-between',
+          alignItems: 'center'
+        }}
       >
         <Typography variant="h3">{t('Scenes')}</Typography>
         <Tooltip placement="top" title={t('Add new scene')} arrow>
@@ -87,57 +89,75 @@ function Scenes() {
           p: 2
         }}
       >
-        <Stack spacing={3} direction="row" justifyContent="space-evenly">
+        <Stack
+          spacing={3}
+          direction="row"
+          sx={{
+            justifyContent: 'space-evenly'
+          }}
+        >
           <Box
-            display="flex"
-            flexDirection="column"
-            alignItems="center"
-            justifyContent="center"
+            sx={{
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
           >
             <IconWrapper>
               <MusicNoteTwoToneIcon fontSize="large" />
             </IconWrapper>
             <Typography
               variant="h5"
-              textAlign="center"
-              lineHeight="1.3"
-              color="text.secondary"
+              sx={{
+                textAlign: 'center',
+                lineHeight: '1.3',
+                color: 'text.secondary'
+              }}
             >
               {t('Start music')}
             </Typography>
           </Box>
           <Box
-            display="flex"
-            flexDirection="column"
-            alignItems="center"
-            justifyContent="center"
+            sx={{
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
           >
             <IconWrapper>
               <NightlightTwoToneIcon fontSize="large" />
             </IconWrapper>
             <Typography
               variant="h5"
-              textAlign="center"
-              lineHeight="1.3"
-              color="text.secondary"
+              sx={{
+                textAlign: 'center',
+                lineHeight: '1.3',
+                color: 'text.secondary'
+              }}
             >
               {t('Going to sleep')}
             </Typography>
           </Box>
           <Box
-            display="flex"
-            flexDirection="column"
-            alignItems="center"
-            justifyContent="center"
+            sx={{
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
           >
             <IconWrapper>
               <DirectionsWalkTwoToneIcon fontSize="large" />
             </IconWrapper>
             <Typography
               variant="h5"
-              textAlign="center"
-              lineHeight="1.3"
-              color="text.secondary"
+              sx={{
+                textAlign: 'center',
+                lineHeight: '1.3',
+                color: 'text.secondary'
+              }}
             >
               {t('Arriving home')}
             </Typography>

@@ -57,9 +57,18 @@ function Block9() {
         Marion Devine
       </Typography>
 
-      <Box py={2}>
+      <Box
+        sx={{
+          py: 2
+        }}
+      >
         <Label color="info">Web developer</Label>
-        <Box component="span" px={1}>
+        <Box
+          component="span"
+          sx={{
+            px: 1
+          }}
+        >
           <Label color="warning">Javascript</Label>
         </Box>
         <Label color="error">Angular</Label>
@@ -71,7 +80,7 @@ function Block9() {
         variant="subtitle2"
       >
         {t(
-          'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+          'Sample card content.'
         )}
         .
       </Typography>
@@ -81,14 +90,14 @@ function Block9() {
         }}
       />
       <Stack
+        direction="row"
+        spacing={2}
         sx={{
+          justifyContent: 'space-evenly',
+          alignItems: 'center',
           mt: 2.5,
           textAlign: 'center'
         }}
-        direction="row"
-        justifyContent="space-evenly"
-        alignItems="center"
-        spacing={2}
       >
         <Box>
           <Typography gutterBottom variant="h4">

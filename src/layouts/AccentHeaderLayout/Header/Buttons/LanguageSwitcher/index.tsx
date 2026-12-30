@@ -1,3 +1,4 @@
+import ListItemButton from '@mui/material/ListItemButton';
 import { useRef, useState } from 'react';
 
 import {
@@ -5,7 +6,6 @@ import {
   Box,
   List,
   alpha,
-  ListItem,
   Divider,
   Typography,
   ListItemText,
@@ -124,11 +124,10 @@ function LanguageSwitcher() {
             }}
             component="nav"
           >
-            <ListItem
+            <ListItemButton
               className={
                 getLanguage === 'en' || getLanguage === 'en-US' ? 'active' : ''
               }
-              button
               onClick={() => {
                 switchLanguage({ lng: 'en' });
                 handleClose();
@@ -141,10 +140,9 @@ function LanguageSwitcher() {
                 }}
                 primary="English"
               />
-            </ListItem>
-            <ListItem
+            </ListItemButton>
+            <ListItemButton
               className={getLanguage === 'de' ? 'active' : ''}
-              button
               onClick={() => {
                 switchLanguage({ lng: 'de' });
                 handleClose();
@@ -157,10 +155,9 @@ function LanguageSwitcher() {
                 }}
                 primary="German"
               />
-            </ListItem>
-            <ListItem
+            </ListItemButton>
+            <ListItemButton
               className={getLanguage === 'es' ? 'active' : ''}
-              button
               onClick={() => {
                 switchLanguage({ lng: 'es' });
                 handleClose();
@@ -173,10 +170,9 @@ function LanguageSwitcher() {
                 }}
                 primary="Spanish"
               />
-            </ListItem>
-            <ListItem
+            </ListItemButton>
+            <ListItemButton
               className={getLanguage === 'fr' ? 'active' : ''}
-              button
               onClick={() => {
                 switchLanguage({ lng: 'fr' });
                 handleClose();
@@ -189,10 +185,9 @@ function LanguageSwitcher() {
                 }}
                 primary="French"
               />
-            </ListItem>
-            <ListItem
+            </ListItemButton>
+            <ListItemButton
               className={getLanguage === 'cn' ? 'active' : ''}
-              button
               onClick={() => {
                 switchLanguage({ lng: 'cn' });
                 handleClose();
@@ -205,10 +200,9 @@ function LanguageSwitcher() {
                 }}
                 primary="Chinese"
               />
-            </ListItem>
-            <ListItem
+            </ListItemButton>
+            <ListItemButton
               className={getLanguage === 'ae' ? 'active' : ''}
-              button
               onClick={() => {
                 switchLanguage({ lng: 'ae' });
                 handleClose();
@@ -221,13 +215,13 @@ function LanguageSwitcher() {
                 }}
                 primary="Arabic"
               />
-            </ListItem>
+            </ListItemButton>
           </List>
           <Divider />
           <Text color="warning">
             <Box
-              p={2}
               sx={{
+                p: 2,
                 maxWidth: 340
               }}
             >

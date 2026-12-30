@@ -91,7 +91,7 @@ function Block4() {
       }
     },
     markers: {
-      size: 0
+      size: 4
     },
     tooltip: {
       x: {
@@ -145,7 +145,7 @@ function Block4() {
       }
     },
     markers: {
-      size: 0
+      size: 4
     },
     tooltip: {
       x: {
@@ -175,9 +175,18 @@ function Block4() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card>
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Typography variant="h4">{t('Positive Reviews')}</Typography>
             <ListItem
               disableGutters
@@ -194,11 +203,13 @@ function Block4() {
               </ListItemAvatar>
               <ListItemText
                 primary="98.54%"
-                primaryTypographyProps={{
-                  variant: 'h1',
-                  sx: {
-                    fontSize: `${theme.typography.pxToRem(35)}`,
-                    ml: 2
+                slotProps={{
+                  primary: {
+                    variant: 'h1',
+                    sx: {
+                      fontSize: `${theme.typography.pxToRem(35)}`,
+                      ml: 2
+                    }
                   }
                 }}
               />
@@ -214,7 +225,7 @@ function Block4() {
               <ListItemText
                 primary={
                   <>
-                    <Link fontWeight="bold" href="#">
+                    <Link sx={{ fontWeight: 'bold' }} href="#">
                       {t('See reviews')}
                     </Link>
                     <Box
@@ -227,15 +238,26 @@ function Block4() {
                     </Box>
                   </>
                 }
-                primaryTypographyProps={{ variant: 'subtitle2' }}
+                slotProps={{
+                  primary: { variant: 'subtitle2' }
+                }}
               />
             </ListItem>
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card>
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Typography variant="h4">{t('Bounce Rate')}</Typography>
             <ListItem
               disableGutters
@@ -252,11 +274,13 @@ function Block4() {
               </ListItemAvatar>
               <ListItemText
                 primary="32.87%"
-                primaryTypographyProps={{
-                  variant: 'h1',
-                  sx: {
-                    fontSize: `${theme.typography.pxToRem(30)}`,
-                    ml: 2
+                slotProps={{
+                  primary: {
+                    variant: 'h1',
+                    sx: {
+                      fontSize: `${theme.typography.pxToRem(30)}`,
+                      ml: 2
+                    }
                   }
                 }}
               />
@@ -272,7 +296,7 @@ function Block4() {
               <ListItemText
                 primary={
                   <>
-                    <Link fontWeight="bold" href="#">
+                    <Link sx={{ fontWeight: 'bold' }} href="#">
                       {t('See visits')}
                     </Link>
                     <Box
@@ -285,15 +309,26 @@ function Block4() {
                     </Box>
                   </>
                 }
-                primaryTypographyProps={{ variant: 'subtitle2' }}
+                slotProps={{
+                  primary: { variant: 'subtitle2' }
+                }}
               />
             </ListItem>
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card>
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Typography variant="h4">{t('Active Referrals')}</Typography>
             <ListItem
               disableGutters
@@ -310,11 +345,13 @@ function Block4() {
               </ListItemAvatar>
               <ListItemText
                 primary="194"
-                primaryTypographyProps={{
-                  variant: 'h1',
-                  sx: {
-                    fontSize: `${theme.typography.pxToRem(30)}`,
-                    ml: 2
+                slotProps={{
+                  primary: {
+                    variant: 'h1',
+                    sx: {
+                      fontSize: `${theme.typography.pxToRem(30)}`,
+                      ml: 2
+                    }
                   }
                 }}
               />
@@ -330,7 +367,7 @@ function Block4() {
               <ListItemText
                 primary={
                   <>
-                    <Link fontWeight="bold" href="#">
+                    <Link sx={{ fontWeight: 'bold' }} href="#">
                       {t('See referring')}
                     </Link>
                     <Box
@@ -343,15 +380,26 @@ function Block4() {
                     </Box>
                   </>
                 }
-                primaryTypographyProps={{ variant: 'subtitle2' }}
+                slotProps={{
+                  primary: { variant: 'subtitle2' }
+                }}
               />
             </ListItem>
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card>
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Typography variant="h4">{t('Opened Invites')}</Typography>
             <ListItem
               disableGutters
@@ -368,11 +416,13 @@ function Block4() {
               </ListItemAvatar>
               <ListItemText
                 primary="29.93%"
-                primaryTypographyProps={{
-                  variant: 'h1',
-                  sx: {
-                    fontSize: `${theme.typography.pxToRem(30)}`,
-                    ml: 2
+                slotProps={{
+                  primary: {
+                    variant: 'h1',
+                    sx: {
+                      fontSize: `${theme.typography.pxToRem(30)}`,
+                      ml: 2
+                    }
                   }
                 }}
               />
@@ -388,7 +438,7 @@ function Block4() {
               <ListItemText
                 primary={
                   <>
-                    <Link fontWeight="bold" href="#">
+                    <Link sx={{ fontWeight: 'bold' }} href="#">
                       {t('See clients')}
                     </Link>
                     <Box
@@ -401,13 +451,20 @@ function Block4() {
                     </Box>
                   </>
                 }
-                primaryTypographyProps={{ variant: 'subtitle2' }}
+                slotProps={{
+                  primary: { variant: 'subtitle2' }
+                }}
               />
             </ListItem>
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -416,7 +473,12 @@ function Block4() {
             justifyContent: 'space-between'
           }}
         >
-          <Box py={1} px={2.5}>
+          <Box
+            sx={{
+              py: 1,
+              px: 2.5
+            }}
+          >
             <Typography
               variant="caption"
               sx={{
@@ -446,7 +508,14 @@ function Block4() {
               <KeyboardArrowUpTwoToneIcon fontSize="small" />
             </Typography>
           </Box>
-          <Box ml={2} flexGrow={1} pt={3}>
+          <Box
+            sx={{
+              ml: 2,
+              flexGrow: 1,
+              minWidth: 0,
+              pt: 3
+            }}
+          >
             <Chart
               options={chart2Options}
               series={chart2Data}
@@ -456,7 +525,12 @@ function Block4() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -465,7 +539,12 @@ function Block4() {
             justifyContent: 'space-between'
           }}
         >
-          <Box py={1} px={2.5}>
+          <Box
+            sx={{
+              py: 1,
+              px: 2.5
+            }}
+          >
             <Typography
               variant="caption"
               sx={{
@@ -495,7 +574,14 @@ function Block4() {
               <KeyboardArrowUpTwoToneIcon fontSize="small" />
             </Typography>
           </Box>
-          <Box ml={2} flexGrow={1} pt={3}>
+          <Box
+            sx={{
+              ml: 2,
+              flexGrow: 1,
+              minWidth: 0,
+              pt: 3
+            }}
+          >
             <Chart
               options={chart3Options}
               series={chart3Data}

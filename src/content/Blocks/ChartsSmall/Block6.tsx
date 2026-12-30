@@ -54,7 +54,12 @@ function Block6() {
 
   return (
     <Grid container spacing={3}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative'
@@ -64,8 +69,8 @@ function Block6() {
             <FavoriteTwoToneIcon fontSize="small" />
           </IconButtonFav>
           <Box
-            pt={4}
             sx={{
+              pt: 4,
               display: 'flex',
               flexDirection: 'column',
               justifyContent: 'center',
@@ -153,8 +158,8 @@ function Block6() {
               flexItem
             />
             <Box
-              p={2}
               sx={{
+                p: 2,
                 width: '100%'
               }}
             >
@@ -170,7 +175,12 @@ function Block6() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative'
@@ -180,8 +190,8 @@ function Block6() {
             <FavoriteTwoToneIcon fontSize="small" />
           </IconButtonFav>
           <Box
-            pt={4}
             sx={{
+              pt: 4,
               display: 'flex',
               flexDirection: 'column',
               justifyContent: 'center',
@@ -257,8 +267,8 @@ function Block6() {
               flexItem
             />
             <Box
-              p={2}
               sx={{
+                p: 2,
                 width: '100%'
               }}
             >
@@ -274,7 +284,12 @@ function Block6() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative'
@@ -284,8 +299,8 @@ function Block6() {
             <FavoriteTwoToneIcon fontSize="small" />
           </IconButtonFav>
           <Box
-            pt={4}
             sx={{
+              pt: 4,
               display: 'flex',
               flexDirection: 'column',
               justifyContent: 'center',
@@ -373,8 +388,8 @@ function Block6() {
               flexItem
             />
             <Box
-              p={2}
               sx={{
+                p: 2,
                 width: '100%'
               }}
             >

@@ -120,7 +120,7 @@ const LinearHighLow = styled(Box)(
     height: 4px;
     width: 100%;
     border-radius: 50px;
-    background: linear-gradient(90deg, rgba(103,188,255,1) 0%, rgba(255,184,90,1) 100%);
+    background: rgba(103, 188, 255, 1);
 `
 );
 
@@ -130,7 +130,7 @@ const LinearUv = styled(Box)(
     width: 100%;
     border-radius: 50px;
     position: relative;
-    background: linear-gradient(to right, #41ea55 0%,#f2f22e 25%,#ef8c2f 50%,#ff0c0c 75%,#ba0cff 100%);
+    background: #ef8c2f;
     
     &:after {
       content: ' ';
@@ -180,7 +180,14 @@ function Weather() {
       />
       <WeatherBoxContent>
         <Grid container spacing={4}>
-          <Grid item xs={12} sm={12} md={6} lg={7}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 12,
+              md: 6,
+              lg: 7
+            }}
+          >
             <Typography
               variant="h2"
               sx={{
@@ -204,7 +211,7 @@ function Weather() {
               .
             </Typography>
             <Grid container spacing={3}>
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <BoxWeather
                   sx={{
                     p: 2,
@@ -226,21 +233,29 @@ function Weather() {
                   </Typography>
                 </BoxWeather>
               </Grid>
-              <Grid item md={6}>
+              <Grid
+                size={{
+                  md: 6
+                }}
+              >
                 <BoxWeatherSmall>
                   <Typography variant="caption">
                     <WbSunnyTwoToneIcon />
                     {t('UV Index')}
                   </Typography>
                   <Box
-                    display="flex"
-                    justifyContent="center"
-                    flexDirection="column"
                     sx={{
+                      display: 'flex',
+                      justifyContent: 'center',
+                      flexDirection: 'column',
                       height: 100
                     }}
                   >
-                    <Box mb={2}>
+                    <Box
+                      sx={{
+                        mb: 2
+                      }}
+                    >
                       <Typography variant="h2">2</Typography>
                       <Typography variant="h4">{t('Low')}</Typography>
                     </Box>
@@ -253,21 +268,29 @@ function Weather() {
                   </Typography>
                 </BoxWeatherSmall>
               </Grid>
-              <Grid item md={6}>
+              <Grid
+                size={{
+                  md: 6
+                }}
+              >
                 <BoxWeatherSmall>
                   <Typography variant="caption">
                     <WaterTwoToneIcon />
                     {t('Humidity')}
                   </Typography>
                   <Box
-                    display="flex"
-                    justifyContent="center"
-                    flexDirection="column"
                     sx={{
+                      display: 'flex',
+                      justifyContent: 'center',
+                      flexDirection: 'column',
                       height: 100
                     }}
                   >
-                    <Box mb={2}>
+                    <Box
+                      sx={{
+                        mb: 2
+                      }}
+                    >
                       <Typography variant="h1">92%</Typography>
                     </Box>
                   </Box>
@@ -279,21 +302,29 @@ function Weather() {
                   </Typography>
                 </BoxWeatherSmall>
               </Grid>
-              <Grid item md={6}>
+              <Grid
+                size={{
+                  md: 6
+                }}
+              >
                 <BoxWeatherSmall>
                   <Typography variant="caption">
                     <OpacityTwoToneIcon />
                     {t('Rainfall')}
                   </Typography>
                   <Box
-                    display="flex"
-                    justifyContent="center"
-                    flexDirection="column"
                     sx={{
+                      display: 'flex',
+                      justifyContent: 'center',
+                      flexDirection: 'column',
                       height: 100
                     }}
                   >
-                    <Box mb={2}>
+                    <Box
+                      sx={{
+                        mb: 2
+                      }}
+                    >
                       <Typography variant="h2">1.15"</Typography>
                       <Typography variant="h4">{t('in last 6h')}</Typography>
                     </Box>
@@ -304,17 +335,21 @@ function Weather() {
                   </Typography>
                 </BoxWeatherSmall>
               </Grid>
-              <Grid item md={6}>
+              <Grid
+                size={{
+                  md: 6
+                }}
+              >
                 <BoxWeatherSmall>
                   <Typography variant="caption">
                     <SpeedTwoToneIcon />
                     {t('Pressure')}
                   </Typography>
                   <Box
-                    display="flex"
-                    justifyContent="center"
-                    flexDirection="column"
                     sx={{
+                      display: 'flex',
+                      justifyContent: 'center',
+                      flexDirection: 'column',
                       pt: 4,
                       height: 138
                     }}
@@ -338,17 +373,24 @@ function Weather() {
             </Grid>
           </Grid>
           <Grid
-            item
-            xs={12}
-            sm={12}
-            md={6}
-            lg={5}
-            display="flex"
-            justifyContent="center"
+            size={{
+              xs: 12,
+              sm: 12,
+              md: 6,
+              lg: 5
+            }}
+            sx={{
+              display: 'flex',
+              justifyContent: 'center'
+            }}
           >
             <BoxWeather>
               <Grid container spacing={1}>
-                <Grid item md={6}>
+                <Grid
+                  size={{
+                    md: 6
+                  }}
+                >
                   <WeatherIcon>
                     <img
                       src="/static/images/placeholders/illustrations/partly-cloudy-day-rain.svg"
@@ -356,7 +398,11 @@ function Weather() {
                     />
                   </WeatherIcon>
                 </Grid>
-                <Grid item md={6}>
+                <Grid
+                  size={{
+                    md: 6
+                  }}
+                >
                   <Typography
                     noWrap
                     sx={{
@@ -377,10 +423,22 @@ function Weather() {
                   >
                     {t('Rain Shower')}
                   </Typography>
-                  <Typography fontWeight="normal" noWrap variant="h5">
+                  <Typography
+                    noWrap
+                    variant="h5"
+                    sx={{
+                      fontWeight: 'normal'
+                    }}
+                  >
                     Today, {format(new Date(), 'MMM dd yyyy')}
                   </Typography>
-                  <Box display="flex" pt={2} alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      pt: 2,
+                      alignItems: 'center'
+                    }}
+                  >
                     <MyLocationTwoToneIcon />
                     <Typography
                       sx={{
@@ -401,8 +459,10 @@ function Weather() {
               />
               <Stack
                 direction="row"
-                justifyContent="space-between"
-                alignItems="center"
+                sx={{
+                  justifyContent: 'space-between',
+                  alignItems: 'center'
+                }}
               >
                 <Box
                   sx={{
@@ -411,7 +471,13 @@ function Weather() {
                 >
                   <Typography variant="h5">{t('Today')}</Typography>
                 </Box>
-                <Box display="flex" alignItems="center" px={2}>
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    px: 2
+                  }}
+                >
                   <CloudTwoToneIcon />
                 </Box>
                 <Box>
@@ -425,8 +491,8 @@ function Weather() {
                   </Typography>
                 </Box>
                 <Box
-                  mx={1}
                   sx={{
+                    mx: 1,
                     width: '35%'
                   }}
                 >
@@ -445,19 +511,32 @@ function Weather() {
               />
               <Stack
                 direction="row"
-                justifyContent="space-between"
-                alignItems="center"
+                sx={{
+                  justifyContent: 'space-between',
+                  alignItems: 'center'
+                }}
               >
                 <Box
                   sx={{
                     width: 65
                   }}
                 >
-                  <Typography fontWeight="normal" variant="h5">
+                  <Typography
+                    variant="h5"
+                    sx={{
+                      fontWeight: 'normal'
+                    }}
+                  >
                     {format(addDays(new Date(), 1), 'MMM dd')}
                   </Typography>
                 </Box>
-                <Box display="flex" alignItems="center" px={2}>
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    px: 2
+                  }}
+                >
                   <WbSunnyTwoToneIcon />
                 </Box>
                 <Box>
@@ -471,8 +550,8 @@ function Weather() {
                   </Typography>
                 </Box>
                 <Box
-                  mx={1}
                   sx={{
+                    mx: 1,
                     width: '35%'
                   }}
                 >
@@ -491,19 +570,32 @@ function Weather() {
               />
               <Stack
                 direction="row"
-                justifyContent="space-between"
-                alignItems="center"
+                sx={{
+                  justifyContent: 'space-between',
+                  alignItems: 'center'
+                }}
               >
                 <Box
                   sx={{
                     width: 65
                   }}
                 >
-                  <Typography fontWeight="normal" variant="h5">
+                  <Typography
+                    variant="h5"
+                    sx={{
+                      fontWeight: 'normal'
+                    }}
+                  >
                     {format(addDays(new Date(), 2), 'MMM dd')}
                   </Typography>
                 </Box>
-                <Box display="flex" alignItems="center" px={2}>
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    px: 2
+                  }}
+                >
                   <GrainTwoToneIcon />
                 </Box>
                 <Box>
@@ -517,8 +609,8 @@ function Weather() {
                   </Typography>
                 </Box>
                 <Box
-                  mx={1}
                   sx={{
+                    mx: 1,
                     width: '35%'
                   }}
                 >
@@ -537,19 +629,32 @@ function Weather() {
               />
               <Stack
                 direction="row"
-                justifyContent="space-between"
-                alignItems="center"
+                sx={{
+                  justifyContent: 'space-between',
+                  alignItems: 'center'
+                }}
               >
                 <Box
                   sx={{
                     width: 65
                   }}
                 >
-                  <Typography fontWeight="normal" variant="h5">
+                  <Typography
+                    variant="h5"
+                    sx={{
+                      fontWeight: 'normal'
+                    }}
+                  >
                     {format(addDays(new Date(), 3), 'MMM dd')}
                   </Typography>
                 </Box>
-                <Box display="flex" alignItems="center" px={2}>
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    px: 2
+                  }}
+                >
                   <AirTwoToneIcon />
                 </Box>
                 <Box>
@@ -563,8 +668,8 @@ function Weather() {
                   </Typography>
                 </Box>
                 <Box
-                  mx={1}
                   sx={{
+                    mx: 1,
                     width: '35%'
                   }}
                 >
@@ -583,19 +688,32 @@ function Weather() {
               />
               <Stack
                 direction="row"
-                justifyContent="space-between"
-                alignItems="center"
+                sx={{
+                  justifyContent: 'space-between',
+                  alignItems: 'center'
+                }}
               >
                 <Box
                   sx={{
                     width: 65
                   }}
                 >
-                  <Typography fontWeight="normal" variant="h5">
+                  <Typography
+                    variant="h5"
+                    sx={{
+                      fontWeight: 'normal'
+                    }}
+                  >
                     {format(addDays(new Date(), 4), 'MMM dd')}
                   </Typography>
                 </Box>
-                <Box display="flex" alignItems="center" px={2}>
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    px: 2
+                  }}
+                >
                   <WbSunnyTwoToneIcon />
                 </Box>
                 <Box>
@@ -609,8 +727,8 @@ function Weather() {
                   </Typography>
                 </Box>
                 <Box
-                  mx={1}
                   sx={{
+                    mx: 1,
                     width: '35%'
                   }}
                 >
@@ -629,19 +747,32 @@ function Weather() {
               />
               <Stack
                 direction="row"
-                justifyContent="space-between"
-                alignItems="center"
+                sx={{
+                  justifyContent: 'space-between',
+                  alignItems: 'center'
+                }}
               >
                 <Box
                   sx={{
                     width: 65
                   }}
                 >
-                  <Typography fontWeight="normal" variant="h5">
+                  <Typography
+                    variant="h5"
+                    sx={{
+                      fontWeight: 'normal'
+                    }}
+                  >
                     {format(addDays(new Date(), 5), 'MMM dd')}
                   </Typography>
                 </Box>
-                <Box display="flex" alignItems="center" px={2}>
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    px: 2
+                  }}
+                >
                   <CloudTwoToneIcon />
                 </Box>
                 <Box>
@@ -655,8 +786,8 @@ function Weather() {
                   </Typography>
                 </Box>
                 <Box
-                  mx={1}
                   sx={{
+                    mx: 1,
                     width: '35%'
                   }}
                 >

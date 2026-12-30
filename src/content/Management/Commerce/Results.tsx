@@ -132,7 +132,7 @@ const applyPagination = (
   return products.slice(page * limit, page * limit + limit);
 };
 
-const Results: FC<ResultsProps> = ({ products }) => {
+const Results: FC<ResultsProps> = ({ products = [] }) => {
   const [selectedItems, setSelectedProducts] = useState<string[]>([]);
   const { t }: { t: any } = useTranslation();
   const { enqueueSnackbar } = useSnackbar();
@@ -210,19 +210,31 @@ const Results: FC<ResultsProps> = ({ products }) => {
   return (
     <>
       <Card>
-        <Box display="flex" alignItems="center">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           {selectedBulkActions && (
-            <Box flex={1} p={2}>
+            <Box
+              sx={{
+                flex: 1,
+                p: 2
+              }}
+            >
               <BulkActions />
             </Box>
           )}
           {!selectedBulkActions && (
             <Box
-              flex={1}
-              p={2}
-              display={{ xs: 'block', md: 'flex' }}
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                flex: 1,
+                p: 2,
+                display: { xs: 'block', md: 'flex' },
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
               <Box
                 sx={{
@@ -234,14 +246,16 @@ const Results: FC<ResultsProps> = ({ products }) => {
                   fullWidth={mobile}
                   onChange={handleQueryChange}
                   value={query}
-                  InputProps={{
-                    startAdornment: (
-                      <InputAdornment position="start">
-                        <SearchTwoToneIcon />
-                      </InputAdornment>
-                    )
-                  }}
                   placeholder={t('Search by product name...')}
+                  slotProps={{
+                    input: {
+                      startAdornment: (
+                        <InputAdornment position="start">
+                          <SearchTwoToneIcon />
+                        </InputAdornment>
+                      )
+                    }
+                  }}
                 />
               </Box>
               <TablePagination
@@ -260,13 +274,13 @@ const Results: FC<ResultsProps> = ({ products }) => {
 
         {paginatedProducts.length === 0 ? (
           <Typography
+            variant="h3"
+            align="center"
             sx={{
+              fontWeight: 'normal',
+              color: 'text.secondary',
               py: 10
             }}
-            variant="h3"
-            fontWeight="normal"
-            color="text.secondary"
-            align="center"
           >
             {t("We couldn't find any products matching your search criteria")}
           </Typography>
@@ -313,11 +327,16 @@ const Results: FC<ResultsProps> = ({ products }) => {
                           />
                         </TableCell>
                         <TableCell>
-                          <Box display="flex" alignItems="center">
+                          <Box
+                            sx={{
+                              display: 'flex',
+                              alignItems: 'center'
+                            }}
+                          >
                             <ImgWrapper src={product.images[0]} />
                             <Box
-                              pl={1}
                               sx={{
+                                pl: 1,
                                 width: 250
                               }}
                             >
@@ -356,7 +375,12 @@ const Results: FC<ResultsProps> = ({ products }) => {
                           </Label>
                         </TableCell>
                         <TableCell align="center">
-                          <Box display="flex" alignItems="center">
+                          <Box
+                            sx={{
+                              display: 'flex',
+                              alignItems: 'center'
+                            }}
+                          >
                             <Text color="warning">
                               <LocalFireDepartmentTwoToneIcon fontSize="small" />
                             </Text>
@@ -407,7 +431,11 @@ const Results: FC<ResultsProps> = ({ products }) => {
                 </TableBody>
               </Table>
             </TableContainer>
-            <Box p={2}>
+            <Box
+              sx={{
+                p: 2
+              }}
+            >
               <TablePagination
                 component="div"
                 count={filteredProducts.length}
@@ -425,16 +453,18 @@ const Results: FC<ResultsProps> = ({ products }) => {
         open={openConfirmDelete}
         maxWidth="sm"
         fullWidth
-        TransitionComponent={Transition}
         keepMounted
         onClose={closeConfirmDelete}
+        slots={{ transition: Transition }}
       >
         <Box
-          display="flex"
-          alignItems="center"
-          justifyContent="center"
-          flexDirection="column"
-          p={5}
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            flexDirection: 'column',
+            p: 5
+          }}
         >
           <AvatarError>
             <CloseIcon />
@@ -453,14 +483,14 @@ const Results: FC<ResultsProps> = ({ products }) => {
 
           <Typography
             align="center"
+            variant="h4"
             sx={{
+              fontWeight: 'normal',
+              color: 'text.secondary',
               pt: 2,
               pb: 4,
               px: 6
             }}
-            fontWeight="normal"
-            color="text.secondary"
-            variant="h4"
           >
             {t("You won't be able to revert after deletion")}
           </Typography>
@@ -496,10 +526,6 @@ const Results: FC<ResultsProps> = ({ products }) => {
 
 Results.propTypes = {
   products: PropTypes.array.isRequired
-};
-
-Results.defaultProps = {
-  products: []
 };
 
 export default Results;

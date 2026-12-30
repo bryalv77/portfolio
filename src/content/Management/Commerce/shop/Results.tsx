@@ -65,7 +65,7 @@ const applyPagination = (
   return products.slice(page * limit, page * limit + limit);
 };
 
-const Results: FC<ResultsProps> = ({ products }) => {
+const Results: FC<ResultsProps> = ({ products = [] }) => {
   const [page, setPage] = useState<number>(0);
   const [limit, setLimit] = useState<number>(4);
   const { t }: { t: any } = useTranslation();
@@ -134,25 +134,33 @@ const Results: FC<ResultsProps> = ({ products }) => {
 
   return (
     <Grid container spacing={3}>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <TextField
             fullWidth
             onChange={handleQueryChange}
             value={query}
-            InputProps={{
-              startAdornment: (
-                <InputAdornment position="start">
-                  <SearchTwoToneIcon />
-                </InputAdornment>
-              )
-            }}
             placeholder={t('Search by product name...')}
+            slotProps={{
+              input: {
+                startAdornment: (
+                  <InputAdornment position="start">
+                    <SearchTwoToneIcon />
+                  </InputAdornment>
+                )
+              }
+            }}
           />
         </Card>
       </Grid>
-      <Grid item xs={12}>
-        <Box display="flex" alignItems="center" justifyContent="space-between">
+      <Grid size={12}>
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
+        >
           <Box>
             <Typography component="span" variant="subtitle1">
               {t('Showing')}:
@@ -179,15 +187,15 @@ const Results: FC<ResultsProps> = ({ products }) => {
       {toggleView === 'grid_view' && (
         <>
           {paginatedProducts.length === 0 ? (
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Typography
+                variant="h3"
+                align="center"
                 sx={{
+                  fontWeight: 'normal',
+                  color: 'text.secondary',
                   py: 10
                 }}
-                variant="h3"
-                fontWeight="normal"
-                color="text.secondary"
-                align="center"
               >
                 {t(
                   "We couldn't find any products matching your search criteria"
@@ -198,13 +206,21 @@ const Results: FC<ResultsProps> = ({ products }) => {
             <>
               {paginatedProducts.map((product) => {
                 return (
-                  <Grid key={product.id} item xs={12} md={6}>
+                  <Grid
+                    key={product.id}
+                    size={{
+                      xs: 12,
+                      md: 6
+                    }}
+                  >
                     <Card>
                       <AvatarWrapper
-                        p={3}
-                        display="flex"
-                        alignItems="center"
-                        justifyContent="center"
+                        sx={{
+                          p: 3,
+                          display: 'flex',
+                          alignItems: 'center',
+                          justifyContent: 'center'
+                        }}
                       >
                         <Avatar
                           component={Link}
@@ -213,7 +229,12 @@ const Results: FC<ResultsProps> = ({ products }) => {
                           variant="rounded"
                         />
                       </AvatarWrapper>
-                      <Box textAlign="center" px={3}>
+                      <Box
+                        sx={{
+                          textAlign: 'center',
+                          px: 3
+                        }}
+                      >
                         <Typography
                           variant="h3"
                           sx={{
@@ -222,10 +243,19 @@ const Results: FC<ResultsProps> = ({ products }) => {
                         >
                           {product.name}
                         </Typography>
-                        <Typography variant="h6" color="text.secondary">
+                        <Typography
+                          variant="h6"
+                          sx={{
+                            color: 'text.secondary'
+                          }}
+                        >
                           {product.summary}
                         </Typography>
-                        <Box py={2}>
+                        <Box
+                          sx={{
+                            py: 2
+                          }}
+                        >
                           <Rating
                             readOnly
                             defaultValue={product.rating}
@@ -233,7 +263,12 @@ const Results: FC<ResultsProps> = ({ products }) => {
                           />
                         </Box>
                       </Box>
-                      <Box display="flex" justifyContent="center">
+                      <Box
+                        sx={{
+                          display: 'flex',
+                          justifyContent: 'center'
+                        }}
+                      >
                         <Box>
                           <Typography
                             component="span"
@@ -255,7 +290,14 @@ const Results: FC<ResultsProps> = ({ products }) => {
                           )}
                         </Box>
                       </Box>
-                      <Box pb={3} pt={1} display="flex" justifyContent="center">
+                      <Box
+                        sx={{
+                          pb: 3,
+                          pt: 1,
+                          display: 'flex',
+                          justifyContent: 'center'
+                        }}
+                      >
                         <Button
                           size="small"
                           variant="outlined"
@@ -266,10 +308,12 @@ const Results: FC<ResultsProps> = ({ products }) => {
                       </Box>
                       <Divider />
                       <Box
-                        p={2}
-                        display="flex"
-                        alignItems="center"
-                        justifyContent="space-between"
+                        sx={{
+                          p: 2,
+                          display: 'flex',
+                          alignItems: 'center',
+                          justifyContent: 'space-between'
+                        }}
                       >
                         <IconButtonError size="small">
                           <FavoriteTwoToneIcon fontSize="small" />
@@ -278,8 +322,10 @@ const Results: FC<ResultsProps> = ({ products }) => {
                           {t('In Stock')}:{' '}
                           <Typography
                             component="span"
-                            color="text.primary"
                             variant="h4"
+                            sx={{
+                              color: 'text.primary'
+                            }}
                           >
                             {product.stock}
                           </Typography>
@@ -289,7 +335,7 @@ const Results: FC<ResultsProps> = ({ products }) => {
                   </Grid>
                 );
               })}
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <Card
                   sx={{
                     p: 2
@@ -313,15 +359,15 @@ const Results: FC<ResultsProps> = ({ products }) => {
       {toggleView === 'list_view' && (
         <>
           {paginatedProducts.length === 0 ? (
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Typography
+                variant="h3"
+                align="center"
                 sx={{
+                  fontWeight: 'normal',
+                  color: 'text.secondary',
                   py: 10
                 }}
-                variant="h3"
-                fontWeight="normal"
-                color="text.secondary"
-                align="center"
               >
                 {t(
                   "We couldn't find any products matching your search criteria"
@@ -332,7 +378,7 @@ const Results: FC<ResultsProps> = ({ products }) => {
             <>
               {paginatedProducts.map((product) => {
                 return (
-                  <Grid key={product.id} item xs={12}>
+                  <Grid key={product.id} size={12}>
                     <Card
                       sx={{
                         p: 2,
@@ -341,12 +387,12 @@ const Results: FC<ResultsProps> = ({ products }) => {
                       }}
                     >
                       <AvatarWrapper
-                        p={2}
                         sx={{
+                          p: 2,
+                          display: 'flex',
+                          alignItems: 'center',
                           justifyContent: { md: 'center' }
                         }}
-                        display="flex"
-                        alignItems="center"
                       >
                         <Avatar
                           component={Link}
@@ -369,7 +415,12 @@ const Results: FC<ResultsProps> = ({ products }) => {
                           flexItem
                         />
                       </Box>
-                      <Box flex={1} p={2}>
+                      <Box
+                        sx={{
+                          flex: 1,
+                          p: 2
+                        }}
+                      >
                         <Rating
                           readOnly
                           defaultValue={product.rating}
@@ -386,7 +437,11 @@ const Results: FC<ResultsProps> = ({ products }) => {
                         <Typography variant="subtitle2">
                           {product.summary}
                         </Typography>
-                        <Box py={2}>
+                        <Box
+                          sx={{
+                            py: 2
+                          }}
+                        >
                           <Typography
                             component="span"
                             variant={product.sale_price !== 0 ? 'h4' : 'h3'}
@@ -407,11 +462,18 @@ const Results: FC<ResultsProps> = ({ products }) => {
                           )}
                         </Box>
                         <Box
-                          display="flex"
-                          alignItems="center"
-                          justifyContent="space-between"
+                          sx={{
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'space-between'
+                          }}
                         >
-                          <Box display="flex" alignItems="center">
+                          <Box
+                            sx={{
+                              display: 'flex',
+                              alignItems: 'center'
+                            }}
+                          >
                             <Button
                               sx={{
                                 mr: 2
@@ -431,8 +493,10 @@ const Results: FC<ResultsProps> = ({ products }) => {
                             {t('In Stock')}:{' '}
                             <Typography
                               component="span"
-                              color="text.primary"
                               variant="h4"
+                              sx={{
+                                color: 'text.primary'
+                              }}
                             >
                               {product.stock}
                             </Typography>
@@ -443,7 +507,7 @@ const Results: FC<ResultsProps> = ({ products }) => {
                   </Grid>
                 );
               })}
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <Card
                   sx={{
                     p: 2
@@ -465,7 +529,7 @@ const Results: FC<ResultsProps> = ({ products }) => {
         </>
       )}
       {!toggleView && (
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Card
             sx={{
               textAlign: 'center',
@@ -475,12 +539,12 @@ const Results: FC<ResultsProps> = ({ products }) => {
             <Typography
               align="center"
               variant="h4"
-              fontWeight="normal"
-              color="text.secondary"
+              gutterBottom
               sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary',
                 my: 5
               }}
-              gutterBottom
             >
               {t(
                 'Choose between table or grid views for displaying the projects list.'
@@ -495,10 +559,6 @@ const Results: FC<ResultsProps> = ({ products }) => {
 
 Results.propTypes = {
   products: PropTypes.array.isRequired
-};
-
-Results.defaultProps = {
-  products: []
 };
 
 export default Results;

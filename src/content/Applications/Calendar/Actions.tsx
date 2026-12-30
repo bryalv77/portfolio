@@ -57,10 +57,10 @@ const viewOptions: ViewOption[] = [
 
 const Actions: FC<ActionsProps> = ({
   date,
-  onNext,
-  onPrevious,
-  onToday,
-  changeView,
+  onNext = () => {},
+  onPrevious = () => {},
+  onToday = () => {},
+  changeView = () => {},
   view
 }) => {
   const { t }: { t: any } = useTranslation();
@@ -69,10 +69,12 @@ const Actions: FC<ActionsProps> = ({
     <Grid
       container
       spacing={3}
-      alignItems="center"
-      justifyContent="space-between"
+      sx={{
+        alignItems: 'center',
+        justifyContent: 'space-between'
+      }}
     >
-      <Grid item>
+      <Grid>
         <Tooltip arrow placement="top" title={t('Previous Day')}>
           <IconButton color="primary" onClick={onPrevious}>
             <ArrowBackTwoToneIcon />
@@ -96,17 +98,20 @@ const Actions: FC<ActionsProps> = ({
         </Tooltip>
       </Grid>
       <Grid
-        item
         sx={{
           display: { xs: 'none', sm: 'inline-block' }
         }}
       >
-        <Typography variant="h3" color="text.primary">
+        <Typography
+          variant="h3"
+          sx={{
+            color: 'text.primary'
+          }}
+        >
           {format(date, 'MMMM yyyy')}
         </Typography>
       </Grid>
       <Grid
-        item
         sx={{
           display: { xs: 'none', sm: 'inline-block' }
         }}
@@ -150,14 +155,6 @@ Actions.propTypes = {
     'timeGridDay',
     'listWeek'
   ])
-};
-
-Actions.defaultProps = {
-  onNext: () => {},
-  onPrevious: () => {},
-  onToday: () => {},
-  handleCreateEvent: () => {},
-  changeView: () => {}
 };
 
 export default Actions;

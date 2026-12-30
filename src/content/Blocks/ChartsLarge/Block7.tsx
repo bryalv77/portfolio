@@ -111,17 +111,8 @@ function Block7() {
     },
     colors: [theme.colors.primary.main],
     fill: {
-      type: 'gradient',
-      gradient: {
-        shade: 'light',
-        type: 'vertical',
-        shadeIntensity: 0.3,
-        inverseColors: false,
-        opacityFrom: 1,
-        opacityTo: 1,
-        stops: [0, 50, 100],
-        colorStops: []
-      }
+      type: 'solid',
+      opacity: 0.2
     },
     theme: {
       mode: theme.palette.mode
@@ -139,7 +130,7 @@ function Block7() {
       hover: {
         sizeOffset: 2
       },
-      shape: 'circle',
+      shape: 'square',
       size: 7,
       strokeWidth: 2,
       strokeOpacity: 1,
@@ -182,10 +173,12 @@ function Block7() {
   return (
     <Card>
       <Box
-        display="flex"
-        alignItems="center"
-        p={3}
-        justifyContent="space-between"
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          p: 3,
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography
@@ -200,9 +193,11 @@ function Block7() {
           </Typography>
           <Typography
             component="div"
-            fontWeight="normal"
-            color="text.secondary"
             variant="h5"
+            sx={{
+              fontWeight: 'normal',
+              color: 'text.secondary'
+            }}
           >
             {t('Our company revenues, split by progress')}
           </Typography>
@@ -217,15 +212,20 @@ function Block7() {
         </Button>
       </Box>
       <Divider />
-      <Box p={3}>
+      <Box
+        sx={{
+          p: 3
+        }}
+      >
         <Grid container spacing={6}>
           <Grid
-            item
-            xs={12}
-            md={5}
             sx={{
               display: 'flex',
               alignItems: 'center'
+            }}
+            size={{
+              xs: 12,
+              md: 5
             }}
           >
             <List
@@ -240,7 +240,11 @@ function Block7() {
                   display: 'block'
                 }}
               >
-                <Box pb={0.5}>
+                <Box
+                  sx={{
+                    pb: 0.5
+                  }}
+                >
                   <Typography
                     component="span"
                     variant="h3"
@@ -290,7 +294,11 @@ function Block7() {
                   display: 'block'
                 }}
               >
-                <Box pb={0.5}>
+                <Box
+                  sx={{
+                    pb: 0.5
+                  }}
+                >
                   <Typography
                     component="span"
                     variant="h3"
@@ -341,7 +349,11 @@ function Block7() {
                   display: 'block'
                 }}
               >
-                <Box pb={0.5}>
+                <Box
+                  sx={{
+                    pb: 0.5
+                  }}
+                >
                   <Typography
                     component="span"
                     variant="h3"
@@ -392,7 +404,11 @@ function Block7() {
                   display: 'block'
                 }}
               >
-                <Box pb={0.5}>
+                <Box
+                  sx={{
+                    pb: 0.5
+                  }}
+                >
                   <Typography
                     component="span"
                     variant="h3"
@@ -438,7 +454,12 @@ function Block7() {
               </ListItem>
             </List>
           </Grid>
-          <Grid item xs={12} md={7}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 7
+            }}
+          >
             <CardWrapper
               sx={{
                 px: 3,
@@ -456,7 +477,12 @@ function Block7() {
         </Grid>
       </Box>
       <Divider />
-      <Box textAlign="center" p={3}>
+      <Box
+        sx={{
+          textAlign: 'center',
+          p: 3
+        }}
+      >
         <Button variant="contained" endIcon={<ArrowForwardTwoToneIcon />}>
           {t('View complete report')}
         </Button>

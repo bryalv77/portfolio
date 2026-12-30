@@ -12,10 +12,10 @@ function Changelog() {
       </Head>
       <Container maxWidth={false}>
         <Grid container spacing={4}>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <PageHeader heading="Changelog" subheading="" />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Typography
               variant="h2"
               sx={{
@@ -26,9 +26,11 @@ function Changelog() {
             </Typography>
             <Typography
               component="span"
-              fontWeight="normal"
               variant="h3"
-              color="text.secondary"
+              sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary'
+              }}
             >
               Released on: <b>6 June 2022</b>
             </Typography>
@@ -52,15 +54,17 @@ function Changelog() {
               </ListItem>
             </List>
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Typography variant="h2" sx={{ mb: 2 }}>
               Version 3.0
             </Typography>
             <Typography
               component="span"
-              fontWeight="normal"
               variant="h3"
-              color="text.secondary"
+              sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary'
+              }}
             >
               Released on: <b>30 November 2021</b>
             </Typography>
@@ -102,15 +106,17 @@ function Changelog() {
               <ListItem>Added Calendar and Mailbox apps pages</ListItem>
             </List>
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Typography variant="h2" sx={{ mb: 2 }}>
               Version 1.0
             </Typography>
             <Typography
               component="span"
-              fontWeight="normal"
               variant="h3"
-              color="text.secondary"
+              sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary'
+              }}
             >
               Released on: <b>16 October 2021</b>
             </Typography>

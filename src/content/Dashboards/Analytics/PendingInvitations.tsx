@@ -40,7 +40,12 @@ function PendingInvitations() {
   return (
     <Card>
       <CardContentWrapper>
-        <Typography variant="overline" color="text.primary">
+        <Typography
+          variant="overline"
+          sx={{
+            color: 'text.primary'
+          }}
+        >
           {t('Pending Invitations')}
         </Typography>
 
@@ -59,12 +64,14 @@ function PendingInvitations() {
 
           <ListItemText
             primary="19"
-            primaryTypographyProps={{
-              variant: 'h1',
-              sx: {
-                ml: 2
-              },
-              noWrap: true
+            slotProps={{
+              primary: {
+                variant: 'h1',
+                sx: {
+                  ml: 2
+                },
+                noWrap: true
+              }
             }}
           />
         </ListItem>
@@ -79,7 +86,7 @@ function PendingInvitations() {
           <ListItemText
             primary={
               <>
-                <Link fontWeight="bold" href="#">
+                <Link sx={{ fontWeight: 'bold' }} href="#">
                   {t('See all invitations')}
                 </Link>
                 <Box
@@ -92,7 +99,9 @@ function PendingInvitations() {
                 </Box>
               </>
             }
-            primaryTypographyProps={{ variant: 'body2', noWrap: true }}
+            slotProps={{
+              primary: { variant: 'body2', noWrap: true }
+            }}
           />
         </ListItem>
       </CardContentWrapper>

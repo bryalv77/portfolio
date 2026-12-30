@@ -96,10 +96,10 @@ function Appointments() {
         action={
           <Box
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               pt: { xs: 2, sm: 0 }
             }}
-            display="flex"
-            alignItems="center"
           >
             <AvatarGroup
               max={6}

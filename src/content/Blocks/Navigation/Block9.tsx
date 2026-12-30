@@ -30,7 +30,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
     font-size: ${theme.typography.pxToRem(11)};
     font-weight: bold;
-    text-transform: uppercase;
     border-radius: ${theme.general.borderRadiusSm};
     padding: ${theme.spacing(1, 1.5, 0.8)};
     line-height: 1;
@@ -101,7 +100,13 @@ function Block9() {
           </IconButton>
         </Tooltip>
       </CardActions>
-      <Box pt={6} pb={3} px={3}>
+      <Box
+        sx={{
+          pt: 6,
+          pb: 3,
+          px: 3
+        }}
+      >
         <Avatar
           variant="rounded"
           sx={{
@@ -128,19 +133,24 @@ function Block9() {
           <b>{t('Offline')}</b>
         </Label>
         <Typography
+          variant="subtitle2"
           sx={{
+            textAlign: 'center',
             px: 3,
             pt: 3
           }}
-          variant="subtitle2"
-          textAlign="center"
         >
           {t(
-            'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+            'Sample card content.'
           )}
           .
         </Typography>
-        <Box mt={3} mx={3}>
+        <Box
+          sx={{
+            mt: 3,
+            mx: 3
+          }}
+        >
           <Tooltip arrow placement="top" title="Facebook">
             <IconButton
               sx={{
@@ -222,10 +232,12 @@ function Block9() {
             />
           </ListItemAvatar>
           <ListItemText
-            primaryTypographyProps={{
-              variant: 'h5'
-            }}
             primary={t('Analytics')}
+            slotProps={{
+              primary: {
+                variant: 'h5'
+              }
+            }}
           />
           <ChevronRightTwoToneIcon
             sx={{
@@ -249,14 +261,21 @@ function Block9() {
             />
           </ListItemAvatar>
           <ListItemText
-            primaryTypographyProps={{
-              variant: 'h5'
-            }}
             primary={t('Server Status')}
+            slotProps={{
+              primary: {
+                variant: 'h5'
+              }
+            }}
           />
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <LabelWrapper
-              component="span"
+              as="span"
               sx={{
                 background: `${theme.colors.error.main}`,
                 color: `${theme.palette.getContrastText(
@@ -290,10 +309,12 @@ function Block9() {
             />
           </ListItemAvatar>
           <ListItemText
-            primaryTypographyProps={{
-              variant: 'h5'
-            }}
             primary={t('Reports Management')}
+            slotProps={{
+              primary: {
+                variant: 'h5'
+              }
+            }}
           />
           <ChevronRightTwoToneIcon
             sx={{
@@ -317,10 +338,12 @@ function Block9() {
             />
           </ListItemAvatar>
           <ListItemText
-            primaryTypographyProps={{
-              variant: 'h5'
-            }}
             primary={t('Real Estate')}
+            slotProps={{
+              primary: {
+                variant: 'h5'
+              }
+            }}
           />
           <ChevronRightTwoToneIcon
             sx={{

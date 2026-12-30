@@ -22,46 +22,90 @@ function DashboardMonitoringContent() {
       </PageTitleWrapper>
 
       <Grid
-        sx={{ px: 4 }}
         container
         direction="row"
-        justifyContent="center"
-        alignItems="stretch"
         spacing={3}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch',
+          px: 4
+        }}
       >
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <ResourcesAlarm />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <HealthStatus />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <DatacenterClusters />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <VirtualServers />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <ActiveServers />
         </Grid>
-        <Grid item xs={12} sm={6} md={5}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            md: 5
+          }}
+        >
           <DataCenters />
         </Grid>
-        <Grid item xs={12} sm={6} md={3}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            md: 3
+          }}
+        >
           <CpuUsage />
         </Grid>
-        <Grid item xs={12} sm={12} md={4}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 12,
+            md: 4
+          }}
+        >
           <Grid
             container
             direction="row"
-            justifyContent="center"
-            alignItems="stretch"
             spacing={3}
+            sx={{
+              justifyContent: 'center',
+              alignItems: 'stretch'
+            }}
           >
-            <Grid item xs={12} sm={6} md={12}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 12
+              }}
+            >
               <StorageUsage />
             </Grid>
-            <Grid item xs={12} sm={6} md={12}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 12
+              }}
+            >
               <MemoryUsage />
             </Grid>
           </Grid>

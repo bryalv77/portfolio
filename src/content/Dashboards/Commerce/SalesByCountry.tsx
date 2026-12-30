@@ -37,7 +37,13 @@ function SalesByCountry() {
             flexDirection: 'column'
           }}
         >
-          <Box display="flex" alignItems="center" width="100%">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              width: '100%'
+            }}
+          >
             <ListItemAvatar
               sx={{
                 minWidth: '36px',
@@ -49,14 +55,21 @@ function SalesByCountry() {
             </ListItemAvatar>
             <ListItemText
               primary="USA"
-              primaryTypographyProps={{
-                variant: 'h5',
-                color: 'textPrimary',
-                noWrap: true
+              slotProps={{
+                primary: {
+                  variant: 'h5',
+                  color: 'textPrimary',
+                  noWrap: true
+                }
               }}
             />
 
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Box
                 sx={{
                   mr: 3
@@ -90,9 +103,9 @@ function SalesByCountry() {
             </Box>
           </Box>
           <Box
-            display="block"
-            width="100%"
             sx={{
+              display: 'block',
+              width: '100%',
               mt: 2
             }}
           >
@@ -111,7 +124,13 @@ function SalesByCountry() {
             flexDirection: 'column'
           }}
         >
-          <Box display="flex" alignItems="center" width="100%">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              width: '100%'
+            }}
+          >
             <ListItemAvatar
               sx={{
                 minWidth: '36px',
@@ -123,14 +142,21 @@ function SalesByCountry() {
             </ListItemAvatar>
             <ListItemText
               primary="Spain"
-              primaryTypographyProps={{
-                variant: 'h5',
-                color: 'textPrimary',
-                noWrap: true
+              slotProps={{
+                primary: {
+                  variant: 'h5',
+                  color: 'textPrimary',
+                  noWrap: true
+                }
               }}
             />
 
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Box
                 sx={{
                   mr: 3
@@ -164,9 +190,9 @@ function SalesByCountry() {
             </Box>
           </Box>
           <Box
-            display="block"
-            width="100%"
             sx={{
+              display: 'block',
+              width: '100%',
               mt: 2
             }}
           >
@@ -185,7 +211,13 @@ function SalesByCountry() {
             flexDirection: 'column'
           }}
         >
-          <Box display="flex" alignItems="center" width="100%">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              width: '100%'
+            }}
+          >
             <ListItemAvatar
               sx={{
                 minWidth: '36px',
@@ -197,14 +229,21 @@ function SalesByCountry() {
             </ListItemAvatar>
             <ListItemText
               primary="Germany"
-              primaryTypographyProps={{
-                variant: 'h5',
-                color: 'textPrimary',
-                noWrap: true
+              slotProps={{
+                primary: {
+                  variant: 'h5',
+                  color: 'textPrimary',
+                  noWrap: true
+                }
               }}
             />
 
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Box
                 sx={{
                   mr: 3
@@ -238,9 +277,9 @@ function SalesByCountry() {
             </Box>
           </Box>
           <Box
-            display="block"
-            width="100%"
             sx={{
+              display: 'block',
+              width: '100%',
               mt: 2
             }}
           >

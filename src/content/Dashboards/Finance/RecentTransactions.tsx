@@ -70,14 +70,21 @@ function RecentTransactions() {
           </ListItemAvatar>
           <ListItemText
             primary={t('Money added from') + ' Apple Pay'}
-            primaryTypographyProps={{
-              variant: 'body1',
-              color: 'textPrimary',
-              noWrap: true
+            slotProps={{
+              primary: {
+                variant: 'body1',
+                color: 'textPrimary',
+                noWrap: true
+              }
             }}
           />
           <Box>
-            <Typography variant="body2" fontWeight="bold">
+            <Typography
+              variant="body2"
+              sx={{
+                fontWeight: 'bold'
+              }}
+            >
               <Text color="success">USD 450.00</Text>
             </Typography>
           </Box>
@@ -95,17 +102,30 @@ function RecentTransactions() {
           </ListItemAvatar>
           <ListItemText
             primary="HBO Europe"
-            primaryTypographyProps={{
-              variant: 'body1',
-              color: 'textPrimary',
-              noWrap: true
+            slotProps={{
+              primary: {
+                variant: 'body1',
+                color: 'textPrimary',
+                noWrap: true
+              }
             }}
           />
           <Box>
-            <Typography variant="body2" textAlign="right" fontWeight="bold">
+            <Typography
+              variant="body2"
+              sx={{
+                textAlign: 'right',
+                fontWeight: 'bold'
+              }}
+            >
               <Text color="error">-$4.85</Text>
             </Typography>
-            <Typography variant="body2" fontWeight="bold">
+            <Typography
+              variant="body2"
+              sx={{
+                fontWeight: 'bold'
+              }}
+            >
               <Text color="secondary">-€3.99</Text>
             </Typography>
           </Box>
@@ -123,14 +143,21 @@ function RecentTransactions() {
           </ListItemAvatar>
           <ListItemText
             primary={t('Refund from') + ' Google Inc.'}
-            primaryTypographyProps={{
-              variant: 'body1',
-              color: 'textPrimary',
-              noWrap: true
+            slotProps={{
+              primary: {
+                variant: 'body1',
+                color: 'textPrimary',
+                noWrap: true
+              }
             }}
           />
           <Box>
-            <Typography variant="body2" fontWeight="bold">
+            <Typography
+              variant="body2"
+              sx={{
+                fontWeight: 'bold'
+              }}
+            >
               <Text color="success">+$51.94</Text>
             </Typography>
           </Box>
@@ -160,14 +187,21 @@ function RecentTransactions() {
           </ListItemAvatar>
           <ListItemText
             primary={t('Money added from') + ' Apple Pay'}
-            primaryTypographyProps={{
-              variant: 'body1',
-              color: 'textPrimary',
-              noWrap: true
+            slotProps={{
+              primary: {
+                variant: 'body1',
+                color: 'textPrimary',
+                noWrap: true
+              }
             }}
           />
           <Box>
-            <Typography variant="body2" fontWeight="bold">
+            <Typography
+              variant="body2"
+              sx={{
+                fontWeight: 'bold'
+              }}
+            >
               <Text color="success">USD 450.00</Text>
             </Typography>
           </Box>
@@ -185,17 +219,30 @@ function RecentTransactions() {
           </ListItemAvatar>
           <ListItemText
             primary="HBO Europe"
-            primaryTypographyProps={{
-              variant: 'body1',
-              color: 'textPrimary',
-              noWrap: true
+            slotProps={{
+              primary: {
+                variant: 'body1',
+                color: 'textPrimary',
+                noWrap: true
+              }
             }}
           />
           <Box>
-            <Typography variant="body2" textAlign="right" fontWeight="bold">
+            <Typography
+              variant="body2"
+              sx={{
+                textAlign: 'right',
+                fontWeight: 'bold'
+              }}
+            >
               <Text color="error">-$4.85</Text>
             </Typography>
-            <Typography variant="body2" fontWeight="bold">
+            <Typography
+              variant="body2"
+              sx={{
+                fontWeight: 'bold'
+              }}
+            >
               <Text color="secondary">-€3.99</Text>
             </Typography>
           </Box>
@@ -213,14 +260,21 @@ function RecentTransactions() {
           </ListItemAvatar>
           <ListItemText
             primary={t('Refund from') + ' Google Inc.'}
-            primaryTypographyProps={{
-              variant: 'body1',
-              color: 'textPrimary',
-              noWrap: true
+            slotProps={{
+              primary: {
+                variant: 'body1',
+                color: 'textPrimary',
+                noWrap: true
+              }
             }}
           />
           <Box>
-            <Typography variant="body2" fontWeight="bold">
+            <Typography
+              variant="body2"
+              sx={{
+                fontWeight: 'bold'
+              }}
+            >
               <Text color="success">+$51.94</Text>
             </Typography>
           </Box>
@@ -241,14 +295,21 @@ function RecentTransactions() {
           </ListItemAvatar>
           <ListItemText
             primary={t('Monthly Subscription for ') + ' Spotify'}
-            primaryTypographyProps={{
-              variant: 'body1',
-              color: 'textPrimary',
-              noWrap: true
+            slotProps={{
+              primary: {
+                variant: 'body1',
+                color: 'textPrimary',
+                noWrap: true
+              }
             }}
           />
           <Box>
-            <Typography variant="body2" fontWeight="bold">
+            <Typography
+              variant="body2"
+              sx={{
+                fontWeight: 'bold'
+              }}
+            >
               <Text color="error">-$9.99</Text>
             </Typography>
           </Box>

@@ -18,7 +18,6 @@ import clsx from 'clsx';
 
 import { useTranslation } from 'react-i18next';
 import AcUnitTwoToneIcon from '@mui/icons-material/AcUnitTwoTone';
-import { useSwitch, UseSwitchProps } from '@mui/core';
 import AirTwoToneIcon from '@mui/icons-material/AirTwoTone';
 import AvTimerTwoToneIcon from '@mui/icons-material/AvTimerTwoTone';
 import LoopTwoToneIcon from '@mui/icons-material/LoopTwoTone';
@@ -202,21 +201,26 @@ const SwitchTrack = styled('span')(
 `
 );
 
-function MUISwitch(props: UseSwitchProps) {
-  const { getInputProps, checked, disabled, focusVisible } = useSwitch(props);
-
-  const stateClasses = {
-    checked,
-    disabled,
-    focusVisible
-  };
+function MUISwitch({ defaultChecked }: { defaultChecked?: boolean }) {
+  const [checked, setChecked] = useState(!!defaultChecked);
+  const [focusVisible, setFocusVisible] = useState(false);
+  const stateClasses = { checked, focusVisible };
 
   return (
     <SwitchRoot className={clsx(stateClasses)}>
       <SwitchTrack>
         <SwitchThumb className={clsx(stateClasses)} />
       </SwitchTrack>
-      <SwitchInput {...getInputProps()} aria-label="Demo switch" />
+      <SwitchInput
+        type="checkbox"
+        checked={checked}
+        onChange={(event) => setChecked(event.target.checked)}
+        onFocus={(event) =>
+          setFocusVisible(event.target.matches(':focus-visible'))
+        }
+        onBlur={() => setFocusVisible(false)}
+        aria-label="Demo switch"
+      />
     </SwitchRoot>
   );
 }
@@ -240,27 +244,40 @@ function Thermostat() {
   return (
     <>
       <Grid container spacing={3}>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Card>
             <Box
-              display="flex"
-              justifyContent="space-between"
-              p={4}
-              mb={2}
-              alignItems="center"
+              sx={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                p: 4,
+                mb: 2,
+                alignItems: 'center'
+              }}
             >
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <AvatarPrimary>
                   <AcUnitTwoToneIcon />
                 </AvatarPrimary>
-                <Box pl={1}>
+                <Box
+                  sx={{
+                    pl: 1
+                  }}
+                >
                   <Typography gutterBottom variant="h4">
                     {t('Thermostat')}
                   </Typography>
                   <Typography
                     variant="h4"
-                    color="text.secondary"
-                    fontWeight="normal"
+                    sx={{
+                      color: 'text.secondary',
+                      fontWeight: 'normal'
+                    }}
                   >
                     {t('Set to auto-cooling')}
                   </Typography>
@@ -269,9 +286,11 @@ function Thermostat() {
               <MUISwitch defaultChecked />
             </Box>
             <GaugeWrapper
-              display="flex"
-              justifyContent="center"
-              flexDirection="column"
+              sx={{
+                display: 'flex',
+                justifyContent: 'center',
+                flexDirection: 'column'
+              }}
             >
               <Gauge
                 circleRatio={0.65}
@@ -289,12 +308,12 @@ function Thermostat() {
                   }}
                 >
                   <Typography
+                    variant="caption"
                     sx={{
+                      color: 'text.secondary',
                       fontSize: `${theme.typography.pxToRem(13)}`,
                       fontWeight: 'bold'
                     }}
-                    variant="caption"
-                    color="text.secondary"
                   >
                     Cooling
                   </Typography>
@@ -308,11 +327,11 @@ function Thermostat() {
                     24.5<sup>°</sup>
                   </Typography>
                   <Typography
+                    variant="caption"
                     sx={{
+                      color: 'text.secondary',
                       fontSize: `${theme.typography.pxToRem(13)}`
                     }}
-                    variant="caption"
-                    color="text.secondary"
                   >
                     under 5 minutes
                   </Typography>
@@ -328,15 +347,19 @@ function Thermostat() {
                 <BoxDegrees>
                   <Typography
                     variant="subtitle2"
-                    color="text.primary"
-                    fontWeight="bold"
+                    sx={{
+                      color: 'text.primary',
+                      fontWeight: 'bold'
+                    }}
                   >
                     14 <sup>°</sup>
                   </Typography>
                   <Typography
                     variant="subtitle2"
-                    color="text.primary"
-                    fontWeight="bold"
+                    sx={{
+                      color: 'text.primary',
+                      fontWeight: 'bold'
+                    }}
                   >
                     30 <sup>°</sup>
                   </Typography>
@@ -344,12 +367,14 @@ function Thermostat() {
               </BoxButtons>
             </GaugeWrapper>
             <Stack
-              mt={3}
               spacing={3}
-              alignItems="center"
               direction="row"
-              justifyContent="center"
               divider={<Divider orientation="vertical" flexItem />}
+              sx={{
+                mt: 3,
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
             >
               <AvatarWrapper>
                 <AirTwoToneIcon />
@@ -362,12 +387,8 @@ function Thermostat() {
               </AvatarWrapper>
             </Stack>
             <Stack
-              mt={1}
-              mb={4}
               spacing={3}
               direction="row"
-              alignItems="center"
-              justifyContent="center"
               divider={
                 <Divider
                   sx={{
@@ -377,6 +398,12 @@ function Thermostat() {
                   flexItem
                 />
               }
+              sx={{
+                mt: 1,
+                mb: 4,
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
             >
               <Box
                 sx={{
@@ -385,7 +412,13 @@ function Thermostat() {
                 }}
               >
                 <Typography variant="h5">Fan Speed</Typography>
-                <Typography variant="subtitle2" textAlign="center" noWrap>
+                <Typography
+                  variant="subtitle2"
+                  noWrap
+                  sx={{
+                    textAlign: 'center'
+                  }}
+                >
                   Off
                 </Typography>
               </Box>
@@ -396,7 +429,13 @@ function Thermostat() {
                 }}
               >
                 <Typography variant="h5">Timer</Typography>
-                <Typography variant="subtitle2" textAlign="center" noWrap>
+                <Typography
+                  variant="subtitle2"
+                  noWrap
+                  sx={{
+                    textAlign: 'center'
+                  }}
+                >
                   4 hours
                 </Typography>
               </Box>
@@ -407,27 +446,44 @@ function Thermostat() {
                 }}
               >
                 <Typography variant="h5">Auto mode</Typography>
-                <Typography variant="subtitle2" textAlign="center" noWrap>
+                <Typography
+                  variant="subtitle2"
+                  noWrap
+                  sx={{
+                    textAlign: 'center'
+                  }}
+                >
                   On
                 </Typography>
               </Box>
             </Stack>
           </Card>
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <Card>
             <CardActionAreaWrapper>
               <AvatarPrimary>
                 <TvTwoToneIcon />
               </AvatarPrimary>
-              <Box mt={3}>
+              <Box
+                sx={{
+                  mt: 3
+                }}
+              >
                 <Typography gutterBottom variant="h4">
                   {t('Philips 4K TV')}
                 </Typography>
                 <Typography
                   variant="h4"
-                  color="text.secondary"
-                  fontWeight="normal"
+                  sx={{
+                    color: 'text.secondary',
+                    fontWeight: 'normal'
+                  }}
                 >
                   {t('On')}
                 </Typography>
@@ -435,13 +491,20 @@ function Thermostat() {
             </CardActionAreaWrapper>
           </Card>
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <Card>
             <CardActionAreaWrapper>
               <Box
-                display="flex"
-                alignItems="flex-start"
-                justifyContent="space-between"
+                sx={{
+                  display: 'flex',
+                  alignItems: 'flex-start',
+                  justifyContent: 'space-between'
+                }}
               >
                 <AvatarSecondary>
                   <BlenderTwoToneIcon />
@@ -456,14 +519,20 @@ function Thermostat() {
                   </IconButton>
                 </Tooltip>
               </Box>
-              <Box mt={3}>
+              <Box
+                sx={{
+                  mt: 3
+                }}
+              >
                 <Typography gutterBottom variant="h4">
                   {t('Smart Blender')}
                 </Typography>
                 <Typography
                   variant="h4"
-                  color="text.secondary"
-                  fontWeight="normal"
+                  sx={{
+                    color: 'text.secondary',
+                    fontWeight: 'normal'
+                  }}
                 >
                   {t('Off')}
                 </Typography>

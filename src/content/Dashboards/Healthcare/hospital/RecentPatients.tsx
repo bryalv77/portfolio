@@ -82,7 +82,12 @@ function RecentPatients() {
           <TableBody>
             <TableRow hover>
               <TableCell>
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Avatar src="/static/images/avatars/1.jpg" />
                   <Box
                     sx={{
@@ -105,7 +110,12 @@ function RecentPatients() {
                 </Typography>
               </TableCell>
               <TableCell>
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Avatar>
                     <img alt="..." src="/static/images/avatars/5.jpg" />
                   </Avatar>
@@ -171,7 +181,12 @@ function RecentPatients() {
             </TableRow>
             <TableRow hover>
               <TableCell>
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Avatar>NL</Avatar>
                   <Box
                     sx={{
@@ -194,7 +209,12 @@ function RecentPatients() {
                 </Typography>
               </TableCell>
               <TableCell>
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Avatar>
                     <img alt="..." src="/static/images/avatars/4.jpg" />
                   </Avatar>
@@ -260,7 +280,12 @@ function RecentPatients() {
             </TableRow>
             <TableRow hover>
               <TableCell>
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Avatar>LT</Avatar>
                   <Box
                     sx={{
@@ -283,7 +308,12 @@ function RecentPatients() {
                 </Typography>
               </TableCell>
               <TableCell>
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Avatar>
                     <img alt="..." src="/static/images/avatars/3.jpg" />
                   </Avatar>

@@ -8,9 +8,9 @@ import {
 } from '@mui/material';
 import { useTranslation } from 'react-i18next';
 import dynamic from 'next/dynamic';
-import 'react-quill/dist/quill.snow.css';
+import 'react-quill-new/dist/quill.snow.css';
 
-const ReactQuill = dynamic(() => import('react-quill'), { ssr: false });
+const ReactQuill = dynamic(() => import('react-quill-new'), { ssr: false });
 
 const EditorWrapper = styled(Box)(
   ({ theme }) => `
@@ -68,7 +68,7 @@ function GeneralSection() {
       }}
     >
       <Grid container spacing={3}>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <TextField
             fullWidth
             name="title"
@@ -76,12 +76,12 @@ function GeneralSection() {
             variant="outlined"
           />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <EditorWrapper>
             <ReactQuill />
           </EditorWrapper>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Autocomplete
             multiple
             freeSolo

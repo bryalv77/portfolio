@@ -79,7 +79,11 @@ function PrescriptionRequests() {
                 }}
               >
                 <Grid container spacing={3}>
-                  <Grid item md={6}>
+                  <Grid
+                    size={{
+                      md: 6
+                    }}
+                  >
                     <FormControl fullWidth variant="outlined" size="small">
                       <InputLabel>{t('Type')}</InputLabel>
                       <Select
@@ -97,7 +101,11 @@ function PrescriptionRequests() {
                       </Select>
                     </FormControl>
                   </Grid>
-                  <Grid item md={6}>
+                  <Grid
+                    size={{
+                      md: 6
+                    }}
+                  >
                     <FormControl fullWidth variant="outlined" size="small">
                       <InputLabel>{t('Status')}</InputLabel>
                       <Select
@@ -121,10 +129,12 @@ function PrescriptionRequests() {
                   }}
                 />
                 <Box
-                  pb={1}
-                  display="flex"
-                  alignItems="center"
-                  justifyContent="center"
+                  sx={{
+                    pb: 1,
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center'
+                  }}
                 >
                   <Button
                     onClick={() => setOpenMenuPeriod(false)}
@@ -172,17 +182,6 @@ function PrescriptionRequests() {
                 </Text>
               </>
             }
-            primaryTypographyProps={{
-              sx: {
-                display: 'flex',
-                alignItems: 'center'
-              },
-              variant: 'body1',
-              fontWeight: 'bold',
-              color: 'textSecondary',
-              gutterBottom: true,
-              noWrap: true
-            }}
             secondary={
               <>
                 {t('Last Prescribed')}:{' '}
@@ -191,7 +190,21 @@ function PrescriptionRequests() {
                 </Text>
               </>
             }
-            secondaryTypographyProps={{ variant: 'body2', noWrap: true }}
+            slotProps={{
+              primary: {
+                sx: {
+                  display: 'flex',
+                  alignItems: 'center',
+                  fontWeight: 'bold'
+                },
+                variant: 'body1',
+                color: 'textSecondary',
+                gutterBottom: true,
+                noWrap: true
+              },
+
+              secondary: { variant: 'body2', noWrap: true }
+            }}
           />
           <Box
             sx={{
@@ -200,8 +213,12 @@ function PrescriptionRequests() {
             }}
           >
             <Grid container spacing={0}>
-              <Grid xs={6} item>
-                <Box pl={3}>
+              <Grid size={6}>
+                <Box
+                  sx={{
+                    pl: 3
+                  }}
+                >
                   <Tooltip
                     arrow
                     placement="top"
@@ -220,11 +237,14 @@ function PrescriptionRequests() {
                 sx={{
                   position: 'relative'
                 }}
-                xs={6}
-                item
+                size={6}
               >
                 <Divider absolute orientation="vertical" flexItem />
-                <Box pl={3}>
+                <Box
+                  sx={{
+                    pl: 3
+                  }}
+                >
                   <Tooltip
                     arrow
                     placement="top"
@@ -273,17 +293,6 @@ function PrescriptionRequests() {
                 </Text>
               </>
             }
-            primaryTypographyProps={{
-              sx: {
-                display: 'flex',
-                alignItems: 'center'
-              },
-              variant: 'body1',
-              fontWeight: 'bold',
-              color: 'textSecondary',
-              gutterBottom: true,
-              noWrap: true
-            }}
             secondary={
               <>
                 {t('Last Prescribed')}:{' '}
@@ -292,7 +301,21 @@ function PrescriptionRequests() {
                 </Text>
               </>
             }
-            secondaryTypographyProps={{ variant: 'body2', noWrap: true }}
+            slotProps={{
+              primary: {
+                sx: {
+                  display: 'flex',
+                  alignItems: 'center',
+                  fontWeight: 'bold'
+                },
+                variant: 'body1',
+                color: 'textSecondary',
+                gutterBottom: true,
+                noWrap: true
+              },
+
+              secondary: { variant: 'body2', noWrap: true }
+            }}
           />
           <Box
             sx={{
@@ -301,8 +324,12 @@ function PrescriptionRequests() {
             }}
           >
             <Grid container spacing={0}>
-              <Grid xs={6} item>
-                <Box pl={3}>
+              <Grid size={6}>
+                <Box
+                  sx={{
+                    pl: 3
+                  }}
+                >
                   <Tooltip
                     arrow
                     placement="top"
@@ -321,11 +348,14 @@ function PrescriptionRequests() {
                 sx={{
                   position: 'relative'
                 }}
-                xs={6}
-                item
+                size={6}
               >
                 <Divider absolute orientation="vertical" flexItem />
-                <Box pl={3}>
+                <Box
+                  sx={{
+                    pl: 3
+                  }}
+                >
                   <Tooltip
                     arrow
                     placement="top"
@@ -360,17 +390,6 @@ function PrescriptionRequests() {
                 <span>(Fentanyl)</span>
               </>
             }
-            primaryTypographyProps={{
-              sx: {
-                display: 'flex',
-                alignItems: 'center'
-              },
-              variant: 'body1',
-              fontWeight: 'bold',
-              color: 'textSecondary',
-              gutterBottom: true,
-              noWrap: true
-            }}
             secondary={
               <>
                 {t('Last Prescribed')}:{' '}
@@ -379,7 +398,21 @@ function PrescriptionRequests() {
                 </Text>
               </>
             }
-            secondaryTypographyProps={{ variant: 'body2', noWrap: true }}
+            slotProps={{
+              primary: {
+                sx: {
+                  display: 'flex',
+                  alignItems: 'center',
+                  fontWeight: 'bold'
+                },
+                variant: 'body1',
+                color: 'textSecondary',
+                gutterBottom: true,
+                noWrap: true
+              },
+
+              secondary: { variant: 'body2', noWrap: true }
+            }}
           />
           <Box
             sx={{
@@ -388,8 +421,12 @@ function PrescriptionRequests() {
             }}
           >
             <Grid container spacing={0}>
-              <Grid xs={6} item>
-                <Box pl={3}>
+              <Grid size={6}>
+                <Box
+                  sx={{
+                    pl: 3
+                  }}
+                >
                   <Tooltip
                     arrow
                     placement="top"
@@ -408,11 +445,14 @@ function PrescriptionRequests() {
                 sx={{
                   position: 'relative'
                 }}
-                xs={6}
-                item
+                size={6}
               >
                 <Divider absolute orientation="vertical" flexItem />
-                <Box pl={3}>
+                <Box
+                  sx={{
+                    pl: 3
+                  }}
+                >
                   <Tooltip
                     arrow
                     placement="top"

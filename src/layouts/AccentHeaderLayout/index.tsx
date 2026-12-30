@@ -37,7 +37,13 @@ const AccentHeaderLayout: FC<AccentHeaderLayoutProps> = ({ children }) => {
             width: '100%'
           }}
         >
-          <Box flexGrow={1}>{children}</Box>
+          <Box
+            sx={{
+              flexGrow: 1
+            }}
+          >
+            {children}
+          </Box>
         </Box>
       </Box>
       <ThemeSettings />

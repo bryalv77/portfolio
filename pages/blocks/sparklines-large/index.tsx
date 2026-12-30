@@ -28,43 +28,83 @@ function DataDisplaySparklinesLarge() {
         <PageHeader />
       </PageTitleWrapper>
       <Grid
-        sx={{
-          px: 4
-        }}
         container
         direction="row"
-        justifyContent="center"
-        alignItems="stretch"
         spacing={4}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch',
+          px: 4
+        }}
       >
-        <Grid item md={6} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            xs: 12
+          }}
+        >
           <Block1 />
         </Grid>
-        <Grid item md={6} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            xs: 12
+          }}
+        >
           <Block2 />
         </Grid>
-        <Grid item md={6} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            xs: 12
+          }}
+        >
           <Block3 />
         </Grid>
-        <Grid item md={6} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            xs: 12
+          }}
+        >
           <Block4 />
         </Grid>
-        <Grid item md={6} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            xs: 12
+          }}
+        >
           <Block5 />
         </Grid>
-        <Grid item md={6} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            xs: 12
+          }}
+        >
           <Block6 />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Block7 />
         </Grid>
-        <Grid item md={6} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            xs: 12
+          }}
+        >
           <Block8 />
         </Grid>
-        <Grid item md={6} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            xs: 12
+          }}
+        >
           <Block9 />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Block10 />
         </Grid>
       </Grid>

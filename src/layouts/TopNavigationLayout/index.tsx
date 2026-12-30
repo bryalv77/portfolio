@@ -96,7 +96,11 @@ const TopNavigationLayout: FC<TopNavigationLayoutProps> = ({ children }) => {
       <MainWrapper>
         <TopBar />
         <MainContent maxWidth="xl">
-          <Box mx={8}>
+          <Box
+            sx={{
+              mx: 8
+            }}
+          >
             <CardWrapper>{children}</CardWrapper>
           </Box>
           <Drawer

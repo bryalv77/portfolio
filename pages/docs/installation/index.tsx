@@ -74,35 +74,43 @@ pnpm install`;
   return (
     <>
       <Head>
-        <title>Installation - Tokyo White NextJS Typescript Admin Dashboard</title>
+        <title>
+          Installation - Tokyo White NextJS Typescript Admin Dashboard
+        </title>
       </Head>
       <Container maxWidth={false}>
         <Grid container spacing={4}>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <PageHeader heading="Installation" subheading="" />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Typography variant="h2" sx={{ mb: 2 }}>
               Setup
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Follow the instructions below in order to install the project
               dependencies and start a new browser instance.
             </Typography>
             <List>
               <ListItem sx={{ my: 2 }}>
                 <ListItemText
-                  primaryTypographyProps={{ variant: 'h4', gutterBottom: true }}
-                  secondaryTypographyProps={{ variant: 'subtitle2' }}
                   primary="Install Node.js"
                   secondary="Before proceeding you will need to have Node.js installed on your system. Download and install the latest stable version from https://nodejs.org/"
+                  slotProps={{
+                    primary: { variant: 'h4', gutterBottom: true },
+                    secondary: { variant: 'subtitle2' }
+                  }}
                 />
               </ListItem>
               <Divider component="li" />
               <ListItem sx={{ my: 2 }}>
                 <ListItemText
-                  primaryTypographyProps={{ variant: 'h4', gutterBottom: true }}
-                  secondaryTypographyProps={{ variant: 'subtitle2' }}
                   primary="Install NPM"
                   secondary={
                     <>
@@ -117,13 +125,15 @@ pnpm install`;
                       </Prism>
                     </>
                   }
+                  slotProps={{
+                    primary: { variant: 'h4', gutterBottom: true },
+                    secondary: { variant: 'subtitle2' }
+                  }}
                 />
               </ListItem>
               <Divider component="li" />
               <ListItem sx={{ my: 2 }}>
                 <ListItemText
-                  primaryTypographyProps={{ variant: 'h4', gutterBottom: true }}
-                  secondaryTypographyProps={{ variant: 'subtitle2' }}
                   primary="Install Project Dependencies"
                   secondary={
                     <>
@@ -135,6 +145,10 @@ pnpm install`;
                       </Prism>
                     </>
                   }
+                  slotProps={{
+                    primary: { variant: 'h4', gutterBottom: true },
+                    secondary: { variant: 'subtitle2' }
+                  }}
                 />
               </ListItem>
             </List>
@@ -142,12 +156,24 @@ pnpm install`;
             <Typography variant="h2" sx={{ mb: 2 }}>
               Development Server
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               After finishing with the dependencies install process, you can
               start a local development server and view the project in your
               browser.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Inside the project folder run the following command. It takes a
               few minutes to complete the initial development build.
             </Typography>
@@ -155,7 +181,13 @@ pnpm install`;
               {devRunBuild}
             </Prism>
             <br />
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               When finished, a browser window will be opened at
               http://localhost:3000 and the terminal will show a message similar
               to the one below:
@@ -167,7 +199,13 @@ pnpm install`;
             <Typography variant="h2" sx={{ mb: 2 }}>
               Production Build
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               When ready to launch in production your new project, run the
               following command in a command line opened in the project folder:
             </Typography>
@@ -175,7 +213,13 @@ pnpm install`;
               {prodRunBuild}
             </Prism>
             <br />
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               This will create a production-ready build of your project. If the
               build completed successfully, you will see in your terminal window
               a message similar to the one below:
@@ -187,7 +231,13 @@ pnpm install`;
             <Typography variant="h2" sx={{ mb: 2 }}>
               Production Server
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               After the build is completed successfully you can run the
               following command to start a starts a Next.js production server
               and test it out before deployment.
@@ -195,7 +245,13 @@ pnpm install`;
             <Prism wrapLines language="javascript" style={a11yDark}>
               {prodRunServer}
             </Prism>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               After creating a production server you should see a message
               similar to the one below:
             </Typography>

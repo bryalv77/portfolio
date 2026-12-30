@@ -96,17 +96,19 @@ function Block5() {
   return (
     <Card>
       <Box
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
-        py={2}
-        px={3}
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          py: 2,
+          px: 3
+        }}
       >
         <Box>
           <Typography
             variant="caption"
-            fontWeight="bold"
             sx={{
+              fontWeight: 'bold',
               fontSize: `${theme.typography.pxToRem(12)}`
             }}
           >
@@ -194,7 +196,12 @@ function Block5() {
                       display: { xs: 'none', md: 'inline-block' }
                     }}
                   >
-                    <Box ml={3} textAlign="right">
+                    <Box
+                      sx={{
+                        ml: 3,
+                        textAlign: 'right'
+                      }}
+                    >
                       <Typography variant="h4">{item.info_value}</Typography>
                       <Typography variant="subtitle2">
                         {item.info_title}
@@ -209,8 +216,8 @@ function Block5() {
         </Scrollbar>
       </Box>
       <Box
-        p={3}
         sx={{
+          p: 3,
           textAlign: 'center'
         }}
       >

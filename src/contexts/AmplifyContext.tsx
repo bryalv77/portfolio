@@ -1,6 +1,17 @@
 import { FC, ReactNode, createContext, useEffect, useReducer } from 'react';
 import PropTypes from 'prop-types';
-import Amplify, { Auth } from 'aws-amplify';
+import { Amplify } from 'aws-amplify';
+import {
+  confirmResetPassword,
+  confirmSignUp,
+  fetchUserAttributes,
+  getCurrentUser,
+  resendSignUpCode,
+  resetPassword,
+  signIn,
+  signOut,
+  signUp
+} from 'aws-amplify/auth';
 import { amplifyConfig } from 'config';
 import { User } from 'src/models/user';
 
@@ -135,6 +146,26 @@ export const AuthContext = createContext<AuthContextValue>({
   passwordReset: () => Promise.resolve()
 });
 
+const loadUser = async (): Promise<User> => {
+  const { userId, username } = await getCurrentUser();
+  const attributes: Record<string, string> = await fetchUserAttributes();
+
+  return {
+    id: userId,
+    jobtitle: 'Lead Developer',
+    avatar: attributes.picture,
+    email: attributes.email,
+    name: attributes.name,
+    role: attributes['custom:role'],
+    location: attributes['custom:location'],
+    username,
+    posts: attributes['custom:posts'],
+    coverImg: attributes['custom:coverImg'],
+    followers: attributes['custom:followers'],
+    description: attributes['custom:description']
+  } as User;
+};
+
 export const AuthProvider: FC<AuthProviderProps> = (props) => {
   const { children } = props;
   const [state, dispatch] = useReducer(reducer, initialAuthState);
@@ -142,27 +173,11 @@ export const AuthProvider: FC<AuthProviderProps> = (props) => {
   useEffect(() => {
     const initialize = async (): Promise<void> => {
       try {
-        const user = await Auth.currentAuthenticatedUser();
+        const user = await loadUser();
 
         dispatch({
           type: 'INITIALIZE',
-          payload: {
-            isAuthenticated: true,
-            user: {
-              id: user.sub,
-              jobtitle: 'Lead Developer',
-              avatar: user.picture,
-              email: user.email,
-              name: user.name,
-              role: user.role,
-              location: user.location,
-              username: user.username,
-              posts: user.posts,
-              coverImg: user.coverImg,
-              followers: user.followers,
-              description: user.description
-            }
-          }
+          payload: { isAuthenticated: true, user }
         });
       } catch (error) {
         dispatch({
@@ -179,46 +194,34 @@ export const AuthProvider: FC<AuthProviderProps> = (props) => {
   }, []);
 
   const login = async (email: string, password: string): Promise<void> => {
-    const user = await Auth.signIn(email, password);
+    const { isSignedIn, nextStep } = await signIn({
+      username: email,
+      password
+    });
 
-    if (user.challengeName) {
-      console.error(`Can't login, "${user.challengeName}" failed.`);
+    if (!isSignedIn) {
+      console.error(`Can't login, "${nextStep.signInStep}" failed.`);
       return;
     }
 
     dispatch({
       type: 'LOGIN',
-      payload: {
-        user: {
-          id: user.sub,
-          jobtitle: 'Lead Developer',
-          avatar: user.picture,
-          email: user.email,
-          name: user.name,
-          role: user.role,
-          location: user.location,
-          username: user.username,
-          posts: user.posts,
-          coverImg: user.coverImg,
-          followers: user.followers,
-          description: user.description
-        }
-      }
+      payload: { user: await loadUser() }
     });
   };
 
   const logout = async (): Promise<void> => {
-    await Auth.signOut();
+    await signOut();
     dispatch({
       type: 'LOGOUT'
     });
   };
 
   const register = async (email: string, password: string): Promise<void> => {
-    await Auth.signUp({
+    await signUp({
       username: email,
       password,
-      attributes: { email }
+      options: { userAttributes: { email } }
     });
     dispatch({
       type: 'REGISTER'
@@ -226,21 +229,21 @@ export const AuthProvider: FC<AuthProviderProps> = (props) => {
   };
 
   const verifyCode = async (username: string, code: string): Promise<void> => {
-    await Auth.confirmSignUp(username, code);
+    await confirmSignUp({ username, confirmationCode: code });
     dispatch({
       type: 'VERIFY_CODE'
     });
   };
 
   const resendCode = async (username: string): Promise<void> => {
-    await Auth.resendSignUp(username);
+    await resendSignUpCode({ username });
     dispatch({
       type: 'RESEND_CODE'
     });
   };
 
   const passwordRecovery = async (username: string): Promise<void> => {
-    await Auth.forgotPassword(username);
+    await resetPassword({ username });
     dispatch({
       type: 'PASSWORD_RECOVERY'
     });
@@ -251,7 +254,11 @@ export const AuthProvider: FC<AuthProviderProps> = (props) => {
     code: string,
     newPassword: string
   ): Promise<void> => {
-    await Auth.forgotPasswordSubmit(username, code, newPassword);
+    await confirmResetPassword({
+      username,
+      confirmationCode: code,
+      newPassword
+    });
     dispatch({
       type: 'PASSWORD_RESET'
     });

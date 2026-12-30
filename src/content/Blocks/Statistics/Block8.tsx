@@ -93,7 +93,13 @@ function Block5() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <CardWrapper>
           <CardActionAreaWrapper
             sx={{
@@ -119,10 +125,9 @@ function Block5() {
               />
               <Typography
                 variant="h3"
-                fontWeight="bold"
                 sx={{
+                  fontWeight: 'bold',
                   fontSize: `${theme.typography.pxToRem(14)}`,
-                  textTransform: 'uppercase'
                 }}
               >
                 {t('Completed tasks')}
@@ -132,7 +137,13 @@ function Block5() {
           </CardActionAreaWrapper>
         </CardWrapper>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <CardWrapper>
           <CardActionAreaWrapper
             sx={{
@@ -158,10 +169,9 @@ function Block5() {
               />
               <Typography
                 variant="h3"
-                fontWeight="bold"
                 sx={{
+                  fontWeight: 'bold',
                   fontSize: `${theme.typography.pxToRem(14)}`,
-                  textTransform: 'uppercase'
                 }}
               >
                 {t('Requests sent')}
@@ -171,7 +181,13 @@ function Block5() {
           </CardActionAreaWrapper>
         </CardWrapper>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             p: 3,
@@ -194,17 +210,22 @@ function Block5() {
           />
           <Typography
             variant="h3"
-            fontWeight="bold"
             sx={{
+              fontWeight: 'bold',
               fontSize: `${theme.typography.pxToRem(14)}`,
-              textTransform: 'uppercase'
             }}
           >
             {t('Bugfixes')}
           </Typography>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             p: 3,
@@ -227,10 +248,9 @@ function Block5() {
           />
           <Typography
             variant="h3"
-            fontWeight="bold"
             sx={{
+              fontWeight: 'bold',
               fontSize: `${theme.typography.pxToRem(14)}`,
-              textTransform: 'uppercase'
             }}
           >
             {t('Tickets')}

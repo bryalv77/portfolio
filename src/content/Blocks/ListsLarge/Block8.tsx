@@ -27,7 +27,6 @@ const LabelWrapper = styled(Box)(
     color: ${theme.palette.getContrastText(theme.colors.secondary.main)};
     font-size: ${theme.typography.pxToRem(11)};
     font-weight: bold;
-    text-transform: uppercase;
     border-radius: ${theme.general.borderRadius};
     padding: ${theme.spacing(0.5, 1.5, 0.3)};
   `
@@ -99,19 +98,19 @@ function Block8() {
   return (
     <Card>
       <Box
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          p: 2,
           background: `${theme.colors.alpha.black[5]}`
         }}
-        p={2}
       >
         <Box>
           <Typography
             variant="caption"
-            fontWeight="bold"
             sx={{
+              fontWeight: 'bold',
               fontSize: `${theme.typography.pxToRem(12)}`
             }}
           >
@@ -119,7 +118,7 @@ function Block8() {
           </Typography>
           <Typography variant="h4">{t('Users Analytics')}</Typography>
         </Box>
-        <LabelWrapper color="secondary">{t('Pending')}</LabelWrapper>
+        <LabelWrapper sx={{ color: 'secondary' }}>{t('Pending')}</LabelWrapper>
       </Box>
       <List disablePadding>
         {items.map((item) => (
@@ -157,7 +156,12 @@ function Block8() {
                 }}
                 disableTypography
                 primary={
-                  <Typography color="text.primary" variant="h5">
+                  <Typography
+                    variant="h5"
+                    sx={{
+                      color: 'text.primary'
+                    }}
+                  >
                     {item.name}
                   </Typography>
                 }
@@ -172,12 +176,19 @@ function Block8() {
                   </>
                 }
               />
-              <Box pl={0.5} display="flex" flexGrow={1} alignItems="center">
+              <Box
+                sx={{
+                  pl: 0.5,
+                  display: 'flex',
+                  flexGrow: 1,
+                  alignItems: 'center'
+                }}
+              >
                 <Box
-                  display="flex"
-                  alignItems="center"
-                  flex={1}
                   sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    flex: 1,
                     width: '100%',
                     pr: 3
                   }}
@@ -191,12 +202,12 @@ function Block8() {
                     value={item.value}
                   />
                   <Typography
+                    variant="body1"
                     sx={{
+                      fontWeight: 'bold',
+                      textAlign: 'right',
                       pl: 1
                     }}
-                    fontWeight="bold"
-                    variant="body1"
-                    textAlign="right"
                   >
                     +{item.value}%
                   </Typography>

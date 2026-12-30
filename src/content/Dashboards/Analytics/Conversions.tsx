@@ -66,16 +66,19 @@ function Conversions() {
           <ListItem>
             <ListItemText
               primary={t('Sales Today')}
-              primaryTypographyProps={{
-                variant: 'subtitle2',
-                gutterBottom: true,
-                noWrap: true
-              }}
               secondary={data.sales}
-              secondaryTypographyProps={{
-                variant: 'h3',
-                color: 'textPrimary',
-                noWrap: true
+              slotProps={{
+                primary: {
+                  variant: 'subtitle2',
+                  gutterBottom: true,
+                  noWrap: true
+                },
+
+                secondary: {
+                  variant: 'h3',
+                  color: 'textPrimary',
+                  noWrap: true
+                }
               }}
             />
             <AvatarWrapperError>
@@ -90,15 +93,18 @@ function Conversions() {
           <ListItem>
             <ListItemText
               primary={t('Customers per month')}
-              primaryTypographyProps={{
-                variant: 'subtitle2',
-                gutterBottom: true,
-                noWrap: true
-              }}
               secondary={data.customers}
-              secondaryTypographyProps={{
-                variant: 'h3',
-                color: 'textPrimary'
+              slotProps={{
+                primary: {
+                  variant: 'subtitle2',
+                  gutterBottom: true,
+                  noWrap: true
+                },
+
+                secondary: {
+                  variant: 'h3',
+                  color: 'textPrimary'
+                }
               }}
             />
             <AvatarWrapperWarning>
@@ -113,15 +119,18 @@ function Conversions() {
           <ListItem>
             <ListItemText
               primary={t('Earnings Report')}
-              primaryTypographyProps={{
-                variant: 'subtitle2',
-                gutterBottom: true,
-                noWrap: true
-              }}
               secondary={data.earnings}
-              secondaryTypographyProps={{
-                variant: 'h3',
-                color: 'textPrimary'
+              slotProps={{
+                primary: {
+                  variant: 'subtitle2',
+                  gutterBottom: true,
+                  noWrap: true
+                },
+
+                secondary: {
+                  variant: 'h3',
+                  color: 'textPrimary'
+                }
               }}
             />
             <AvatarWrapperSuccess>

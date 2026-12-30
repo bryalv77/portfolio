@@ -197,12 +197,17 @@ function Block4() {
           />
         </Box>
         <Grid container spacing={4}>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Typography
               component="div"
-              color="text.primary"
               variant="h4"
               sx={{
+                color: 'text.primary',
                 pb: 1
               }}
             >
@@ -210,12 +215,12 @@ function Block4() {
             </Typography>
             <LinearProgressPrimary variant="determinate" value={35.76} />
             <Box
-              display="flex"
               sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
                 mt: 0.5
               }}
-              alignItems="center"
-              justifyContent="space-between"
             >
               <Typography component="div" variant="subtitle1">
                 0
@@ -225,12 +230,17 @@ function Block4() {
               </Typography>
             </Box>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Typography
               component="div"
-              color="text.primary"
               variant="h4"
               sx={{
+                color: 'text.primary',
                 pb: 1
               }}
             >
@@ -238,12 +248,12 @@ function Block4() {
             </Typography>
             <LinearProgressSuccess variant="determinate" value={83.12} />
             <Box
-              display="flex"
               sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
                 mt: 0.5
               }}
-              alignItems="center"
-              justifyContent="space-between"
             >
               <Typography component="div" variant="subtitle1">
                 0
@@ -253,12 +263,17 @@ function Block4() {
               </Typography>
             </Box>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Typography
               component="div"
-              color="text.primary"
               variant="h4"
               sx={{
+                color: 'text.primary',
                 pb: 1
               }}
             >
@@ -266,12 +281,12 @@ function Block4() {
             </Typography>
             <LinearProgressWarning variant="determinate" value={17.98} />
             <Box
-              display="flex"
               sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
                 mt: 0.5
               }}
-              alignItems="center"
-              justifyContent="space-between"
             >
               <Typography component="div" variant="subtitle1">
                 0
@@ -281,12 +296,17 @@ function Block4() {
               </Typography>
             </Box>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Typography
               component="div"
-              color="text.primary"
               variant="h4"
               sx={{
+                color: 'text.primary',
                 pb: 1
               }}
             >
@@ -294,12 +314,12 @@ function Block4() {
             </Typography>
             <LinearProgressError variant="determinate" value={65.34} />
             <Box
-              display="flex"
               sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
                 mt: 0.5
               }}
-              alignItems="center"
-              justifyContent="space-between"
             >
               <Typography component="div" variant="subtitle1">
                 0

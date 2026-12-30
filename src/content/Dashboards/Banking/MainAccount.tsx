@@ -98,8 +98,13 @@ function MainAccount() {
         >
           <BankLogoImg alt={data.name} src={data.logo} />
         </Box>
-        <Grid container alignItems="flex-start">
-          <Grid item>
+        <Grid
+          container
+          sx={{
+            alignItems: 'flex-start'
+          }}
+        >
+          <Grid>
             <Avatar
               sx={{
                 mr: 2,
@@ -111,17 +116,17 @@ function MainAccount() {
               src={data.logo}
             />
           </Grid>
-          <Grid item>
+          <Grid>
             <Typography variant="h4" component="div">
               {data.name}
             </Typography>
             <Typography
               variant="h3"
               sx={{
+                color: 'text.secondary',
                 mt: 1,
                 fontWeight: 'normal'
               }}
-              color="text.secondary"
             >
               {data.account}
             </Typography>
@@ -130,10 +135,21 @@ function MainAccount() {
                 mt: 2
               }}
             >
-              <Typography variant="body1" color="text.secondary" gutterBottom>
+              <Typography
+                variant="body1"
+                gutterBottom
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 ACC: <b>{data.acc}</b>
               </Typography>
-              <Typography variant="body1" color="text.secondary">
+              <Typography
+                variant="body1"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 BSB: <b>{data.bsb}</b>
               </Typography>
             </Box>

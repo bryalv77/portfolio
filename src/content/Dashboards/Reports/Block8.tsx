@@ -107,15 +107,6 @@ function Block8() {
       show: false
     },
     fill: {
-      gradient: {
-        shade: 'light',
-        type: 'vertical',
-        shadeIntensity: 0.3,
-        inverseColors: false,
-        opacityFrom: 0.8,
-        opacityTo: 0,
-        stops: [0, 100]
-      }
     },
     labels: [
       'Monday',
@@ -166,7 +157,11 @@ function Block8() {
           <MoreVertTwoToneIcon />
         </IconButton>
       </CardActions>
-      <Box p={3}>
+      <Box
+        sx={{
+          p: 3
+        }}
+      >
         <Typography
           variant="h3"
           sx={{
@@ -205,14 +200,17 @@ function Block8() {
                   </ListItemAvatar>
                   <ListItemText
                     primary={<Text color="black">{item.username}</Text>}
-                    primaryTypographyProps={{
-                      variant: 'h5',
-                      noWrap: true
-                    }}
                     secondary={item.jobtitle}
-                    secondaryTypographyProps={{
-                      variant: 'subtitle2',
-                      noWrap: true
+                    slotProps={{
+                      primary: {
+                        variant: 'h5',
+                        noWrap: true
+                      },
+
+                      secondary: {
+                        variant: 'subtitle2',
+                        noWrap: true
+                      }
                     }}
                   />
                   <Button
@@ -238,8 +236,8 @@ function Block8() {
       </Box>
       <Divider />
       <Box
-        p={3}
         sx={{
+          p: 3,
           textAlign: 'center'
         }}
       >

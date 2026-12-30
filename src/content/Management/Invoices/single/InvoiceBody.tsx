@@ -92,19 +92,31 @@ const InvoiceBody: FC<InvoiceBodyProps> = ({ invoice }) => {
         }}
       >
         <Box
-          display="flex"
-          alignItems="flex-start"
-          justifyContent="space-between"
+          sx={{
+            display: 'flex',
+            alignItems: 'flex-start',
+            justifyContent: 'space-between'
+          }}
         >
           <Box>
             <Typography variant="h1" gutterBottom>
               {t('Invoice')}
             </Typography>
-            <Typography variant="h3" color="text.secondary">
+            <Typography
+              variant="h3"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               #{invoice.number}
             </Typography>
           </Box>
-          <Box display="flex" flexDirection="column">
+          <Box
+            sx={{
+              display: 'flex',
+              flexDirection: 'column'
+            }}
+          >
             <LogoWrapper>
               <Logo />
             </LogoWrapper>
@@ -116,13 +128,29 @@ const InvoiceBody: FC<InvoiceBodyProps> = ({ invoice }) => {
             >
               {user.name}
             </Typography>
-            <Typography variant="h5" fontWeight="normal">
+            <Typography
+              variant="h5"
+              sx={{
+                fontWeight: 'normal'
+              }}
+            >
               83 Laurel Lane
             </Typography>
-            <Typography variant="h5" gutterBottom fontWeight="normal">
+            <Typography
+              variant="h5"
+              gutterBottom
+              sx={{
+                fontWeight: 'normal'
+              }}
+            >
               Fort Walton Beach, FL 32547
             </Typography>
-            <Typography variant="h5" fontWeight="normal">
+            <Typography
+              variant="h5"
+              sx={{
+                fontWeight: 'normal'
+              }}
+            >
               New York, USA
             </Typography>
           </Box>
@@ -133,7 +161,12 @@ const InvoiceBody: FC<InvoiceBodyProps> = ({ invoice }) => {
           }}
         />
         <Grid container spacing={3}>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Typography variant="subtitle2" gutterBottom>
               {t('Invoice for')}:
             </Typography>
@@ -145,23 +178,46 @@ const InvoiceBody: FC<InvoiceBodyProps> = ({ invoice }) => {
             >
               {invoice.clientName}
             </Typography>
-            <Typography variant="h5" fontWeight="normal">
+            <Typography
+              variant="h5"
+              sx={{
+                fontWeight: 'normal'
+              }}
+            >
               519 Bay Meadows Ave.
             </Typography>
-            <Typography variant="h5" gutterBottom fontWeight="normal">
+            <Typography
+              variant="h5"
+              gutterBottom
+              sx={{
+                fontWeight: 'normal'
+              }}
+            >
               Scotch Plains, NJ 07076
             </Typography>
-            <Typography variant="h5" fontWeight="normal">
+            <Typography
+              variant="h5"
+              sx={{
+                fontWeight: 'normal'
+              }}
+            >
               New York, USA
             </Typography>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Grid
               container
               spacing={4}
-              justifyContent={{ xs: 'flex-start', sm: 'flex-end' }}
+              sx={{
+                justifyContent: { xs: 'flex-start', sm: 'flex-end' }
+              }}
             >
-              <Grid item>
+              <Grid>
                 <Typography variant="subtitle2" gutterBottom>
                   {t('Issued on')}:
                 </Typography>
@@ -174,7 +230,7 @@ const InvoiceBody: FC<InvoiceBodyProps> = ({ invoice }) => {
                   {format(invoice.issuedDate, 'dd MMMM yyyy')}
                 </Typography>
               </Grid>
-              <Grid item>
+              <Grid>
                 <Typography variant="subtitle2" gutterBottom>
                   {t('Due on')}:
                 </Typography>
@@ -188,8 +244,14 @@ const InvoiceBody: FC<InvoiceBodyProps> = ({ invoice }) => {
                 </Typography>
               </Grid>
             </Grid>
-            <BoxWrapper textAlign="right" mt={1} p={3}>
-              <Typography component="span" variant="h4" fontWeight="normal">
+            <BoxWrapper sx={{ textAlign: 'right', mt: 1, p: 3 }}>
+              <Typography
+                component="span"
+                variant="h4"
+                sx={{
+                  fontWeight: 'normal'
+                }}
+              >
                 {t('Balance due')}:{' '}
               </Typography>
               <Typography component="span" variant="h4">
@@ -233,12 +295,19 @@ const InvoiceBody: FC<InvoiceBodyProps> = ({ invoice }) => {
                     <Typography
                       gutterBottom
                       variant="caption"
-                      color="text.secondary"
-                      fontWeight="bold"
+                      sx={{
+                        color: 'text.secondary',
+                        fontWeight: 'bold'
+                      }}
                     >
                       {t('Total')}:
                     </Typography>
-                    <Typography variant="h3" fontWeight="bold">
+                    <Typography
+                      variant="h3"
+                      sx={{
+                        fontWeight: 'bold'
+                      }}
+                    >
                       {numeral(9458).format(`$0,0.00`)}
                     </Typography>
                   </TableCell>
@@ -259,10 +328,12 @@ const InvoiceBody: FC<InvoiceBodyProps> = ({ invoice }) => {
           title="This functionality will be added in a future release!"
         >
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="center"
-            mt={4}
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              mt: 4
+            }}
           >
             <Button
               disabled

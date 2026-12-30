@@ -101,7 +101,7 @@ export const AuthProvider: FC<AuthProviderProps> = (props) => {
     const initialize = async (): Promise<void> => {
       try {
         auth0Client = new Auth0Client({
-          redirect_uri: window.location.origin,
+          authorizationParams: { redirect_uri: window.location.origin },
           ...auth0Config
         });
 

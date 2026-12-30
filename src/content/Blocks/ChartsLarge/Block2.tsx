@@ -39,7 +39,7 @@ function Block2() {
       hover: {
         sizeOffset: 2
       },
-      shape: 'circle',
+      shape: 'square',
       size: 7,
       strokeWidth: 2,
       strokeOpacity: 1,
@@ -47,7 +47,7 @@ function Block2() {
       colors: theme.colors.success.main
     },
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     theme: {
@@ -117,21 +117,22 @@ function Block2() {
     <Card>
       <CardHeader
         sx={{ p: 3 }}
-        titleTypographyProps={{
-          component: 'h5',
-          variant: 'h6',
-          fontWeight: 'bold',
-          sx: {
-            textTransform: 'uppercase',
-            textAlign: 'center'
-          }
-        }}
         action={
           <IconButton size="small" color="secondary">
             <MoreVertTwoToneIcon />
           </IconButton>
         }
         title={t('Total Revenue')}
+        slotProps={{
+          title: {
+            component: 'h5',
+            variant: 'h6',
+            fontWeight: 'bold',
+            sx: {
+              textAlign: 'center'
+            }
+          }
+        }}
       />
 
       <CardContent
@@ -146,26 +147,26 @@ function Block2() {
           height={257}
         />
         <Stack
+          direction="row"
+          spacing={1}
           sx={{
+            justifyContent: 'center',
+            alignItems: 'center',
             px: 4
           }}
-          direction="row"
-          justifyContent="center"
-          alignItems="center"
-          spacing={1}
         >
           <Box
-            py={3}
             sx={{
+              py: 3,
               width: '100%'
             }}
           >
             <Typography
               component="h6"
               variant="caption"
-              fontWeight="bold"
-              textAlign="center"
               sx={{
+                fontWeight: 'bold',
+                textAlign: 'center',
                 color: `${theme.colors.alpha.black[100]}`,
                 pb: 1
               }}
@@ -175,17 +176,17 @@ function Block2() {
             <DividerInfo />
           </Box>
           <Box
-            py={3}
             sx={{
+              py: 3,
               width: '100%'
             }}
           >
             <Typography
               component="h6"
               variant="caption"
-              fontWeight="bold"
-              textAlign="center"
               sx={{
+                fontWeight: 'bold',
+                textAlign: 'center',
                 color: `${theme.colors.alpha.black[100]}`,
                 pb: 1
               }}
@@ -198,20 +199,22 @@ function Block2() {
         <Typography
           component="h6"
           variant="subtitle2"
-          fontWeight="bold"
-          textAlign="center"
+          sx={{
+            fontWeight: 'bold',
+            textAlign: 'center'
+          }}
         >
           {format(subHours(new Date(), 5), 'MMMM dd yyyy')}
         </Typography>
         <Stack
+          direction="row"
+          spacing={1}
           sx={{
+            justifyContent: 'center',
+            alignItems: 'center',
             mt: 2,
             px: 4
           }}
-          direction="row"
-          justifyContent="center"
-          alignItems="center"
-          spacing={1}
         >
           <Box
             sx={{
@@ -221,8 +224,8 @@ function Block2() {
             <Typography
               component="h6"
               variant="h2"
-              textAlign="center"
               sx={{
+                textAlign: 'center',
                 color: `${theme.colors.info.main}`,
                 pb: 1
               }}
@@ -238,8 +241,8 @@ function Block2() {
             <Typography
               component="h6"
               variant="h2"
-              textAlign="center"
               sx={{
+                textAlign: 'center',
                 color: `${theme.colors.success.main}`,
                 pb: 1
               }}
@@ -256,20 +259,22 @@ function Block2() {
         <Typography
           component="h6"
           variant="subtitle2"
-          fontWeight="bold"
-          textAlign="center"
+          sx={{
+            fontWeight: 'bold',
+            textAlign: 'center'
+          }}
         >
           {format(subDays(new Date(), 2), 'MMMM dd yyyy')}
         </Typography>
         <Stack
+          direction="row"
+          spacing={1}
           sx={{
+            justifyContent: 'center',
+            alignItems: 'center',
             mt: 1,
             px: 4
           }}
-          direction="row"
-          justifyContent="center"
-          alignItems="center"
-          spacing={1}
         >
           <Box
             sx={{
@@ -279,8 +284,8 @@ function Block2() {
             <Typography
               component="h6"
               variant="h2"
-              textAlign="center"
               sx={{
+                textAlign: 'center',
                 color: `${theme.colors.info.main}`,
                 pb: 1
               }}
@@ -296,8 +301,8 @@ function Block2() {
             <Typography
               component="h6"
               variant="h2"
-              textAlign="center"
               sx={{
+                textAlign: 'center',
                 color: `${theme.colors.success.main}`,
                 pb: 1
               }}

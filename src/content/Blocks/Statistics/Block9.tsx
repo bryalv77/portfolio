@@ -64,9 +64,19 @@ function Block5() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6} xl={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          xl: 3
+        }}
+      >
         <Card>
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Typography variant="h4">{t('Positive Reviews')}</Typography>
             <ListItem
               disableGutters
@@ -83,11 +93,13 @@ function Block5() {
               </ListItemAvatar>
               <ListItemText
                 primary="98.54%"
-                primaryTypographyProps={{
-                  variant: 'h1',
-                  sx: {
-                    fontSize: `${theme.typography.pxToRem(35)}`,
-                    ml: 2
+                slotProps={{
+                  primary: {
+                    variant: 'h1',
+                    sx: {
+                      fontSize: `${theme.typography.pxToRem(35)}`,
+                      ml: 2
+                    }
                   }
                 }}
               />
@@ -103,7 +115,7 @@ function Block5() {
               <ListItemText
                 primary={
                   <>
-                    <Link fontWeight="bold" href="#">
+                    <Link sx={{ fontWeight: 'bold' }} href="#">
                       {t('See reviews')}
                     </Link>
                     <Box
@@ -116,15 +128,27 @@ function Block5() {
                     </Box>
                   </>
                 }
-                primaryTypographyProps={{ variant: 'subtitle2' }}
+                slotProps={{
+                  primary: { variant: 'subtitle2' }
+                }}
               />
             </ListItem>
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} xl={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          xl: 3
+        }}
+      >
         <Card>
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Typography variant="h4">{t('Bounce Rate')}</Typography>
             <ListItem
               disableGutters
@@ -141,11 +165,13 @@ function Block5() {
               </ListItemAvatar>
               <ListItemText
                 primary="32.87%"
-                primaryTypographyProps={{
-                  variant: 'h1',
-                  sx: {
-                    fontSize: `${theme.typography.pxToRem(30)}`,
-                    ml: 2
+                slotProps={{
+                  primary: {
+                    variant: 'h1',
+                    sx: {
+                      fontSize: `${theme.typography.pxToRem(30)}`,
+                      ml: 2
+                    }
                   }
                 }}
               />
@@ -161,7 +187,7 @@ function Block5() {
               <ListItemText
                 primary={
                   <>
-                    <Link fontWeight="bold" href="#">
+                    <Link sx={{ fontWeight: 'bold' }} href="#">
                       {t('See visits')}
                     </Link>
                     <Box
@@ -174,15 +200,27 @@ function Block5() {
                     </Box>
                   </>
                 }
-                primaryTypographyProps={{ variant: 'subtitle2' }}
+                slotProps={{
+                  primary: { variant: 'subtitle2' }
+                }}
               />
             </ListItem>
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} xl={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          xl: 3
+        }}
+      >
         <Card>
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Typography variant="h4">{t('Active Referrals')}</Typography>
             <ListItem
               disableGutters
@@ -199,11 +237,13 @@ function Block5() {
               </ListItemAvatar>
               <ListItemText
                 primary="194"
-                primaryTypographyProps={{
-                  variant: 'h1',
-                  sx: {
-                    fontSize: `${theme.typography.pxToRem(30)}`,
-                    ml: 2
+                slotProps={{
+                  primary: {
+                    variant: 'h1',
+                    sx: {
+                      fontSize: `${theme.typography.pxToRem(30)}`,
+                      ml: 2
+                    }
                   }
                 }}
               />
@@ -219,7 +259,7 @@ function Block5() {
               <ListItemText
                 primary={
                   <>
-                    <Link fontWeight="bold" href="#">
+                    <Link sx={{ fontWeight: 'bold' }} href="#">
                       {t('See referring')}
                     </Link>
                     <Box
@@ -232,15 +272,27 @@ function Block5() {
                     </Box>
                   </>
                 }
-                primaryTypographyProps={{ variant: 'subtitle2' }}
+                slotProps={{
+                  primary: { variant: 'subtitle2' }
+                }}
               />
             </ListItem>
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} xl={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          xl: 3
+        }}
+      >
         <Card>
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Typography variant="h4">{t('Opened Invites')}</Typography>
             <ListItem
               disableGutters
@@ -257,11 +309,13 @@ function Block5() {
               </ListItemAvatar>
               <ListItemText
                 primary="29.93%"
-                primaryTypographyProps={{
-                  variant: 'h1',
-                  sx: {
-                    fontSize: `${theme.typography.pxToRem(30)}`,
-                    ml: 2
+                slotProps={{
+                  primary: {
+                    variant: 'h1',
+                    sx: {
+                      fontSize: `${theme.typography.pxToRem(30)}`,
+                      ml: 2
+                    }
                   }
                 }}
               />
@@ -277,7 +331,7 @@ function Block5() {
               <ListItemText
                 primary={
                   <>
-                    <Link fontWeight="bold" href="#">
+                    <Link sx={{ fontWeight: 'bold' }} href="#">
                       {t('See clients')}
                     </Link>
                     <Box
@@ -290,7 +344,9 @@ function Block5() {
                     </Box>
                   </>
                 }
-                primaryTypographyProps={{ variant: 'subtitle2' }}
+                slotProps={{
+                  primary: { variant: 'subtitle2' }
+                }}
               />
             </ListItem>
           </Box>

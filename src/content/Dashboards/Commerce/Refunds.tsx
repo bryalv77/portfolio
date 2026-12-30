@@ -37,11 +37,6 @@ function Refunds() {
         sx={{
           pb: 0
         }}
-        titleTypographyProps={{
-          variant: 'subtitle2',
-          fontWeight: 'bold',
-          color: 'textSecondary'
-        }}
         action={
           <Tooltip
             placement="top"
@@ -54,6 +49,13 @@ function Refunds() {
           </Tooltip>
         }
         title={t('Refunds')}
+        slotProps={{
+          title: {
+            variant: 'subtitle2',
+            fontWeight: 'bold',
+            color: 'textSecondary'
+          }
+        }}
       />
       <CardContent
         sx={{

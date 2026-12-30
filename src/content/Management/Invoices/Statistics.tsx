@@ -37,7 +37,12 @@ function Statistics() {
 
   return (
     <Grid container spacing={3}>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -48,21 +53,29 @@ function Statistics() {
           }}
         >
           <Box
-            display="flex"
-            flex={1}
-            alignItems="center"
-            justifyContent="center"
+            sx={{
+              display: 'flex',
+              flex: 1,
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
           >
             <Typography variant="h2">
               {numeral(data.totalReceived).format(`${data.currency}0,0.00`)}
             </Typography>
           </Box>
-          <Box px={3}>
+          <Box
+            sx={{
+              px: 3
+            }}
+          >
             <Typography
               variant="caption"
-              fontWeight="bold"
-              color="text.primary"
               gutterBottom
+              sx={{
+                fontWeight: 'bold',
+                color: 'text.primary'
+              }}
             >
               {t('Total Received')}
             </Typography>
@@ -72,7 +85,13 @@ function Statistics() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             height: '100%',
@@ -86,9 +105,9 @@ function Statistics() {
           <Box>
             <Typography
               variant="body2"
-              color="text.secondary"
               gutterBottom
               sx={{
+                color: 'text.secondary',
                 display: 'flex',
                 alignItems: 'center',
                 mr: 2
@@ -103,7 +122,13 @@ function Statistics() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             height: '100%',
@@ -117,9 +142,9 @@ function Statistics() {
           <Box>
             <Typography
               variant="body2"
-              color="text.secondary"
               gutterBottom
               sx={{
+                color: 'text.secondary',
                 display: 'flex',
                 alignItems: 'center',
                 mr: 2

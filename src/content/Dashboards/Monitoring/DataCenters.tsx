@@ -136,11 +136,18 @@ function DataCenters() {
           </TooltipWrapper>
         </Marker>
       </ComposableMap>
-      <Box display="flex" alignItems="center" justifyContent="center" my={2}>
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          my: 2
+        }}
+      >
         <Typography
           variant="subtitle1"
-          color="text.primary"
           sx={{
+            color: 'text.primary',
             mx: 1,
             display: 'flex',
             alignItems: 'center'
@@ -151,8 +158,8 @@ function DataCenters() {
         </Typography>
         <Typography
           variant="subtitle1"
-          color="text.primary"
           sx={{
+            color: 'text.primary',
             mx: 1,
             display: 'flex',
             alignItems: 'center'

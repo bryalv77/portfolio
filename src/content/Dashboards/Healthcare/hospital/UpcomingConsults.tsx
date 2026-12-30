@@ -46,14 +46,24 @@ function UpcomingConsults() {
         }
       />
       <Divider />
-      <Box py={0.5} px={2}>
+      <Box
+        sx={{
+          py: 0.5,
+          px: 2
+        }}
+      >
         <Timeline>
           <TimelineItem>
             <TimelineSeparator>
               <TimelineDot variant="outlined" color="primary" />
               <TimelineConnector />
             </TimelineSeparator>
-            <TimelineContent display="flex" alignItems="center">
+            <TimelineContent
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarLabelSecondary
                 sx={{
                   mr: 3
@@ -70,11 +80,22 @@ function UpcomingConsults() {
                 <Typography variant="h5" noWrap>
                   09:30 AM
                 </Typography>
-                <Typography variant="body2" color="text.secondary" noWrap>
+                <Typography
+                  variant="body2"
+                  noWrap
+                  sx={{
+                    color: 'text.secondary'
+                  }}
+                >
                   {t('room')} 11
                 </Typography>
               </Box>
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Avatar
                   src="/static/images/avatars/2.jpg"
                   sx={{
@@ -85,7 +106,13 @@ function UpcomingConsults() {
                   <Typography variant="h5" noWrap>
                     Makenna Arcand
                   </Typography>
-                  <Typography variant="body2" color="text.secondary" noWrap>
+                  <Typography
+                    variant="body2"
+                    noWrap
+                    sx={{
+                      color: 'text.secondary'
+                    }}
+                  >
                     {t('Doctor (Pediatrician)')}
                   </Typography>
                 </Box>
@@ -97,7 +124,12 @@ function UpcomingConsults() {
               <TimelineDot variant="outlined" color="primary" />
               <TimelineConnector />
             </TimelineSeparator>
-            <TimelineContent display="flex" alignItems="center">
+            <TimelineContent
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarLabelSecondary
                 sx={{
                   mr: 3
@@ -114,11 +146,22 @@ function UpcomingConsults() {
                 <Typography variant="h5" noWrap>
                   10:00 AM
                 </Typography>
-                <Typography variant="body2" color="text.secondary" noWrap>
+                <Typography
+                  variant="body2"
+                  noWrap
+                  sx={{
+                    color: 'text.secondary'
+                  }}
+                >
                   {t('room')} 15
                 </Typography>
               </Box>
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Avatar
                   src="/static/images/avatars/1.jpg"
                   sx={{
@@ -129,7 +172,13 @@ function UpcomingConsults() {
                   <Typography variant="h5" noWrap>
                     Kaiya Westervelt
                   </Typography>
-                  <Typography variant="body2" color="text.secondary" noWrap>
+                  <Typography
+                    variant="body2"
+                    noWrap
+                    sx={{
+                      color: 'text.secondary'
+                    }}
+                  >
                     {t('Doctor (Orthopedics)')}
                   </Typography>
                 </Box>
@@ -141,7 +190,12 @@ function UpcomingConsults() {
               <TimelineDot variant="outlined" color="primary" />
               <TimelineConnector />
             </TimelineSeparator>
-            <TimelineContent display="flex" alignItems="center">
+            <TimelineContent
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarLabelSecondary
                 sx={{
                   mr: 3
@@ -158,11 +212,22 @@ function UpcomingConsults() {
                 <Typography variant="h5" noWrap>
                   11:30 AM
                 </Typography>
-                <Typography variant="body2" color="text.secondary" noWrap>
+                <Typography
+                  variant="body2"
+                  noWrap
+                  sx={{
+                    color: 'text.secondary'
+                  }}
+                >
                   {t('room')} 9
                 </Typography>
               </Box>
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Avatar
                   src="/static/images/avatars/4.jpg"
                   sx={{
@@ -173,7 +238,13 @@ function UpcomingConsults() {
                   <Typography variant="h5" noWrap>
                     Jakob Torff
                   </Typography>
-                  <Typography variant="body2" color="text.secondary" noWrap>
+                  <Typography
+                    variant="body2"
+                    noWrap
+                    sx={{
+                      color: 'text.secondary'
+                    }}
+                  >
                     {t('Doctor (Cardiology)')}
                   </Typography>
                 </Box>
@@ -185,7 +256,12 @@ function UpcomingConsults() {
               <TimelineDot variant="outlined" color="primary" />
               <TimelineConnector />
             </TimelineSeparator>
-            <TimelineContent display="flex" alignItems="center">
+            <TimelineContent
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarLabelSecondary
                 sx={{
                   mr: 3
@@ -202,11 +278,22 @@ function UpcomingConsults() {
                 <Typography variant="h5" noWrap>
                   10:30 AM
                 </Typography>
-                <Typography variant="body2" color="text.secondary" noWrap>
+                <Typography
+                  variant="body2"
+                  noWrap
+                  sx={{
+                    color: 'text.secondary'
+                  }}
+                >
                   {t('room')} 8
                 </Typography>
               </Box>
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Avatar
                   sx={{
                     mr: 1,
@@ -220,7 +307,13 @@ function UpcomingConsults() {
                   <Typography variant="h5" noWrap>
                     Hanna Baptista
                   </Typography>
-                  <Typography variant="body2" color="text.secondary" noWrap>
+                  <Typography
+                    variant="body2"
+                    noWrap
+                    sx={{
+                      color: 'text.secondary'
+                    }}
+                  >
                     {t('Doctor (Cardiology)')}
                   </Typography>
                 </Box>

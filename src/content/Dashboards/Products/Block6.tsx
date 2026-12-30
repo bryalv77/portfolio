@@ -1,3 +1,4 @@
+import TextField from '@mui/material/TextField';
 import { useState, ChangeEvent, MouseEvent } from 'react';
 
 import {
@@ -8,7 +9,6 @@ import {
   InputAdornment,
   alpha,
   Avatar,
-  TextField,
   Tooltip,
   IconButton,
   TablePagination,
@@ -92,7 +92,6 @@ const LabelSuccess = styled(Box)(
     display: inline-block;
     background: ${theme.colors.success.lighter};
     color: ${theme.colors.success.main};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(11)};
     font-weight: bold;
     padding: ${theme.spacing(1, 2)};
@@ -105,7 +104,6 @@ const LabelError = styled(Box)(
     display: inline-block;
     background: ${theme.colors.error.lighter};
     color: ${theme.colors.error.main};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(11)};
     font-weight: bold;
     padding: ${theme.spacing(1, 2)};
@@ -118,7 +116,6 @@ const LabelWarning = styled(Box)(
     display: inline-block;
     background: ${theme.colors.warning.lighter};
     color: ${theme.colors.warning.main};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(11)};
     font-weight: bold;
     padding: ${theme.spacing(1, 2)};
@@ -189,25 +186,32 @@ function Block6() {
   return (
     <Card variant="outlined">
       <Box
-        p={3}
         sx={{
+          p: 3,
           background: `${theme.colors.alpha.black[5]}`
         }}
       >
         <SearchInputWrapper
-          InputProps={{
-            startAdornment: (
-              <InputAdornment position="start">
-                <SearchTwoToneIcon />
-              </InputAdornment>
-            )
+          slotProps={{
+            input: {
+              startAdornment: (
+                <InputAdornment position="start">
+                  <SearchTwoToneIcon />
+                </InputAdornment>
+              )
+            }
           }}
           placeholder={t('Search orders...')}
           fullWidth
         />
       </Box>
       <Divider />
-      <Box px={3} pb={3}>
+      <Box
+        sx={{
+          px: 3,
+          pb: 3
+        }}
+      >
         <TableContainer>
           <TableWrapper>
             <TableHeadWrapper>
@@ -228,7 +232,12 @@ function Block6() {
                   </Box>
                 </TableCell>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       sx={{
                         fontSize: `${theme.typography.pxToRem(15)}`,
@@ -240,7 +249,11 @@ function Block6() {
                     >
                       SW
                     </Avatar>
-                    <Box pl={1}>
+                    <Box
+                      sx={{
+                        pl: 1
+                      }}
+                    >
                       <Link
                         href="#"
                         color="text.primary"
@@ -262,7 +275,12 @@ function Block6() {
                   </Box>
                 </TableCell>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       variant="square"
                       sx={{
@@ -271,7 +289,11 @@ function Block6() {
                       }}
                       src="/static/images/placeholders/products/1.png"
                     />
-                    <Box pl={1}>
+                    <Box
+                      sx={{
+                        pl: 1
+                      }}
+                    >
                       <Link
                         href="#"
                         color="text.primary"
@@ -300,12 +322,12 @@ function Block6() {
                 <TableCell align="center">
                   <div>
                     <Typography
-                      sx={{
-                        pr: 0.5
-                      }}
                       component="span"
                       variant="h4"
-                      color="text.primary"
+                      sx={{
+                        color: 'text.primary',
+                        pr: 0.5
+                      }}
                     >
                       $68,492
                     </Typography>
@@ -366,7 +388,12 @@ function Block6() {
                   </Box>
                 </TableCell>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       sx={{
                         fontSize: `${theme.typography.pxToRem(15)}`,
@@ -378,7 +405,11 @@ function Block6() {
                     >
                       BC
                     </Avatar>
-                    <Box pl={1}>
+                    <Box
+                      sx={{
+                        pl: 1
+                      }}
+                    >
                       <Link
                         href="#"
                         color="text.primary"
@@ -400,7 +431,12 @@ function Block6() {
                   </Box>
                 </TableCell>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       variant="square"
                       sx={{
@@ -409,7 +445,11 @@ function Block6() {
                       }}
                       src="/static/images/placeholders/products/2.png"
                     />
-                    <Box pl={1}>
+                    <Box
+                      sx={{
+                        pl: 1
+                      }}
+                    >
                       <Link
                         href="#"
                         color="text.primary"
@@ -438,12 +478,12 @@ function Block6() {
                 <TableCell align="center">
                   <div>
                     <Typography
-                      sx={{
-                        pr: 0.5
-                      }}
                       component="span"
                       variant="h4"
-                      color="text.primary"
+                      sx={{
+                        color: 'text.primary',
+                        pr: 0.5
+                      }}
                     >
                       $3,457
                     </Typography>
@@ -499,7 +539,12 @@ function Block6() {
                   </Box>
                 </TableCell>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       sx={{
                         fontSize: `${theme.typography.pxToRem(15)}`,
@@ -511,7 +556,11 @@ function Block6() {
                     >
                       AW
                     </Avatar>
-                    <Box pl={1}>
+                    <Box
+                      sx={{
+                        pl: 1
+                      }}
+                    >
                       <Link
                         href="#"
                         color="text.primary"
@@ -533,7 +582,12 @@ function Block6() {
                   </Box>
                 </TableCell>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       variant="square"
                       sx={{
@@ -542,7 +596,11 @@ function Block6() {
                       }}
                       src="/static/images/placeholders/products/3.png"
                     />
-                    <Box pl={1}>
+                    <Box
+                      sx={{
+                        pl: 1
+                      }}
+                    >
                       <Link
                         href="#"
                         color="text.primary"
@@ -571,12 +629,12 @@ function Block6() {
                 <TableCell align="center">
                   <div>
                     <Typography
-                      sx={{
-                        pr: 0.5
-                      }}
                       component="span"
                       variant="h4"
-                      color="text.primary"
+                      sx={{
+                        color: 'text.primary',
+                        pr: 0.5
+                      }}
                     >
                       $7,584
                     </Typography>
@@ -628,7 +686,13 @@ function Block6() {
             </TableBody>
           </TableWrapper>
         </TableContainer>
-        <Box pt={1} display="flex" justifyContent="flex-end">
+        <Box
+          sx={{
+            pt: 1,
+            display: 'flex',
+            justifyContent: 'flex-end'
+          }}
+        >
           <TablePagination
             component="div"
             count={100}

@@ -42,7 +42,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
-    text-transform: uppercase;
     border-radius: ${theme.general.borderRadiusSm};
     padding: ${theme.spacing(0.5, 1)};
   `
@@ -64,10 +63,12 @@ function Block8() {
   return (
     <Card>
       <Box
-        p={2.5}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          p: 2.5,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography gutterBottom variant="h4">
@@ -127,10 +128,10 @@ function Block8() {
                 >
                   <TimelineOppositeContent
                     sx={{
+                      color: 'text.secondary',
                       width: '85px',
                       flex: 'none'
                     }}
-                    color="text.secondary"
                   >
                     12 Feb
                   </TimelineOppositeContent>
@@ -155,7 +156,7 @@ function Block8() {
                     }}
                   >
                     <LabelWrapper
-                      component="span"
+                      as="span"
                       sx={{
                         background: `${theme.colors.success.main}`,
                         color: `${theme.palette.getContrastText(
@@ -166,11 +167,11 @@ function Block8() {
                       {t('Sell / Market')}
                     </LabelWrapper>
                     <Typography
+                      variant="body2"
                       sx={{
+                        color: 'text.primary',
                         pt: 1
                       }}
-                      variant="body2"
-                      color="text.primary"
                     >
                       You sold <b>10 ETH</b> for <b>48,500 USD</b>.
                     </Typography>
@@ -183,10 +184,10 @@ function Block8() {
                 >
                   <TimelineOppositeContent
                     sx={{
+                      color: 'text.secondary',
                       width: '85px',
                       flex: 'none'
                     }}
-                    color="text.secondary"
                   >
                     11 Feb
                   </TimelineOppositeContent>
@@ -213,10 +214,21 @@ function Block8() {
                     <Typography variant="h5" gutterBottom>
                       Invite code sent
                     </Typography>
-                    <Typography variant="body2" color="text.secondary">
+                    <Typography
+                      variant="body2"
+                      sx={{
+                        color: 'text.secondary'
+                      }}
+                    >
                       Your friends joined the platform.
                     </Typography>
-                    <Box display="flex" mt={1} alignItems="flex-start">
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        mt: 1,
+                        alignItems: 'flex-start'
+                      }}
+                    >
                       <AvatarGroup max={4}>
                         <Tooltip arrow title="Remy Sharp">
                           <Avatar
@@ -277,10 +289,10 @@ function Block8() {
                 >
                   <TimelineOppositeContent
                     sx={{
+                      color: 'text.secondary',
                       width: '85px',
                       flex: 'none'
                     }}
-                    color="text.secondary"
                   >
                     9 Feb
                   </TimelineOppositeContent>
@@ -307,11 +319,22 @@ function Block8() {
                     <Typography variant="h4" gutterBottom>
                       Uploaded documents
                     </Typography>
-                    <Typography variant="body2" color="text.secondary">
+                    <Typography
+                      variant="body2"
+                      sx={{
+                        color: 'text.secondary'
+                      }}
+                    >
                       You uploaded the following documents onto the crypto
                       platform:
                     </Typography>
-                    <Box display="flex" mt={2} alignItems="flex-start">
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        mt: 2,
+                        alignItems: 'flex-start'
+                      }}
+                    >
                       <Card
                         sx={{
                           mr: 2
@@ -350,10 +373,10 @@ function Block8() {
                 >
                   <TimelineOppositeContent
                     sx={{
+                      color: 'text.secondary',
                       width: '85px',
                       flex: 'none'
                     }}
-                    color="text.secondary"
                   >
                     9 Feb
                   </TimelineOppositeContent>
@@ -380,10 +403,21 @@ function Block8() {
                     <Typography variant="h4" gutterBottom>
                       Profile verification
                     </Typography>
-                    <Typography variant="body2" color="text.secondary">
+                    <Typography
+                      variant="body2"
+                      sx={{
+                        color: 'text.secondary'
+                      }}
+                    >
                       You partially submitted the required documents.
                     </Typography>
-                    <Box display="flex" mt={1} alignItems="flex-start">
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        mt: 1,
+                        alignItems: 'flex-start'
+                      }}
+                    >
                       <Button size="small" variant="contained" color="warning">
                         {t('Submit remaining docs')}
                       </Button>
@@ -397,10 +431,10 @@ function Block8() {
                 >
                   <TimelineOppositeContent
                     sx={{
+                      color: 'text.secondary',
                       width: '85px',
                       flex: 'none'
                     }}
-                    color="text.secondary"
                   >
                     6 Feb
                   </TimelineOppositeContent>
@@ -427,7 +461,12 @@ function Block8() {
                     <Typography variant="h4" gutterBottom>
                       Joined CryptoIO Platform
                     </Typography>
-                    <Typography variant="body2" color="text.secondary">
+                    <Typography
+                      variant="body2"
+                      sx={{
+                        color: 'text.secondary'
+                      }}
+                    >
                       Welcome to the platform. Enjoy your stay here!
                     </Typography>
                   </TimelineContent>
@@ -437,14 +476,13 @@ function Block8() {
           </Box>
           <Divider />
           <Box
-            p={2}
             sx={{
+              p: 2,
               textAlign: 'center'
             }}
           >
             <Button
               sx={{
-                textTransform: 'uppercase',
                 fontSize: `${theme.typography.pxToRem(12)}`
               }}
               variant="contained"
@@ -508,7 +546,12 @@ function Block8() {
                     }}
                   >
                     <Typography variant="h4">0.234894 BTC</Typography>
-                    <Typography fontWeight="bold" variant="subtitle2">
+                    <Typography
+                      variant="subtitle2"
+                      sx={{
+                        fontWeight: 'bold'
+                      }}
+                    >
                       $438 USD
                     </Typography>
                   </Box>
@@ -558,7 +601,12 @@ function Block8() {
                     }}
                   >
                     <Typography variant="h4">1.398456 ETH</Typography>
-                    <Typography fontWeight="bold" variant="subtitle2">
+                    <Typography
+                      variant="subtitle2"
+                      sx={{
+                        fontWeight: 'bold'
+                      }}
+                    >
                       $5,495 USD
                     </Typography>
                   </Box>
@@ -659,7 +707,12 @@ function Block8() {
                     <Typography variant="h4">
                       <Text color="success">+5.473 XRP</Text>
                     </Typography>
-                    <Typography fontWeight="bold" variant="subtitle2">
+                    <Typography
+                      variant="subtitle2"
+                      sx={{
+                        fontWeight: 'bold'
+                      }}
+                    >
                       $1,564 USD
                     </Typography>
                   </Box>
@@ -667,9 +720,9 @@ function Block8() {
                 <Divider />
               </List>
               <Box
-                px={2}
-                py={3}
                 sx={{
+                  px: 2,
+                  py: 3,
                   textAlign: 'center'
                 }}
               >
@@ -681,14 +734,13 @@ function Block8() {
           </Box>
           <Divider />
           <Box
-            p={2}
             sx={{
+              p: 2,
               textAlign: 'center'
             }}
           >
             <Button
               sx={{
-                textTransform: 'uppercase',
                 fontSize: `${theme.typography.pxToRem(12)}`
               }}
               variant="contained"
@@ -701,11 +753,11 @@ function Block8() {
       )}
       {!tabs && (
         <Box
-          p={3}
-          display="flex"
-          alignItems="center"
-          justifyContent="center"
           sx={{
+            p: 3,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
             height: 422,
             textAlign: 'center'
           }}
@@ -714,12 +766,12 @@ function Block8() {
             <Typography
               align="center"
               variant="h2"
-              fontWeight="normal"
-              color="text.secondary"
+              gutterBottom
               sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary',
                 mt: 3
               }}
-              gutterBottom
             >
               {t('Select one of the tabs to continue')}
             </Typography>

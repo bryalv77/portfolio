@@ -55,10 +55,14 @@ function Sidebar() {
         }}
       >
         <Scrollbar>
-          <Box mt={3}>
+          <Box
+            sx={{
+              mt: 3
+            }}
+          >
             <Box
-              mx={2}
               sx={{
+                mx: 2,
                 width: 52
               }}
             >
@@ -108,10 +112,14 @@ function Sidebar() {
           }}
         >
           <Scrollbar>
-            <Box mt={3}>
+            <Box
+              sx={{
+                mt: 3
+              }}
+            >
               <Box
-                mx={2}
                 sx={{
+                  mx: 2,
                   width: 52
                 }}
               >

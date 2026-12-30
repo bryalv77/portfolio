@@ -181,7 +181,9 @@ function Sidebar() {
                   </ListItemIcon>
                   <ListItemText
                     primary={value.name}
-                    primaryTypographyProps={{ variant: 'body1' }}
+                    slotProps={{
+                      primary: { variant: 'body1' }
+                    }}
                   />
                 </ListItemWrapper>
               );

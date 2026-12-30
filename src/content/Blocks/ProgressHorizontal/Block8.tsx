@@ -83,16 +83,21 @@ function Block8() {
   return (
     <Card>
       <Stack
-        sx={{
-          textAlign: 'center'
-        }}
         direction="row"
         divider={<Divider orientation="vertical" flexItem />}
-        justifyContent="space-evenly"
-        alignItems="center"
         spacing={2}
+        sx={{
+          justifyContent: 'space-evenly',
+          alignItems: 'center',
+          textAlign: 'center'
+        }}
       >
-        <Box p={3} flexGrow={1}>
+        <Box
+          sx={{
+            p: 3,
+            flexGrow: 1
+          }}
+        >
           <Typography variant="h3">76%</Typography>
           <LinearProgress1
             sx={{
@@ -105,7 +110,12 @@ function Block8() {
             {t('Sales')}
           </Typography>
         </Box>
-        <Box p={3} flexGrow={1}>
+        <Box
+          sx={{
+            p: 3,
+            flexGrow: 1
+          }}
+        >
           <Typography
             sx={{
               color: `${theme.colors.error.main}`
@@ -125,7 +135,12 @@ function Block8() {
             {t('Profiles')}
           </Typography>
         </Box>
-        <Box p={3} flexGrow={1}>
+        <Box
+          sx={{
+            p: 3,
+            flexGrow: 1
+          }}
+        >
           <Typography variant="h3">59%</Typography>
           <LinearProgress3
             sx={{

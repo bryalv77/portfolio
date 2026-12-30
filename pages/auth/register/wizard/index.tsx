@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { useState, Children } from 'react';
 import {
   Typography,
@@ -85,7 +86,11 @@ function RegisterWizard() {
               pt: 4
             }}
           >
-            <Box px={4}>
+            <Box
+              sx={{
+                px: 4
+              }}
+            >
               <Typography
                 variant="h2"
                 sx={{
@@ -93,16 +98,6 @@ function RegisterWizard() {
                 }}
               >
                 {t('Create account')}
-              </Typography>
-              <Typography
-                variant="h4"
-                color="text.secondary"
-                fontWeight="normal"
-                sx={{
-                  mb: 3
-                }}
-              >
-                {t('Fill in the fields below to sign up for an account.')}
               </Typography>
             </Box>
 
@@ -151,9 +146,18 @@ function RegisterWizard() {
                 })}
                 label={t('Personal Informations')}
               >
-                <Box p={4}>
+                <Box
+                  sx={{
+                    p: 4
+                  }}
+                >
                   <Grid container spacing={4}>
-                    <Grid item xs={12} md={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        md: 6
+                      }}
+                    >
                       <Field
                         fullWidth
                         name="first_name"
@@ -162,7 +166,12 @@ function RegisterWizard() {
                         placeholder={t('Write your first name here...')}
                       />
                     </Grid>
-                    <Grid item xs={12} md={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        md: 6
+                      }}
+                    >
                       <Field
                         fullWidth
                         name="last_name"
@@ -171,7 +180,12 @@ function RegisterWizard() {
                         placeholder={t('Write your last name here...')}
                       />
                     </Grid>
-                    <Grid item xs={12} md={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        md: 6
+                      }}
+                    >
                       <Field
                         fullWidth
                         name="email"
@@ -180,8 +194,18 @@ function RegisterWizard() {
                         placeholder={t('Write your email here...')}
                       />
                     </Grid>
-                    <Grid item xs={12} md={6} />
-                    <Grid item xs={12} md={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        md: 6
+                      }}
+                    />
+                    <Grid
+                      size={{
+                        xs: 12,
+                        md: 6
+                      }}
+                    >
                       <Field
                         fullWidth
                         type="password"
@@ -191,7 +215,12 @@ function RegisterWizard() {
                         placeholder={t('Write a password here...')}
                       />
                     </Grid>
-                    <Grid item xs={12} md={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        md: 6
+                      }}
+                    >
                       <Field
                         fullWidth
                         type="password"
@@ -201,7 +230,12 @@ function RegisterWizard() {
                         placeholder={t('Confirm password here...')}
                       />
                     </Grid>
-                    <Grid item xs={12} md={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        md: 6
+                      }}
+                    >
                       <Field
                         fullWidth
                         name="phone"
@@ -210,7 +244,7 @@ function RegisterWizard() {
                         label={t('Phone number')}
                       />
                     </Grid>
-                    <Grid item xs={12}>
+                    <Grid size={12}>
                       <Field
                         name="promo"
                         type="checkbox"
@@ -253,9 +287,18 @@ function RegisterWizard() {
                 })}
                 label={t('Company Details')}
               >
-                <Box p={4}>
+                <Box
+                  sx={{
+                    p: 4
+                  }}
+                >
                   <Grid container spacing={4}>
-                    <Grid item xs={12} md={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        md: 6
+                      }}
+                    >
                       <Field
                         fullWidth
                         name="company_name"
@@ -263,7 +306,12 @@ function RegisterWizard() {
                         label={t('Company name')}
                       />
                     </Grid>
-                    <Grid item xs={12} md={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        md: 6
+                      }}
+                    >
                       <Field
                         fullWidth
                         name="company_size"
@@ -272,7 +320,12 @@ function RegisterWizard() {
                         label={t('Company size')}
                       />
                     </Grid>
-                    <Grid item xs={12} md={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        md: 6
+                      }}
+                    >
                       <Field
                         fullWidth
                         name="company_role"
@@ -284,7 +337,12 @@ function RegisterWizard() {
                 </Box>
               </FormikStep>
               <FormikStep label={t('Complete Registration')}>
-                <Box px={4} py={8}>
+                <Box
+                  sx={{
+                    px: 4,
+                    py: 8
+                  }}
+                >
                   <Container maxWidth="sm">
                     <AvatarSuccess>
                       <CheckTwoToneIcon />
@@ -343,8 +401,10 @@ function RegisterWizard() {
   );
 }
 
-export interface FormikStepProps
-  extends Pick<FormikConfig<FormikValues>, 'children' | 'validationSchema'> {
+export interface FormikStepProps extends Pick<
+  FormikConfig<FormikValues>,
+  'children' | 'validationSchema'
+> {
   label: string;
 }
 
@@ -357,7 +417,7 @@ export function FormikStepper({
   ...props
 }: FormikConfig<FormikValues>) {
   const childrenArray = Children.toArray(
-    children
+    children as ReactNode
   ) as ReactElement<FormikStepProps>[];
   const [step, setStep] = useState(0);
   const currentChild = childrenArray[step];
@@ -399,10 +459,12 @@ export function FormikStepper({
           {currentChild}
           {!completed ? (
             <BoxActions
-              p={4}
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                p: 4,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
               <Button
                 disabled={isSubmitting || step === 0}
@@ -426,8 +488,8 @@ export function FormikStepper({
                 {isSubmitting
                   ? t('Submitting')
                   : isLastStep()
-                  ? t('Complete registration')
-                  : t('Next step')}
+                    ? t('Complete registration')
+                    : t('Next step')}
               </Button>
             </BoxActions>
           ) : null}

@@ -6,10 +6,10 @@ function TopAgentsHeading() {
 
   return (
     <Box
-      display="flex"
-      alignItems="center"
-      justifyContent="space-between"
       sx={{
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'space-between',
         pb: 3
       }}
     >

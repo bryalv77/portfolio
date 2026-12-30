@@ -67,16 +67,19 @@ function RecentTransactions() {
                   <b>$2499</b> paid by <b>Rachael Simons</b> for Macbook PRO 16
                 </Text>
               }
-              primaryTypographyProps={{
-                variant: 'body1',
-                color: 'textPrimary',
-                gutterBottom: true,
-                noWrap: true
-              }}
               secondary={
                 <Text color="success">{t('Completed Successfully')}</Text>
               }
-              secondaryTypographyProps={{ variant: 'body2', noWrap: true }}
+              slotProps={{
+                primary: {
+                  variant: 'body1',
+                  color: 'textPrimary',
+                  gutterBottom: true,
+                  noWrap: true
+                },
+
+                secondary: { variant: 'body2', noWrap: true }
+              }}
             />
           </ListItem>
           <Divider
@@ -97,14 +100,17 @@ function RecentTransactions() {
                   Thermostat
                 </Text>
               }
-              primaryTypographyProps={{
-                variant: 'body1',
-                color: 'textPrimary',
-                gutterBottom: true,
-                noWrap: true
-              }}
               secondary={<Text color="warning">{t('Pending Payment')}</Text>}
-              secondaryTypographyProps={{ variant: 'body2', noWrap: true }}
+              slotProps={{
+                primary: {
+                  variant: 'body1',
+                  color: 'textPrimary',
+                  gutterBottom: true,
+                  noWrap: true
+                },
+
+                secondary: { variant: 'body2', noWrap: true }
+              }}
             />
           </ListItem>
           <Divider
@@ -125,14 +131,17 @@ function RecentTransactions() {
                   Door Bell
                 </Text>
               }
-              primaryTypographyProps={{
-                variant: 'body1',
-                color: 'textPrimary',
-                gutterBottom: true,
-                noWrap: true
-              }}
               secondary={<Text color="error">{t('Payment Failed')}</Text>}
-              secondaryTypographyProps={{ variant: 'body2', noWrap: true }}
+              slotProps={{
+                primary: {
+                  variant: 'body1',
+                  color: 'textPrimary',
+                  gutterBottom: true,
+                  noWrap: true
+                },
+
+                secondary: { variant: 'body2', noWrap: true }
+              }}
             />
           </ListItem>
           <Divider
@@ -153,16 +162,19 @@ function RecentTransactions() {
                   <Link href="#">Electronics</Link>
                 </Text>
               }
-              primaryTypographyProps={{
-                variant: 'body1',
-                color: 'textPrimary',
-                gutterBottom: true,
-                noWrap: true
-              }}
               secondary={
                 <Text color="success">{t('Completed Successfully')}</Text>
               }
-              secondaryTypographyProps={{ variant: 'body2', noWrap: true }}
+              slotProps={{
+                primary: {
+                  variant: 'body1',
+                  color: 'textPrimary',
+                  gutterBottom: true,
+                  noWrap: true
+                },
+
+                secondary: { variant: 'body2', noWrap: true }
+              }}
             />
           </ListItem>
         </List>

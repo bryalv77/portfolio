@@ -52,7 +52,7 @@ function Block2() {
     },
     stroke: {
       colors: [theme.colors.success.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 4
     },
     grid: {
@@ -90,29 +90,55 @@ function Block2() {
 
   return (
     <Card>
-      <Box p={3}>
+      <Box
+        sx={{
+          p: 3
+        }}
+      >
         <Stack
           direction="row"
-          justifyContent="space-evenly"
-          alignItems="stretch"
           spacing={0}
+          sx={{
+            justifyContent: 'space-evenly',
+            alignItems: 'stretch'
+          }}
         >
-          <Box p={2} display="flex" alignItems="flex-start">
+          <Box
+            sx={{
+              p: 2,
+              display: 'flex',
+              alignItems: 'flex-start'
+            }}
+          >
             <Text color="primary">
               <MonetizationOnTwoToneIcon fontSize="large" />
             </Text>
-            <Box ml={1}>
+            <Box
+              sx={{
+                ml: 1
+              }}
+            >
               <Typography variant="h3">$14,264</Typography>
               <Typography noWrap variant="subtitle2">
                 {t('total value')}
               </Typography>
             </Box>
           </Box>
-          <Box p={2} display="flex" alignItems="flex-start">
+          <Box
+            sx={{
+              p: 2,
+              display: 'flex',
+              alignItems: 'flex-start'
+            }}
+          >
             <Text color="error">
               <PersonTwoToneIcon fontSize="large" />
             </Text>
-            <Box ml={1}>
+            <Box
+              sx={{
+                ml: 1
+              }}
+            >
               <Typography variant="h3">6,598</Typography>
               <Typography noWrap variant="subtitle2">
                 {t('new members')}
@@ -123,8 +149,8 @@ function Block2() {
       </Box>
       <Divider />
       <Box
-        p={3}
         sx={{
+          p: 3,
           textAlign: 'center',
           background: `${theme.colors.alpha.black[5]}`
         }}
@@ -138,7 +164,11 @@ function Block2() {
         </Button>
       </Box>
       <Divider />
-      <Box p={3}>
+      <Box
+        sx={{
+          p: 3
+        }}
+      >
         <Chart
           options={Box1Options}
           series={Box1Data}

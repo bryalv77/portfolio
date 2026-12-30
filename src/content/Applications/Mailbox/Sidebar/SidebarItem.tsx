@@ -74,8 +74,10 @@ export const MailboxSidebarItem: FC<MailboxSidebarItemProps> = (props) => {
 
       <ListItemText
         primary={tag.name}
-        primaryTypographyProps={{
-          fontWeight: tag.type === 'category_tag' ? 'bold' : null
+        slotProps={{
+          primary: {
+            sx: { fontWeight: tag.type === 'category_tag' ? 'bold' : null }
+          }
         }}
       />
       {showUnread && <Label color="primary">{tag.unreadMails}</Label>}

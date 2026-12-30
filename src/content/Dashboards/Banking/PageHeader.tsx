@@ -30,16 +30,19 @@ function PageHeader() {
   const [period, setPeriod] = useState<string>(periods[3].text);
 
   return (
-    <Grid container justifyContent="space-between" alignItems="center">
-      <Grid item>
+    <Grid
+      container
+      sx={{
+        justifyContent: 'space-between',
+        alignItems: 'center'
+      }}
+    >
+      <Grid>
         <Typography variant="h3" component="h3" gutterBottom>
           {t('Hello')}, Rachael Simons!
         </Typography>
-        <Typography variant="subtitle2">
-          {t('Check the latest banking stats under this beautiful dashboard!')}
-        </Typography>
       </Grid>
-      <Grid item>
+      <Grid>
         <Button
           size="small"
           variant="contained"

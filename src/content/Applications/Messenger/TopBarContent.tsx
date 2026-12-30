@@ -1,3 +1,4 @@
+import ListItemButton from '@mui/material/ListItemButton';
 import { useState, SyntheticEvent } from 'react';
 import {
   Box,
@@ -11,7 +12,6 @@ import {
   Divider,
   Typography,
   List,
-  ListItem,
   ListItemText,
   ListItemIcon,
   styled,
@@ -103,7 +103,12 @@ function TopBarContent() {
   return (
     <>
       <RootWrapper>
-        <Box display="flex" alignItems="center">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <Avatar
             variant="rounded"
             sx={{
@@ -113,7 +118,11 @@ function TopBarContent() {
             alt="Zain Baptista"
             src="/static/images/avatars/1.jpg"
           />
-          <Box ml={1}>
+          <Box
+            sx={{
+              ml: 1
+            }}
+          >
             <Typography variant="h4">Zain Baptista</Typography>
             <Typography variant="subtitle1">
               {formatDistance(subMinutes(new Date(), 8), new Date(), {
@@ -156,9 +165,9 @@ function TopBarContent() {
       >
         <Box
           sx={{
+            p: 2,
             minWidth: 360
           }}
-          p={2}
         >
           <Box
             sx={{
@@ -203,33 +212,39 @@ function TopBarContent() {
               }}
             >
               <List component="nav">
-                <ListItem button>
+                <ListItemButton>
                   <ListItemIconWrapper>
                     <SearchTwoToneIcon />
                   </ListItemIconWrapper>
                   <ListItemText
                     primary={t('Search in Conversation')}
-                    primaryTypographyProps={{ variant: 'h5' }}
+                    slotProps={{
+                      primary: { variant: 'h5' }
+                    }}
                   />
-                </ListItem>
-                <ListItem button>
+                </ListItemButton>
+                <ListItemButton>
                   <ListItemIconWrapper>
                     <ColorLensTwoToneIcon />
                   </ListItemIconWrapper>
                   <ListItemText
                     primary={t('Change Theme Styling')}
-                    primaryTypographyProps={{ variant: 'h5' }}
+                    slotProps={{
+                      primary: { variant: 'h5' }
+                    }}
                   />
-                </ListItem>
-                <ListItem button>
+                </ListItemButton>
+                <ListItemButton>
                   <ListItemIconWrapper>
                     <EmojiEmotionsTwoToneIcon />
                   </ListItemIconWrapper>
                   <ListItemText
                     primary={t('Choose Default Emoji')}
-                    primaryTypographyProps={{ variant: 'h5' }}
+                    slotProps={{
+                      primary: { variant: 'h5' }
+                    }}
                   />
-                </ListItem>
+                </ListItemButton>
               </List>
             </AccordionDetails>
           </Accordion>
@@ -246,46 +261,54 @@ function TopBarContent() {
               }}
             >
               <List component="nav">
-                <ListItem button>
+                <ListItemButton>
                   <ListItemIconWrapper>
                     <NotificationsOffTwoToneIcon />
                   </ListItemIconWrapper>
                   <ListItemText
                     primary={t('Turn off notifications')}
-                    primaryTypographyProps={{ variant: 'h5' }}
+                    slotProps={{
+                      primary: { variant: 'h5' }
+                    }}
                   />
-                </ListItem>
-                <ListItem button>
+                </ListItemButton>
+                <ListItemButton>
                   <ListItemIconWrapper>
                     <CancelTwoToneIcon />
                   </ListItemIconWrapper>
                   <ListItemText
                     primary={t('Ignore all messages')}
-                    primaryTypographyProps={{ variant: 'h5' }}
+                    slotProps={{
+                      primary: { variant: 'h5' }
+                    }}
                   />
-                </ListItem>
-                <ListItem button>
+                </ListItemButton>
+                <ListItemButton>
                   <ListItemIconWrapper>
                     <BlockTwoToneIcon />
                   </ListItemIconWrapper>
                   <ListItemText
                     primary={t('Block user')}
-                    primaryTypographyProps={{ variant: 'h5' }}
+                    slotProps={{
+                      primary: { variant: 'h5' }
+                    }}
                   />
-                </ListItem>
-                <ListItem button>
+                </ListItemButton>
+                <ListItemButton>
                   <ListItemIconWrapper>
                     <WarningTwoToneIcon />
                   </ListItemIconWrapper>
                   <ListItemText
                     primary={t("Something's Wrong")}
-                    primaryTypographyProps={{ variant: 'h5' }}
                     secondary={t(
                       'Report the conversation and provide feedback'
                     )}
-                    secondaryTypographyProps={{ variant: 'subtitle1' }}
+                    slotProps={{
+                      primary: { variant: 'h5' },
+                      secondary: { variant: 'subtitle1' }
+                    }}
                   />
-                </ListItem>
+                </ListItemButton>
               </List>
             </AccordionDetails>
           </Accordion>
@@ -302,39 +325,45 @@ function TopBarContent() {
               }}
             >
               <List component="nav">
-                <ListItem button>
+                <ListItemButton>
                   <ListItemIconWrapper>
                     <DescriptionTwoToneIcon />
                   </ListItemIconWrapper>
                   <ListItemText
                     primary={t('HolidayPictures.zip')}
-                    primaryTypographyProps={{ variant: 'h5' }}
                     secondary={t('You opened in the past year')}
-                    secondaryTypographyProps={{ variant: 'subtitle1' }}
+                    slotProps={{
+                      primary: { variant: 'h5' },
+                      secondary: { variant: 'subtitle1' }
+                    }}
                   />
-                </ListItem>
-                <ListItem button>
+                </ListItemButton>
+                <ListItemButton>
                   <ListItemIconWrapper>
                     <DescriptionTwoToneIcon />
                   </ListItemIconWrapper>
                   <ListItemText
                     primary={t('2021Screenshot.jpg')}
-                    primaryTypographyProps={{ variant: 'h5' }}
                     secondary={t('You edited this file yesterday')}
-                    secondaryTypographyProps={{ variant: 'subtitle1' }}
+                    slotProps={{
+                      primary: { variant: 'h5' },
+                      secondary: { variant: 'subtitle1' }
+                    }}
                   />
-                </ListItem>
-                <ListItem button>
+                </ListItemButton>
+                <ListItemButton>
                   <ListItemIconWrapper>
                     <DescriptionTwoToneIcon />
                   </ListItemIconWrapper>
                   <ListItemText
                     primary={t('PresentationDeck.pdf')}
-                    primaryTypographyProps={{ variant: 'h5' }}
                     secondary={t('Never opened')}
-                    secondaryTypographyProps={{ variant: 'subtitle1' }}
+                    slotProps={{
+                      primary: { variant: 'h5' },
+                      secondary: { variant: 'subtitle1' }
+                    }}
                   />
-                </ListItem>
+                </ListItemButton>
               </List>
             </AccordionDetails>
           </Accordion>

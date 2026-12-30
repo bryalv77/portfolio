@@ -183,7 +183,11 @@ function Sidebar() {
           title={t('Publish')}
         />
         <Divider />
-        <Box p={2}>
+        <Box
+          sx={{
+            p: 2
+          }}
+        >
           <FormControlLabel
             control={<Switch color="primary" defaultChecked />}
             label={t('Virtual Product')}
@@ -244,14 +248,28 @@ function Sidebar() {
           </ListItem>
         </List>
         <Divider />
-        <Box p={2}>
+        <Box
+          sx={{
+            p: 2
+          }}
+        >
           <Grid container spacing={2}>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Button fullWidth variant="outlined" size="small">
                 {t('Preview')}
               </Button>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Button
                 fullWidth
                 variant="outlined"
@@ -261,7 +279,7 @@ function Sidebar() {
                 {t('Save draft')}
               </Button>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Button fullWidth variant="contained">
                 {t('Publish now')}
               </Button>
@@ -283,7 +301,11 @@ function Sidebar() {
           title={t('Categories')}
         />
         <Divider />
-        <Box p={2}>
+        <Box
+          sx={{
+            p: 2
+          }}
+        >
           <FormControlLabel
             control={
               <Checkbox
@@ -310,7 +332,11 @@ function Sidebar() {
       >
         <CardHeader title={t('Product Images')} />
         <Divider />
-        <Box p={2}>
+        <Box
+          sx={{
+            p: 2
+          }}
+        >
           <BoxUploadWrapper {...getRootProps()}>
             <input {...getInputProps()} />
             {isDragAccept && (
@@ -361,7 +387,11 @@ function Sidebar() {
         {files.length > 0 && (
           <>
             <Divider />
-            <Box p={2}>
+            <Box
+              sx={{
+                p: 2
+              }}
+            >
               <Alert
                 sx={{
                   py: 0
@@ -390,7 +420,11 @@ function Sidebar() {
       >
         <CardHeader title={t('Product Tags')} />
         <Divider />
-        <Box p={2}>
+        <Box
+          sx={{
+            p: 2
+          }}
+        >
           {productTags.map((data) => {
             return (
               <Chip
@@ -406,11 +440,11 @@ function Sidebar() {
           })}
           {productTags.length === 0 && (
             <Typography
+              variant="subtitle2"
               sx={{
+                textAlign: 'center',
                 py: 2
               }}
-              variant="subtitle2"
-              textAlign="center"
             >
               {t('There are no product tags')}
             </Typography>

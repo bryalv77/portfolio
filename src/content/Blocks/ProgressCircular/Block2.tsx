@@ -21,7 +21,13 @@ function Block2() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             display: 'flex',
@@ -29,7 +35,12 @@ function Block2() {
             p: 2
           }}
         >
-          <Box display="inline-flex" position="relative">
+          <Box
+            sx={{
+              display: 'inline-flex',
+              position: 'relative'
+            }}
+          >
             <Box
               sx={{
                 animationDuration: '550ms',
@@ -78,15 +89,31 @@ function Block2() {
               value={43}
             />
           </Box>
-          <Box ml={2}>
-            <Typography gutterBottom variant="h4" color="text.secondary">
+          <Box
+            sx={{
+              ml: 2
+            }}
+          >
+            <Typography
+              gutterBottom
+              variant="h4"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t('Stocks')}
             </Typography>
             <Typography variant="h2">$6,594</Typography>
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             display: 'flex',
@@ -94,7 +121,12 @@ function Block2() {
             p: 2
           }}
         >
-          <Box display="inline-flex" position="relative">
+          <Box
+            sx={{
+              display: 'inline-flex',
+              position: 'relative'
+            }}
+          >
             <Box
               sx={{
                 animationDuration: '550ms',
@@ -143,15 +175,31 @@ function Block2() {
               value={82}
             />
           </Box>
-          <Box ml={2}>
-            <Typography gutterBottom variant="h4" color="text.secondary">
+          <Box
+            sx={{
+              ml: 2
+            }}
+          >
+            <Typography
+              gutterBottom
+              variant="h4"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t('Sales')}
             </Typography>
             <Typography variant="h2">8,741</Typography>
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             display: 'flex',
@@ -160,7 +208,12 @@ function Block2() {
             background: `${theme.colors.gradients.blue1}`
           }}
         >
-          <Box display="inline-flex" position="relative">
+          <Box
+            sx={{
+              display: 'inline-flex',
+              position: 'relative'
+            }}
+          >
             <Box
               sx={{
                 animationDuration: '550ms',
@@ -210,7 +263,11 @@ function Block2() {
               value={49}
             />
           </Box>
-          <Box ml={2}>
+          <Box
+            sx={{
+              ml: 2
+            }}
+          >
             <Typography
               gutterBottom
               variant="h4"
@@ -231,7 +288,13 @@ function Block2() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             display: 'flex',
@@ -240,7 +303,12 @@ function Block2() {
             background: `${theme.colors.gradients.green2}`
           }}
         >
-          <Box display="inline-flex" position="relative">
+          <Box
+            sx={{
+              display: 'inline-flex',
+              position: 'relative'
+            }}
+          >
             <Box
               sx={{
                 animationDuration: '550ms',
@@ -289,7 +357,11 @@ function Block2() {
               value={89}
             />
           </Box>
-          <Box ml={2}>
+          <Box
+            sx={{
+              ml: 2
+            }}
+          >
             <Typography
               gutterBottom
               variant="h4"

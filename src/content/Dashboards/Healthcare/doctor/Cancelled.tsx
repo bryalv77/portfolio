@@ -10,7 +10,7 @@ function Cancelled() {
 
   const chartOptions: ApexOptions = {
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       width: [0, 5]
     },
     theme: {
@@ -29,7 +29,7 @@ function Cancelled() {
       hover: {
         sizeOffset: 2
       },
-      shape: 'circle',
+      shape: 'square',
       size: 6,
       strokeWidth: 3,
       strokeOpacity: 1,
@@ -122,12 +122,12 @@ function Cancelled() {
         height={244}
       />
       <Box
-        display="flex"
-        alignItems="center"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
           py: 2
         }}
-        justifyContent="center"
       >
         <Typography
           variant="h3"
@@ -142,18 +142,29 @@ function Cancelled() {
           <b>-5%</b>
         </Label>
       </Box>
-      <Box display="flex" alignItems="center" justifyContent="center">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center'
+        }}
+      >
         <Typography
           variant="h1"
           align="center"
-          lineHeight={1}
           sx={{
+            lineHeight: 1,
             mr: 1
           }}
         >
           3
         </Typography>
-        <Typography variant="subtitle2" fontWeight="bold">
+        <Typography
+          variant="subtitle2"
+          sx={{
+            fontWeight: 'bold'
+          }}
+        >
           {t('Today')}
         </Typography>
       </Box>

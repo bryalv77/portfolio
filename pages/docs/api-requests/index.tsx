@@ -75,19 +75,33 @@ function ApiRequests() {
   return (
     <>
       <Head>
-        <title>API Requests - Tokyo White NextJS Typescript Admin Dashboard</title>
+        <title>
+          API Requests - Tokyo White NextJS Typescript Admin Dashboard
+        </title>
       </Head>
       <Container maxWidth={false}>
         <Grid container spacing={4}>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <PageHeader heading="API Requests" subheading="" />
           </Grid>
-          <Grid item xs={12}>
-            <Typography paragraph>
-              Throughout Tokyo White NextJS Typescript Admin Dashboard you will find a
-              few examples of API calls, mocked using Axios.
+          <Grid size={12}>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
+              Throughout Tokyo White NextJS Typescript Admin Dashboard you will
+              find a few examples of API calls, mocked using Axios.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Below is a simple example of an API call implementation.
             </Typography>
             <Prism
@@ -99,7 +113,13 @@ function ApiRequests() {
               {axiosImp}
             </Prism>
             <br />
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Using Axios Mock Adapter you can simulate request calls. Check out
               the example below:
             </Typography>

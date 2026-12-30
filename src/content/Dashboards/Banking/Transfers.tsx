@@ -34,40 +34,52 @@ function Transfers() {
   return (
     <Card>
       <CardContent>
-        <Box display="flex" alignItems="center">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <AvatarWrapper>
             <AccountBalanceWalletTwoTone />
           </AvatarWrapper>
           <Typography
+            variant="body1"
+            component="div"
             sx={{
+              color: 'text.secondary',
               ml: 1
             }}
-            variant="body1"
-            color="text.secondary"
-            component="div"
           >
             {t('Transfers')}
           </Typography>
         </Box>
         <Box
-          display="flex"
-          alignItems="center"
           sx={{
+            display: 'flex',
+            alignItems: 'center',
             ml: -1.5,
             py: 3,
             justifyContent: 'center'
           }}
         >
           <ArrowUpwardWrapper />
-          <Typography variant="h2" color="text.primary">
+          <Typography
+            variant="h2"
+            sx={{
+              color: 'text.primary'
+            }}
+          >
             {data.value}
           </Typography>
         </Box>
         <Typography
           align="center"
           variant="body2"
-          color="text.secondary"
           component="div"
+          sx={{
+            color: 'text.secondary'
+          }}
         >
           <b>+51%</b> more than last week
         </Typography>

@@ -1,3 +1,4 @@
+import { useUrlTab } from 'src/hooks/useUrlTab';
 import { useState, useCallback, ChangeEvent, useEffect } from 'react';
 
 import Head from 'next/head';
@@ -39,7 +40,7 @@ function ManagementUsersView() {
   const [user, setUser] = useState<User | null>(null);
   const { t }: { t: any } = useTranslation();
 
-  const [currentTab, setCurrentTab] = useState<string>('activity');
+  const [currentTab, setCurrentTab] = useUrlTab('activity');
 
   const tabs = [
     { value: 'activity', label: t('Activity') },
@@ -79,32 +80,64 @@ function ManagementUsersView() {
       </Head>
       <Box sx={{ mt: 3 }}>
         <Grid
-          sx={{ px: 4 }}
           container
           direction="row"
-          justifyContent="center"
-          alignItems="stretch"
           spacing={3}
+          sx={{
+            justifyContent: 'center',
+            alignItems: 'stretch',
+            px: 4
+          }}
         >
-          <Grid item xs={12} md={8}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 8
+            }}
+          >
             <ProfileCover user={user} />
           </Grid>
-          <Grid item xs={12} md={4}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 4
+            }}
+          >
             <RecentActivity />
           </Grid>
-          <Grid item xs={12} md={8}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 8
+            }}
+          >
             <Feed />
           </Grid>
-          <Grid item xs={12} md={4}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 4
+            }}
+          >
             <PopularTags />
           </Grid>
-          <Grid item xs={12} md={7}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 7
+            }}
+          >
             <MyCards />
           </Grid>
-          <Grid item xs={12} md={5}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 5
+            }}
+          >
             <Addresses />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <TabsWrapper
               onChange={handleTabsChange}
               value={currentTab}
@@ -118,7 +151,7 @@ function ManagementUsersView() {
               ))}
             </TabsWrapper>
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             {currentTab === 'activity' && <ActivityTab />}
             {currentTab === 'edit_profile' && <EditProfileTab />}
             {currentTab === 'notifications' && <NotificationsTab />}

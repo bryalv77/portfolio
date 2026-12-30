@@ -62,7 +62,13 @@ function Block11() {
           <MoreHorizTwoToneIcon />
         </IconButton>
       </CardActions>
-      <Box mb={2} display="flex" alignItems="center">
+      <Box
+        sx={{
+          mb: 2,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Badge
           color="success"
           anchorOrigin={{
@@ -90,9 +96,9 @@ function Block11() {
         </Badge>
         <Box
           sx={{
+            ml: 1.5,
             width: '100%'
           }}
-          ml={1.5}
         >
           <Link
             href="#"
@@ -114,10 +120,10 @@ function Block11() {
             UX Developer
           </Typography>
           <Box
-            display="flex"
-            alignItems="center"
-            flex={1}
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              flex: 1,
               width: '100%'
             }}
           >
@@ -130,12 +136,12 @@ function Block11() {
               value={39}
             />
             <Typography
+              variant="body1"
               sx={{
+                fontWeight: 'bold',
+                textAlign: 'right',
                 pl: 1
               }}
-              fontWeight="bold"
-              variant="body1"
-              textAlign="right"
             >
               +39%
             </Typography>
@@ -144,7 +150,7 @@ function Block11() {
       </Box>
       <Typography variant="subtitle2">
         {t(
-          'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+          'Sample card content.'
         )}
         .
       </Typography>
@@ -161,28 +167,34 @@ function Block11() {
       >
         <ListItem disableGutters>
           <ListItemText
-            primaryTypographyProps={{
-              variant: 'h5'
-            }}
             primary={t('Email') + ':'}
+            slotProps={{
+              primary: {
+                variant: 'h5'
+              }
+            }}
           />
           <Typography variant="subtitle1">russotry@russo.com</Typography>
         </ListItem>
         <ListItem disableGutters>
           <ListItemText
-            primaryTypographyProps={{
-              variant: 'h5'
-            }}
             primary={t('Job Description') + ':'}
+            slotProps={{
+              primary: {
+                variant: 'h5'
+              }
+            }}
           />
           <Typography variant="subtitle1">Project Manager</Typography>
         </ListItem>
         <ListItem disableGutters>
           <ListItemText
-            primaryTypographyProps={{
-              variant: 'h5'
-            }}
             primary={t('Location') + ':'}
+            slotProps={{
+              primary: {
+                variant: 'h5'
+              }
+            }}
           />
           <Typography variant="subtitle1">San Francisco, USA</Typography>
         </ListItem>
@@ -198,7 +210,6 @@ function Block11() {
         color="primary"
         sx={{
           backgroundColor: `${theme.colors.primary.lighter}`,
-          textTransform: 'uppercase',
           py: 1,
           '&:hover': {
             backgroundColor: `${theme.colors.primary.main}`,

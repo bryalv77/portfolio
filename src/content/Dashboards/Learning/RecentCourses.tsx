@@ -1,4 +1,5 @@
-import { ChangeEvent, useState } from 'react';
+import { useUrlTab } from 'src/hooks/useUrlTab';
+import { ChangeEvent } from 'react';
 import {
   Button,
   Typography,
@@ -116,7 +117,7 @@ function RecentCourses() {
     });
   };
 
-  const [currentTab, setCurrentTab] = useState<string>('all');
+  const [currentTab, setCurrentTab] = useUrlTab('all');
 
   const tabs = [
     { value: 'all', label: t('All Courses') },
@@ -227,14 +228,13 @@ function RecentCourses() {
                     </Link>
                   </>
                 }
-                primaryTypographyProps={{ variant: 'h3' }}
                 secondary={
                   <>
                     March 14, 2021 - March 28, 2021
                     <Box
-                      display="flex"
-                      alignItems="center"
                       sx={{
+                        display: 'flex',
+                        alignItems: 'center',
                         pt: 1
                       }}
                     >
@@ -247,22 +247,31 @@ function RecentCourses() {
                     </Box>
                   </>
                 }
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  sx: {
-                    pt: 1
+                slotProps={{
+                  primary: { variant: 'h3' },
+
+                  secondary: {
+                    variant: 'subtitle2',
+                    sx: {
+                      pt: 1
+                    }
                   }
                 }}
               />
               <Box
                 sx={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'flex-right',
                   my: { xs: 2, md: 0 }
                 }}
-                display="flex"
-                alignItems="center"
-                justifyContent="flex-right"
               >
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Text color="warning">
                     <LocalFireDepartmentTwoToneIcon />
                   </Text>
@@ -349,14 +358,13 @@ function RecentCourses() {
                     </Link>
                   </>
                 }
-                primaryTypographyProps={{ variant: 'h3' }}
                 secondary={
                   <>
                     April 5, 2021 - April 12, 2021
                     <Box
-                      display="flex"
-                      alignItems="center"
                       sx={{
+                        display: 'flex',
+                        alignItems: 'center',
                         pt: 1
                       }}
                     >
@@ -369,22 +377,31 @@ function RecentCourses() {
                     </Box>
                   </>
                 }
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  sx: {
-                    pt: 1
+                slotProps={{
+                  primary: { variant: 'h3' },
+
+                  secondary: {
+                    variant: 'subtitle2',
+                    sx: {
+                      pt: 1
+                    }
                   }
                 }}
               />
               <Box
                 sx={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'flex-right',
                   my: { xs: 2, md: 0 }
                 }}
-                display="flex"
-                alignItems="center"
-                justifyContent="flex-right"
               >
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Text color="warning">
                     <LocalFireDepartmentTwoToneIcon />
                   </Text>
@@ -433,11 +450,11 @@ function RecentCourses() {
           <Typography
             variant="h4"
             sx={{
+              fontWeight: 'normal',
+              color: 'text.secondary',
               pt: 1,
               pb: 3
             }}
-            fontWeight="normal"
-            color="text.secondary"
           >
             {t(
               'Browse over 500 quality courses to start learning something useful today'
@@ -473,11 +490,11 @@ function RecentCourses() {
           <Typography
             variant="h4"
             sx={{
+              fontWeight: 'normal',
+              color: 'text.secondary',
               pt: 1,
               pb: 3
             }}
-            fontWeight="normal"
-            color="text.secondary"
           >
             {t('Right now there are no upcoming events available')}!
           </Typography>

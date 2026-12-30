@@ -31,8 +31,12 @@ function NotificationsTab() {
 
   return (
     <Grid container spacing={3}>
-      <Grid item xs={12}>
-        <Box pb={2}>
+      <Grid size={12}>
+        <Box
+          sx={{
+            pb: 2
+          }}
+        >
           <Typography variant="h3">{t('Account')}</Typography>
           <Typography variant="subtitle2">
             {t('Choose what notifications you want to receive')}
@@ -46,13 +50,13 @@ function NotificationsTab() {
               }}
             >
               <ListItemText
-                primaryTypographyProps={{ variant: 'h5', gutterBottom: true }}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  lineHeight: 1
-                }}
                 primary={t('Widthdraw Activity')}
                 secondary={t('Receive an email when a widthdrawal is made')}
+                slotProps={{
+                  primary: { variant: 'h5', gutterBottom: true },
+
+                  secondary: { variant: 'subtitle2', sx: { lineHeight: 1 } }
+                }}
               />
               <Switch
                 color="primary"
@@ -68,15 +72,15 @@ function NotificationsTab() {
               }}
             >
               <ListItemText
-                primaryTypographyProps={{ variant: 'h5', gutterBottom: true }}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  lineHeight: 1
-                }}
                 primary={t('Weekly Report')}
                 secondary={t(
                   'Receive account status weekly report in your inbox'
                 )}
+                slotProps={{
+                  primary: { variant: 'h5', gutterBottom: true },
+
+                  secondary: { variant: 'subtitle2', sx: { lineHeight: 1 } }
+                }}
               />
               <Switch
                 color="primary"
@@ -88,8 +92,12 @@ function NotificationsTab() {
           </List>
         </Card>
       </Grid>
-      <Grid item xs={12}>
-        <Box pb={2}>
+      <Grid size={12}>
+        <Box
+          sx={{
+            pb: 2
+          }}
+        >
           <Typography variant="h3">{t('Orders')}</Typography>
           <Typography variant="subtitle2">
             {t('Receive email notifications related to your orders activity')}
@@ -103,13 +111,13 @@ function NotificationsTab() {
               }}
             >
               <ListItemText
-                primaryTypographyProps={{ variant: 'h5', gutterBottom: true }}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  lineHeight: 1
-                }}
                 primary={t('Failed Payment')}
                 secondary={t('Get a message when a payment fails')}
+                slotProps={{
+                  primary: { variant: 'h5', gutterBottom: true },
+
+                  secondary: { variant: 'subtitle2', sx: { lineHeight: 1 } }
+                }}
               />
               <Switch
                 color="primary"
@@ -125,15 +133,15 @@ function NotificationsTab() {
               }}
             >
               <ListItemText
-                primaryTypographyProps={{ variant: 'h5', gutterBottom: true }}
-                secondaryTypographyProps={{
-                  variant: 'subtitle2',
-                  lineHeight: 1
-                }}
                 primary={t('Order Status Update')}
                 secondary={t(
                   'Whenever an order is updated, get a notification on your phone'
                 )}
+                slotProps={{
+                  primary: { variant: 'h5', gutterBottom: true },
+
+                  secondary: { variant: 'subtitle2', sx: { lineHeight: 1 } }
+                }}
               />
               <Switch
                 color="primary"

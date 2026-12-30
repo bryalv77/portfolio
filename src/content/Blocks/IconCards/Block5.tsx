@@ -30,7 +30,6 @@ const LabelWarning = styled(Box)(
     display: inline-block;
     background: ${theme.palette.warning.main};
     color: ${theme.palette.warning.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -45,7 +44,6 @@ const LabelError = styled(Box)(
     display: inline-block;
     background: ${theme.palette.error.main};
     color: ${theme.palette.error.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -60,7 +58,6 @@ const LabelSuccess = styled(Box)(
     display: inline-block;
     background: ${theme.palette.success.main};
     color: ${theme.palette.success.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -76,7 +73,12 @@ function Block5() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative',
@@ -122,7 +124,12 @@ function Block5() {
           </Button>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative',
@@ -130,7 +137,12 @@ function Block5() {
           }}
         >
           <CardActions>
-            <Box component="span" mr={0.5}>
+            <Box
+              component="span"
+              sx={{
+                mr: 0.5
+              }}
+            >
               <LabelWarning>{t('Promo')}</LabelWarning>
             </Box>
             <LabelSuccess>{t('Special')}</LabelSuccess>
@@ -171,7 +183,12 @@ function Block5() {
           </Button>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative',
@@ -184,7 +201,6 @@ function Block5() {
                 component="span"
                 sx={{
                   fontSize: `${theme.typography.pxToRem(10)}`,
-                  textTransform: 'uppercase',
                   fontWeight: 'bold'
                 }}
               >

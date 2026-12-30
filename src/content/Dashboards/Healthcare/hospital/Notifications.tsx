@@ -38,18 +38,26 @@ function Notifications() {
             display: 'block'
           }}
         >
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <ListItemAvatar>
               <Avatar src="/static/images/avatars/1.jpg" />
             </ListItemAvatar>
             <ListItemText
               primary="Makenna Arcand"
-              primaryTypographyProps={{ variant: 'h5', noWrap: true }}
               secondary={t('Doctor (Pediatrician)')}
-              secondaryTypographyProps={{
-                variant: 'body2',
-                color: 'textSecondary',
-                noWrap: true
+              slotProps={{
+                primary: { variant: 'h5', noWrap: true },
+
+                secondary: {
+                  variant: 'body2',
+                  color: 'textSecondary',
+                  noWrap: true
+                }
               }}
             />
             <Label color="error">{t('Time-Off')}</Label>
@@ -70,8 +78,8 @@ function Notifications() {
           </Box>
           <Typography
             variant="subtitle2"
-            color="text.primary"
             sx={{
+              color: 'text.primary',
               pt: 1
             }}
           >
@@ -85,18 +93,26 @@ function Notifications() {
             display: 'block'
           }}
         >
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <ListItemAvatar>
               <Avatar src="/static/images/avatars/3.jpg" />
             </ListItemAvatar>
             <ListItemText
               primary="Emerson Lubin"
-              primaryTypographyProps={{ variant: 'h5', noWrap: true }}
               secondary={t('Patient')}
-              secondaryTypographyProps={{
-                variant: 'body2',
-                color: 'textSecondary',
-                noWrap: true
+              slotProps={{
+                primary: { variant: 'h5', noWrap: true },
+
+                secondary: {
+                  variant: 'body2',
+                  color: 'textSecondary',
+                  noWrap: true
+                }
               }}
             />
             <Label color="info">{t('Patients')}</Label>
@@ -117,8 +133,8 @@ function Notifications() {
           </Box>
           <Typography
             variant="subtitle2"
-            color="text.primary"
             sx={{
+              color: 'text.primary',
               pt: 1
             }}
           >
@@ -132,7 +148,12 @@ function Notifications() {
             display: 'block'
           }}
         >
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <ListItemAvatar>
               <Avatar
                 sx={{
@@ -145,12 +166,15 @@ function Notifications() {
             </ListItemAvatar>
             <ListItemText
               primary="Phillip Dias"
-              primaryTypographyProps={{ variant: 'h5', noWrap: true }}
               secondary={t('Doctor (Neurosurgeon)')}
-              secondaryTypographyProps={{
-                variant: 'body2',
-                color: 'textSecondary',
-                noWrap: true
+              slotProps={{
+                primary: { variant: 'h5', noWrap: true },
+
+                secondary: {
+                  variant: 'body2',
+                  color: 'textSecondary',
+                  noWrap: true
+                }
               }}
             />
             <Label color="error">{t('Time-Off')}</Label>
@@ -171,8 +195,8 @@ function Notifications() {
           </Box>
           <Typography
             variant="subtitle2"
-            color="text.primary"
             sx={{
+              color: 'text.primary',
               pt: 1
             }}
           >

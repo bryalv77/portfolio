@@ -54,35 +54,69 @@ function Budget() {
             <b>43</b> {t('more than previous month')}.
           </>
         }
-        subheaderTypographyProps={{
-          variant: 'subtitle1',
-          sx: {
-            pt: 1
+        slotProps={{
+          subheader: {
+            variant: 'subtitle1',
+            sx: {
+              pt: 1
+            }
           }
         }}
       />
-      <Box px={2} pt={1}>
-        <Grid container textAlign="center">
-          <Grid xs item>
+      <Box
+        sx={{
+          px: 2,
+          pt: 1
+        }}
+      >
+        <Grid
+          container
+          sx={{
+            textAlign: 'center'
+          }}
+        >
+          <Grid size="grow">
             <Typography variant="h4" gutterBottom>
               Expenses
             </Typography>
             <Text color="error">
-              <Box display="flex" alignItems="center" justifyContent="center">
-                <Typography variant="body1" fontWeight="bold">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center'
+                }}
+              >
+                <Typography
+                  variant="body1"
+                  sx={{
+                    fontWeight: 'bold'
+                  }}
+                >
                   +12.76%
                 </Typography>
                 <ArrowDownwardIcon fontSize="small" />
               </Box>
             </Text>
           </Grid>
-          <Grid xs item>
+          <Grid size="grow">
             <Typography variant="h4" gutterBottom>
               Savings
             </Typography>
             <Text color="success">
-              <Box display="flex" alignItems="center" justifyContent="center">
-                <Typography variant="body1" fontWeight="bold">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center'
+                }}
+              >
+                <Typography
+                  variant="body1"
+                  sx={{
+                    fontWeight: 'bold'
+                  }}
+                >
                   -18.65%
                 </Typography>
                 <ArrowUpwardIcon fontSize="small" />
@@ -92,9 +126,9 @@ function Budget() {
         </Grid>
 
         <Box
-          display="flex"
-          alignItems="center"
           sx={{
+            display: 'flex',
+            alignItems: 'center',
             pt: 4,
             pb: 1
           }}
@@ -107,43 +141,66 @@ function Budget() {
               flex: '1'
             }}
           >
-            <Typography variant="subtitle1" gutterBottom color="text.secondary">
+            <Typography
+              variant="subtitle1"
+              gutterBottom
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t('Expenses')}
             </Typography>
             <Box
-              display="flex"
-              alignItems="flex-end"
-              justifyContent="space-between"
               sx={{
+                display: 'flex',
+                alignItems: 'flex-end',
+                justifyContent: 'space-between',
                 mb: 1
               }}
             >
-              <Typography variant="h4" color="text.primary">
+              <Typography
+                variant="h4"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 $574.21
               </Typography>
-              <Typography variant="body2" color="text.secondary">
+              <Typography
+                variant="body2"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 $2,159.00
               </Typography>
             </Box>
             <LinearProgress value={78} color="primary" variant="determinate" />
           </Box>
         </Box>
-        <Typography variant="body2" color="text.secondary">
+        <Typography
+          variant="body2"
+          sx={{
+            color: 'text.secondary'
+          }}
+        >
           {t('Minimum credit payment due in 15 days')}:{' '}
           <Typography
             variant="body2"
             component="span"
-            fontWeight="bold"
-            color="text.primary"
+            sx={{
+              fontWeight: 'bold',
+              color: 'text.primary'
+            }}
           >
             $84.00
           </Typography>
         </Typography>
 
         <Box
-          display="flex"
-          alignItems="center"
           sx={{
+            display: 'flex',
+            alignItems: 'center',
             pt: 5,
             pb: 1
           }}
@@ -156,28 +213,49 @@ function Budget() {
               flex: '1'
             }}
           >
-            <Typography variant="subtitle1" gutterBottom color="text.secondary">
+            <Typography
+              variant="subtitle1"
+              gutterBottom
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               {t('Savings')}
             </Typography>
             <Box
-              display="flex"
-              alignItems="flex-end"
-              justifyContent="space-between"
               sx={{
+                display: 'flex',
+                alignItems: 'flex-end',
+                justifyContent: 'space-between',
                 mb: 1
               }}
             >
-              <Typography variant="h4" color="text.primary">
+              <Typography
+                variant="h4"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 $23,536.44
               </Typography>
-              <Typography variant="body2" color="text.secondary">
+              <Typography
+                variant="body2"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 $25,500.00
               </Typography>
             </Box>
             <LinearProgress value={49} color="primary" variant="determinate" />
           </Box>
         </Box>
-        <Typography variant="body2" color="text.secondary">
+        <Typography
+          variant="body2"
+          sx={{
+            color: 'text.secondary'
+          }}
+        >
           <Text color="success">
             {t('You have almost reached your target goal!!!')}
           </Text>

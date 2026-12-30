@@ -31,7 +31,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
-    text-transform: uppercase;
     border-radius: ${theme.general.borderRadiusSm};
     padding: ${theme.spacing(0.9, 1.5, 0.7)};
     line-height: 1;
@@ -91,7 +90,13 @@ function Block1() {
                 }
                 secondary={
                   <>
-                    <Box mt={0.7} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        mt: 0.7,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Avatar
                         sx={{
                           mr: 1,
@@ -129,7 +134,11 @@ function Block1() {
                   </>
                 }
               />
-              <Box alignSelf="flex-start">
+              <Box
+                sx={{
+                  alignSelf: 'flex-start'
+                }}
+              >
                 <LabelWrapper
                   sx={{
                     background: `${theme.colors.error.main}`,
@@ -156,7 +165,13 @@ function Block1() {
                 }
                 secondary={
                   <>
-                    <Box mt={0.7} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        mt: 0.7,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Avatar
                         sx={{
                           mr: 1,
@@ -194,7 +209,11 @@ function Block1() {
                   </>
                 }
               />
-              <Box alignSelf="flex-start">
+              <Box
+                sx={{
+                  alignSelf: 'flex-start'
+                }}
+              >
                 <LabelWrapper
                   sx={{
                     background: `${theme.colors.success.main}`,
@@ -221,7 +240,13 @@ function Block1() {
                 }
                 secondary={
                   <>
-                    <Box mt={0.7} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        mt: 0.7,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Avatar
                         sx={{
                           mr: 1,
@@ -259,7 +284,11 @@ function Block1() {
                   </>
                 }
               />
-              <Box alignSelf="flex-start">
+              <Box
+                sx={{
+                  alignSelf: 'flex-start'
+                }}
+              >
                 <LabelWrapper
                   sx={{
                     background: `${theme.colors.warning.main}`,
@@ -286,7 +315,13 @@ function Block1() {
                 }
                 secondary={
                   <>
-                    <Box mt={0.7} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        mt: 0.7,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Avatar
                         sx={{
                           mr: 1,
@@ -324,7 +359,11 @@ function Block1() {
                   </>
                 }
               />
-              <Box alignSelf="flex-start">
+              <Box
+                sx={{
+                  alignSelf: 'flex-start'
+                }}
+              >
                 <LabelWrapper
                   sx={{
                     background: `${theme.colors.info.main}`,
@@ -351,7 +390,13 @@ function Block1() {
                 }
                 secondary={
                   <>
-                    <Box mt={0.7} display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        mt: 0.7,
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Avatar
                         sx={{
                           mr: 1,
@@ -389,7 +434,11 @@ function Block1() {
                   </>
                 }
               />
-              <Box alignSelf="flex-start">
+              <Box
+                sx={{
+                  alignSelf: 'flex-start'
+                }}
+              >
                 <LabelWrapper
                   sx={{
                     background: `${theme.colors.error.main}`,

@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import type { ElementType } from 'react';
 
 import VpnKeyTwoToneIcon from '@mui/icons-material/VpnKeyTwoTone';
 import ErrorTwoToneIcon from '@mui/icons-material/ErrorTwoTone';
@@ -9,7 +9,7 @@ import MenuTwoToneIcon from '@mui/icons-material/MenuTwoTone';
 
 export interface MenuItem {
   link?: string;
-  icon?: ReactNode;
+  icon?: ElementType;
   badge?: string;
 
   items?: MenuItem[];

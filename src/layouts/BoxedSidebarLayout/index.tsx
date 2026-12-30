@@ -101,7 +101,11 @@ const BoxedSidebarLayout: FC<BoxedSidebarLayoutProps> = ({ children }) => {
             }
           }}
         >
-          <Box flexGrow={1}>
+          <Box
+            sx={{
+              flexGrow: 1
+            }}
+          >
             <Box>
               <Header />
               {children}

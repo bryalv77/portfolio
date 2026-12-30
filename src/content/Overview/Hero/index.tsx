@@ -58,19 +58,6 @@ const BoxContent = styled(Box)(
 `
 );
 
-const LabelWrapper = styled(Box)(
-  ({ theme }) => `
-    background-color: ${theme.colors.success.main};
-    color: ${theme.palette.success.contrastText};
-    font-weight: bold;
-    border-radius: 30px;
-    text-transform: uppercase;
-    display: inline-block;
-    font-size: ${theme.typography.pxToRem(11)};
-    padding: ${theme.spacing(0.5)} ${theme.spacing(1.5)};
-    margin-bottom: ${theme.spacing(2)};
-`
-);
 
 const ListItemWrapper = styled(Box)(
   () => `
@@ -150,12 +137,20 @@ function Hero() {
     <Container maxWidth="lg">
       <Grid
         spacing={{ xs: 6, md: 10 }}
-        justifyContent="center"
-        alignItems="center"
         container
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'center'
+        }}
       >
-        <Grid item md={6} pr={{ xs: 0, md: 3 }}>
-          <LabelWrapper color="success">{t('Version') + ' 3.1'}</LabelWrapper>
+        <Grid
+          size={{
+            md: 6
+          }}
+          sx={{
+            pr: { xs: 0, md: 3 }
+          }}
+        >
           <TypographyH1
             sx={{
               mb: 2
@@ -165,16 +160,12 @@ function Hero() {
             {t('Tokyo Next.js Typescript Admin Dashboard')}
           </TypographyH1>
           <TypographyH2
-            sx={{
-              lineHeight: 1.5,
-              pb: 4
-            }}
+            sx={{ fontWeight: 'normal', lineHeight: 1.5, pb: 4 }}
             variant="h4"
             color="text.secondary"
-            fontWeight="normal"
           >
             {t(
-              'High performance React template built with lots of powerful MUI (Material-UI) components across multiple product niches for fast & perfect apps development processes'
+              'React admin dashboard built with Next.js, MUI and TypeScript.'
             )}
           </TypographyH2>
           <Button
@@ -201,12 +192,8 @@ function Hero() {
               <img src="/static/images/logo/next-js.svg" alt="NextJS" />
             </NextJsAvatar>
             <Typography variant="h6">
-              <b>Built with Next.js </b>
-              <Typography component="span" variant="subtitle2">
-                {' '}
-                - Next.js gives you the best developer experience with all the
-                features you need for production.
-              </Typography>
+              <b>Next.js</b>
+              
             </Typography>
           </ListItemWrapper>
           <ListItemWrapper
@@ -222,12 +209,8 @@ function Hero() {
               />
             </MuiAvatar>
             <Typography variant="h6">
-              <b>Powered by MUI (Material-UI)</b>
-              <Typography component="span" variant="subtitle2">
-                {' '}
-                - A simple and customizable component library to build faster,
-                beautiful, and accessible React apps.
-              </Typography>
+              <b>MUI (Material-UI)</b>
+              
             </Typography>
           </ListItemWrapper>
           <ListItemWrapper>
@@ -235,16 +218,16 @@ function Hero() {
               <img src="/static/images/logo/typescript.svg" alt="Typescript" />
             </TsAvatar>
             <Typography variant="h6">
-              <b>Built with Typescript</b>
-              <Typography component="span" variant="subtitle2">
-                {' '}
-                - Tokyo features a modern technology stack and is built with
-                React + Typescript.
-              </Typography>
+              <b>TypeScript</b>
+              
             </Typography>
           </ListItemWrapper>
         </Grid>
-        <Grid item md={6}>
+        <Grid
+          size={{
+            md: 6
+          }}
+        >
           <BoxContent>
             <Link href="/dashboards/reports">
               <ImgWrapper>

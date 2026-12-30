@@ -36,7 +36,13 @@ function Block4() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -45,10 +51,12 @@ function Block4() {
           }}
         >
           <Box
-            mb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              mb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               variant="subtitle2"
@@ -63,9 +71,11 @@ function Block4() {
             </IconButton>
           </Box>
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box
               sx={{
@@ -105,7 +115,13 @@ function Block4() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -114,10 +130,12 @@ function Block4() {
           }}
         >
           <Box
-            mb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              mb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               variant="subtitle2"
@@ -132,10 +150,12 @@ function Block4() {
             </IconButton>
           </Box>
           <Box
-            display="flex"
-            mb={2}
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              mb: 2,
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box
               sx={{
@@ -174,7 +194,13 @@ function Block4() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             position: 'relative',
@@ -187,10 +213,12 @@ function Block4() {
             </IconButton>
           </CardActions>
           <Box
-            display="flex"
-            flexDirection="column"
-            alignItems="center"
-            justifyContent="center"
+            sx={{
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
           >
             <Box
               sx={{
@@ -231,7 +259,13 @@ function Block4() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             background: `${theme.colors.gradients.blue4}`,
@@ -254,10 +288,12 @@ function Block4() {
             </IconButton>
           </CardActions>
           <Box
-            display="flex"
-            flexDirection="column"
-            alignItems="center"
-            justifyContent="center"
+            sx={{
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
           >
             <Box
               sx={{

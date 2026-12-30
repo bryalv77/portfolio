@@ -73,7 +73,11 @@ function Block12() {
               </Typography>
             }
           />
-          <Box alignSelf="center">
+          <Box
+            sx={{
+              alignSelf: 'center'
+            }}
+          >
             <Typography variant="h4">
               <Text color="error">29.544</Text>
             </Typography>
@@ -109,7 +113,11 @@ function Block12() {
               </Typography>
             }
           />
-          <Box alignSelf="center">
+          <Box
+            sx={{
+              alignSelf: 'center'
+            }}
+          >
             <Typography variant="h4">
               <Text color="success">684</Text>
             </Typography>

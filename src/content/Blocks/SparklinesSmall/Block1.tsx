@@ -49,12 +49,12 @@ function Block1() {
     },
     stroke: {
       colors: [theme.colors.warning.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.warning.main],
     markers: {
-      size: 0
+      size: 4
     },
     grid: {
       padding: {
@@ -109,12 +109,12 @@ function Block1() {
     },
     stroke: {
       colors: [theme.colors.error.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.error.main],
     markers: {
-      size: 0
+      size: 4
     },
     grid: {
       padding: {
@@ -166,12 +166,12 @@ function Block1() {
     },
     stroke: {
       colors: [theme.colors.success.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.success.main],
     markers: {
-      size: 0
+      size: 4
     },
     grid: {
       padding: {
@@ -223,12 +223,12 @@ function Block1() {
     },
     stroke: {
       colors: [theme.colors.info.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.info.main],
     markers: {
-      size: 0
+      size: 4
     },
     grid: {
       padding: {
@@ -267,7 +267,13 @@ function Block1() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.warning.main}`,
@@ -277,9 +283,11 @@ function Block1() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               sx={{
@@ -290,7 +298,11 @@ function Block1() {
             </Typography>
             <Label color="info">{t('New')}</Label>
           </Box>
-          <Box mt={2}>
+          <Box
+            sx={{
+              mt: 2
+            }}
+          >
             <Typography
               component="span"
               sx={{
@@ -315,7 +327,13 @@ function Block1() {
           </Box>
         </CardBorderBottom>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.error.main}`,
@@ -325,9 +343,11 @@ function Block1() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               sx={{
@@ -340,7 +360,6 @@ function Block1() {
               <Typography
                 sx={{
                   fontWeight: 'bold',
-                  textTransform: 'uppercase',
                   fontSize: `${theme.typography.pxToRem(11)}`
                 }}
               >
@@ -348,7 +367,11 @@ function Block1() {
               </Typography>
             </Label>
           </Box>
-          <Box mt={2}>
+          <Box
+            sx={{
+              mt: 2
+            }}
+          >
             <Typography
               component="span"
               sx={{
@@ -373,7 +396,13 @@ function Block1() {
           </Box>
         </CardBorderBottom>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <CardBorderTop
           sx={{
             borderTopColor: `${theme.colors.success.main}`,
@@ -383,9 +412,11 @@ function Block1() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               sx={{
@@ -398,7 +429,11 @@ function Block1() {
               <MoreHorizTwoToneIcon />
             </IconButton>
           </Box>
-          <Box mt={2}>
+          <Box
+            sx={{
+              mt: 2
+            }}
+          >
             <Typography
               component="span"
               sx={{
@@ -423,7 +458,13 @@ function Block1() {
           </Box>
         </CardBorderTop>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <CardBorderTop
           sx={{
             borderTopColor: `${theme.colors.info.main}`,
@@ -433,9 +474,11 @@ function Block1() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               sx={{
@@ -448,7 +491,11 @@ function Block1() {
               <MoreHorizTwoToneIcon />
             </IconButton>
           </Box>
-          <Box mt={2}>
+          <Box
+            sx={{
+              mt: 2
+            }}
+          >
             <Typography
               component="span"
               sx={{

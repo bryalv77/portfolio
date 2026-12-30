@@ -1,3 +1,5 @@
+import { useUrlParam } from 'src/hooks/useUrlParam';
+import type { JSX } from 'react';
 import {
   FC,
   ChangeEvent,
@@ -213,17 +215,15 @@ const applyPagination = (
   return projects.slice(page * limit, page * limit + limit);
 };
 
-const Results: FC<ResultsProps> = ({ projects }) => {
+const Results: FC<ResultsProps> = ({ projects = [] }) => {
   const [selectedItems, setSelectedProjects] = useState<string[]>([]);
   const { t }: { t: any } = useTranslation();
   const { enqueueSnackbar } = useSnackbar();
 
   const [page, setPage] = useState<number>(0);
   const [limit, setLimit] = useState<number>(5);
-  const [query, setQuery] = useState<string>('');
-  const [filters, setFilters] = useState<Filters>({
-    status: null
-  });
+  const [query, setQuery] = useUrlParam('q', '');
+  const [status, setStatus] = useUrlParam('status', 'all');
 
   const projectTags = [
     { title: 'Development' },
@@ -257,16 +257,7 @@ const Results: FC<ResultsProps> = ({ projects }) => {
   };
 
   const handleStatusChange = (e: ChangeEvent<HTMLInputElement>): void => {
-    let value = null;
-
-    if (e.target.value !== 'all') {
-      value = e.target.value;
-    }
-
-    setFilters((prevFilters) => ({
-      ...prevFilters,
-      status: value
-    }));
+    setStatus(e.target.value);
   };
 
   const handleSelectAllProjects = (
@@ -298,20 +289,25 @@ const Results: FC<ResultsProps> = ({ projects }) => {
     setLimit(parseInt(event.target.value));
   };
 
-  const filteredProjects = applyFilters(projects, query, filters);
+  const filteredProjects = applyFilters(projects, query, {
+    status: status === 'all' ? null : (status as ProjectStatus)
+  });
   const paginatedProjects = applyPagination(filteredProjects, page, limit);
   const selectedBulkActions = selectedItems.length > 0;
   const selectedSomeProjects =
     selectedItems.length > 0 && selectedItems.length < projects.length;
   const selectedAllProjects = selectedItems.length === projects.length;
 
-  const [toggleView, setToggleView] = useState<string | null>('table_view');
+  const [view, setView] = useUrlParam('view', 'table_view');
+  const toggleView = view;
 
   const handleViewOrientation = (
     _event: MouseEvent<HTMLElement>,
     newValue: string | null
   ) => {
-    setToggleView(newValue);
+    if (newValue) {
+      setView(newValue);
+    }
   };
 
   const [openConfirmDelete, setOpenConfirmDelete] = useState(false);
@@ -346,29 +342,45 @@ const Results: FC<ResultsProps> = ({ projects }) => {
         }}
       >
         <Grid container spacing={2}>
-          <Grid item xs={12}>
-            <Box p={1}>
+          <Grid size={12}>
+            <Box
+              sx={{
+                p: 1
+              }}
+            >
               <TextField
                 sx={{
                   m: 0
-                }}
-                InputProps={{
-                  startAdornment: (
-                    <InputAdornment position="start">
-                      <SearchTwoToneIcon />
-                    </InputAdornment>
-                  )
                 }}
                 onChange={handleQueryChange}
                 placeholder={t('Search by project name...')}
                 value={query}
                 fullWidth
                 variant="outlined"
+                slotProps={{
+                  input: {
+                    startAdornment: (
+                      <InputAdornment position="start">
+                        <SearchTwoToneIcon />
+                      </InputAdornment>
+                    )
+                  }
+                }}
               />
             </Box>
           </Grid>
-          <Grid item xs={12} sm={6} md={6}>
-            <Box p={1}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6,
+              md: 6
+            }}
+          >
+            <Box
+              sx={{
+                p: 1
+              }}
+            >
               <Autocomplete
                 multiple
                 sx={{
@@ -390,12 +402,22 @@ const Results: FC<ResultsProps> = ({ projects }) => {
               />
             </Box>
           </Grid>
-          <Grid item xs={12} sm={6} md={3}>
-            <Box p={1}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6,
+              md: 3
+            }}
+          >
+            <Box
+              sx={{
+                p: 1
+              }}
+            >
               <FormControl fullWidth variant="outlined">
                 <InputLabel>{t('Status')}</InputLabel>
                 <Select
-                  value={filters.status || 'all'}
+                  value={status}
                   onChange={handleStatusChange}
                   label={t('Status')}
                 >
@@ -409,13 +431,20 @@ const Results: FC<ResultsProps> = ({ projects }) => {
             </Box>
           </Grid>
           <Grid
-            item
-            xs={12}
-            md={3}
-            display="flex"
-            justifyContent={{ xs: 'center', md: 'flex-end' }}
+            size={{
+              xs: 12,
+              md: 3
+            }}
+            sx={{
+              display: 'flex',
+              justifyContent: { xs: 'center', md: 'flex-end' }
+            }}
           >
-            <Box p={1}>
+            <Box
+              sx={{
+                p: 1
+              }}
+            >
               <ToggleButtonGroup
                 value={toggleView}
                 exclusive
@@ -436,16 +465,22 @@ const Results: FC<ResultsProps> = ({ projects }) => {
       {toggleView === 'table_view' && (
         <Card>
           {selectedBulkActions && (
-            <Box p={2}>
+            <Box
+              sx={{
+                p: 2
+              }}
+            >
               <BulkActions />
             </Box>
           )}
           {!selectedBulkActions && (
             <Box
-              p={2}
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                p: 2,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
               <Box>
                 <Typography component="span" variant="subtitle1">
@@ -469,13 +504,13 @@ const Results: FC<ResultsProps> = ({ projects }) => {
           {paginatedProjects.length === 0 ? (
             <>
               <Typography
+                variant="h3"
+                align="center"
                 sx={{
+                  fontWeight: 'normal',
+                  color: 'text.secondary',
                   py: 10
                 }}
-                variant="h3"
-                fontWeight="normal"
-                color="text.secondary"
-                align="center"
               >
                 {t(
                   "We couldn't find any projects matching your search criteria"
@@ -542,7 +577,9 @@ const Results: FC<ResultsProps> = ({ projects }) => {
                             <Typography
                               noWrap
                               variant="subtitle1"
-                              color="text.primary"
+                              sx={{
+                                color: 'text.primary'
+                              }}
                             >
                               {t('Due')}
                               <b>
@@ -556,13 +593,23 @@ const Results: FC<ResultsProps> = ({ projects }) => {
                                 )}
                               </b>
                             </Typography>
-                            <Typography noWrap color="text.secondary">
+                            <Typography
+                              noWrap
+                              sx={{
+                                color: 'text.secondary'
+                              }}
+                            >
                               {t('Started')}:{' '}
                               {format(project.dueDate, 'MMMM dd yyyy')}
                             </Typography>
                           </TableCell>
                           <TableCell>
-                            <Box display="flex" justifyContent="flex-start">
+                            <Box
+                              sx={{
+                                display: 'flex',
+                                justifyContent: 'flex-start'
+                              }}
+                            >
                               {project.memberIds.length > 0 && (
                                 <AvatarGroup max={4}>
                                   {project.memberIds.map((member) => (
@@ -589,10 +636,10 @@ const Results: FC<ResultsProps> = ({ projects }) => {
                           <TableCell align="center">
                             <Box
                               sx={{
+                                display: 'flex',
+                                alignItems: 'center',
                                 minWidth: 175
                               }}
-                              display="flex"
-                              alignItems="center"
                             >
                               <LinearProgress
                                 sx={{
@@ -636,7 +683,11 @@ const Results: FC<ResultsProps> = ({ projects }) => {
                   </TableBody>
                 </Table>
               </TableContainer>
-              <Box p={2}>
+              <Box
+                sx={{
+                  p: 2
+                }}
+              >
                 <TablePagination
                   component="div"
                   count={filteredProjects.length}
@@ -661,12 +712,19 @@ const Results: FC<ResultsProps> = ({ projects }) => {
               }}
             >
               <Box
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between'
+                }}
               >
                 <>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Tooltip
                       arrow
                       placement="top"
@@ -680,7 +738,12 @@ const Results: FC<ResultsProps> = ({ projects }) => {
                     </Tooltip>
                   </Box>
                   {selectedBulkActions && (
-                    <Box flex={1} pl={2}>
+                    <Box
+                      sx={{
+                        flex: 1,
+                        pl: 2
+                      }}
+                    >
                       <BulkActions />
                     </Box>
                   )}
@@ -701,13 +764,13 @@ const Results: FC<ResultsProps> = ({ projects }) => {
           )}
           {paginatedProjects.length === 0 ? (
             <Typography
+              variant="h3"
+              align="center"
               sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary',
                 py: 10
               }}
-              variant="h3"
-              fontWeight="normal"
-              color="text.secondary"
-              align="center"
             >
               {t("We couldn't find any projects matching your search criteria")}
             </Typography>
@@ -718,7 +781,14 @@ const Results: FC<ResultsProps> = ({ projects }) => {
                   const isProjectSelected = selectedItems.includes(project.id);
 
                   return (
-                    <Grid item xs={12} sm={6} md={4} key={project.name}>
+                    <Grid
+                      key={project.name}
+                      size={{
+                        xs: 12,
+                        sm: 6,
+                        md: 4
+                      }}
+                    >
                       <CardWrapper
                         className={clsx({
                           'Mui-selected': isProjectSelected
@@ -731,12 +801,14 @@ const Results: FC<ResultsProps> = ({ projects }) => {
                           }}
                         >
                           <Box
-                            pl={2}
-                            py={1}
-                            pr={1}
-                            display="flex"
-                            alignItems="center"
-                            justifyContent="space-between"
+                            sx={{
+                              pl: 2,
+                              py: 1,
+                              pr: 1,
+                              display: 'flex',
+                              alignItems: 'center',
+                              justifyContent: 'space-between'
+                            }}
                           >
                             <Box>
                               <Typography component="span">
@@ -766,7 +838,11 @@ const Results: FC<ResultsProps> = ({ projects }) => {
                             image={project.screenshot}
                           />
                           <Divider />
-                          <Box p={2}>
+                          <Box
+                            sx={{
+                              p: 2
+                            }}
+                          >
                             {getProjectStatusLabel(project.status)}
 
                             <Typography
@@ -784,10 +860,12 @@ const Results: FC<ResultsProps> = ({ projects }) => {
                             </Typography>
                           </Box>
                           <Box
-                            px={2}
-                            display="flex"
-                            alignItems="flex-end"
-                            justifyContent="space-between"
+                            sx={{
+                              px: 2,
+                              display: 'flex',
+                              alignItems: 'flex-end',
+                              justifyContent: 'space-between'
+                            }}
                           >
                             <Box>
                               <Typography variant="subtitle2">
@@ -814,7 +892,14 @@ const Results: FC<ResultsProps> = ({ projects }) => {
                             </Box>
                           </Box>
 
-                          <Box px={2} pb={2} display="flex" alignItems="center">
+                          <Box
+                            sx={{
+                              px: 2,
+                              pb: 2,
+                              display: 'flex',
+                              alignItems: 'center'
+                            }}
+                          >
                             <LinearProgress
                               sx={{
                                 flex: 1,
@@ -830,12 +915,19 @@ const Results: FC<ResultsProps> = ({ projects }) => {
                           </Box>
                           <Divider />
                           <Box
-                            p={2}
-                            display="flex"
-                            alignItems="center"
-                            justifyContent="space-between"
+                            sx={{
+                              p: 2,
+                              display: 'flex',
+                              alignItems: 'center',
+                              justifyContent: 'space-between'
+                            }}
                           >
-                            <Box display="flex" justifyContent="flex-start">
+                            <Box
+                              sx={{
+                                display: 'flex',
+                                justifyContent: 'flex-start'
+                              }}
+                            >
                               {project.memberIds.length > 0 && (
                                 <AvatarGroup max={4}>
                                   {project.memberIds.map((member) => (
@@ -926,12 +1018,12 @@ const Results: FC<ResultsProps> = ({ projects }) => {
           <Typography
             align="center"
             variant="h4"
-            fontWeight="normal"
-            color="text.secondary"
+            gutterBottom
             sx={{
+              fontWeight: 'normal',
+              color: 'text.secondary',
               my: 5
             }}
-            gutterBottom
           >
             {t(
               'Choose between table or grid views for displaying the projects list.'
@@ -944,16 +1036,18 @@ const Results: FC<ResultsProps> = ({ projects }) => {
         open={openConfirmDelete}
         maxWidth="sm"
         fullWidth
-        TransitionComponent={Transition}
         keepMounted
         onClose={closeConfirmDelete}
+        slots={{ transition: Transition }}
       >
         <Box
-          display="flex"
-          alignItems="center"
-          justifyContent="center"
-          flexDirection="column"
-          p={5}
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            flexDirection: 'column',
+            p: 5
+          }}
         >
           <AvatarError>
             <CloseIcon />
@@ -972,14 +1066,14 @@ const Results: FC<ResultsProps> = ({ projects }) => {
 
           <Typography
             align="center"
+            variant="h4"
             sx={{
+              fontWeight: 'normal',
+              color: 'text.secondary',
               pt: 2,
               pb: 4,
               px: 6
             }}
-            fontWeight="normal"
-            color="text.secondary"
-            variant="h4"
           >
             {t("You won't be able to revert after deletion")}
           </Typography>
@@ -1015,10 +1109,6 @@ const Results: FC<ResultsProps> = ({ projects }) => {
 
 Results.propTypes = {
   projects: PropTypes.array.isRequired
-};
-
-Results.defaultProps = {
-  projects: []
 };
 
 export default Results;

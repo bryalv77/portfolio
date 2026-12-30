@@ -26,70 +26,158 @@ function DashboardCommerceContent() {
       </PageTitleWrapper>
 
       <Grid
-        sx={{ px: 4 }}
         container
         direction="row"
-        justifyContent="center"
-        alignItems="stretch"
         spacing={3}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch',
+          px: 4
+        }}
       >
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Grid
             container
             direction="row"
-            justifyContent="center"
-            alignItems="stretch"
             spacing={3}
+            sx={{
+              justifyContent: 'center',
+              alignItems: 'stretch'
+            }}
           >
-            <Grid item lg={3} sm={6} xs={12}>
+            <Grid
+              size={{
+                lg: 3,
+                sm: 6,
+                xs: 12
+              }}
+            >
               <GrossSales />
             </Grid>
-            <Grid item lg={3} sm={6} xs={12}>
+            <Grid
+              size={{
+                lg: 3,
+                sm: 6,
+                xs: 12
+              }}
+            >
               <Customers />
             </Grid>
-            <Grid item lg={3} sm={6} xs={12}>
+            <Grid
+              size={{
+                lg: 3,
+                sm: 6,
+                xs: 12
+              }}
+            >
               <Orders />
             </Grid>
-            <Grid item lg={3} sm={6} xs={12}>
+            <Grid
+              size={{
+                lg: 3,
+                sm: 6,
+                xs: 12
+              }}
+            >
               <Refunds />
             </Grid>
           </Grid>
         </Grid>
-        <Grid item md={6} lg={7} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            lg: 7,
+            xs: 12
+          }}
+        >
           <VisitorsOverview />
         </Grid>
-        <Grid item md={6} lg={5} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            lg: 5,
+            xs: 12
+          }}
+        >
           <RecentTransactions />
         </Grid>
-        <Grid item lg={5} xs={12}>
+        <Grid
+          size={{
+            lg: 5,
+            xs: 12
+          }}
+        >
           <Grid
             container
             direction="row"
-            justifyContent="center"
-            alignItems="stretch"
             spacing={3}
+            sx={{
+              justifyContent: 'center',
+              alignItems: 'stretch'
+            }}
           >
-            <Grid item lg={12} md={6} xs={12}>
+            <Grid
+              size={{
+                lg: 12,
+                md: 6,
+                xs: 12
+              }}
+            >
               <FullReport />
             </Grid>
-            <Grid item lg={12} md={6} xs={12}>
+            <Grid
+              size={{
+                lg: 12,
+                md: 6,
+                xs: 12
+              }}
+            >
               <SalesByCategory />
             </Grid>
           </Grid>
         </Grid>
-        <Grid item lg={7} xs={12}>
+        <Grid
+          size={{
+            lg: 7,
+            xs: 12
+          }}
+        >
           <TopProducts />
         </Grid>
-        <Grid item md={6} lg={7} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            lg: 7,
+            xs: 12
+          }}
+        >
           <MonthlyComparison />
         </Grid>
-        <Grid item md={6} lg={5} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            lg: 5,
+            xs: 12
+          }}
+        >
           <MonthlyGoals />
         </Grid>
-        <Grid item md={6} lg={5} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            lg: 5,
+            xs: 12
+          }}
+        >
           <SalesByCountry />
         </Grid>
-        <Grid item md={6} lg={7} xs={12}>
+        <Grid
+          size={{
+            md: 6,
+            lg: 7,
+            xs: 12
+          }}
+        >
           <Traffic />
         </Grid>
       </Grid>

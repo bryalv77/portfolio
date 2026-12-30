@@ -99,7 +99,7 @@ function Block3() {
     stroke: {
       show: true,
       colors: [theme.colors.warning.main, theme.colors.primary.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     legend: {
@@ -236,14 +236,26 @@ function Block3() {
         }}
       >
         <Grid container spacing={6}>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
               <Typography variant="h4">{t('Orders')}</Typography>
-              <Typography variant="h6" fontWeight="bold">
+              <Typography
+                variant="h6"
+                sx={{
+                  fontWeight: 'bold'
+                }}
+              >
                 <Text color="error">678</Text>
               </Typography>
             </Box>
@@ -255,26 +267,50 @@ function Block3() {
               value={34}
             />
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
-              <Typography variant="body2" color="text.secondary">
+              <Typography
+                variant="body2"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 {t('Target')}
               </Typography>
-              <Typography variant="body2" color="text.secondary">
+              <Typography
+                variant="body2"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 100%
               </Typography>
             </Box>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
               <Typography variant="h4">{t('Customers')}</Typography>
-              <Typography variant="h6" fontWeight="bold">
+              <Typography
+                variant="h6"
+                sx={{
+                  fontWeight: 'bold'
+                }}
+              >
                 <Text color="error">853</Text>
               </Typography>
             </Box>
@@ -286,14 +322,26 @@ function Block3() {
               value={78}
             />
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
-              <Typography variant="body2" color="text.secondary">
+              <Typography
+                variant="body2"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 {t('Target')}
               </Typography>
-              <Typography variant="body2" color="text.secondary">
+              <Typography
+                variant="body2"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 100%
               </Typography>
             </Box>

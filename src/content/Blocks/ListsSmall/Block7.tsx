@@ -18,7 +18,7 @@ import {
 import { useTranslation } from 'react-i18next';
 import Scrollbar from 'src/components/Scrollbar';
 import ArrowForwardTwoToneIcon from '@mui/icons-material/ArrowForwardTwoTone';
-import AutoAwesomeMosaicTwoToneIcon from '@mui/icons-material/AutoAwesomeMosaicTwoTone';
+import ArticleTwoToneIcon from '@mui/icons-material/ArticleTwoTone';
 import ContactPhoneTwoToneIcon from '@mui/icons-material/ContactPhoneTwoTone';
 import EvStationTwoToneIcon from '@mui/icons-material/EvStationTwoTone';
 import KeyboardArrowRightTwoToneIcon from '@mui/icons-material/KeyboardArrowRightTwoTone';
@@ -48,7 +48,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
-    text-transform: uppercase;
     border-radius: ${theme.general.borderRadiusSm};
     padding: ${theme.spacing(0.5, 1)};
   `
@@ -61,10 +60,12 @@ function Block7() {
   return (
     <Card>
       <Box
-        p={2.5}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          p: 2.5,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography gutterBottom variant="h4">
@@ -157,7 +158,7 @@ function Block7() {
                     height: 58
                   }}
                 >
-                  <AutoAwesomeMosaicTwoToneIcon />
+                  <ArticleTwoToneIcon />
                 </Avatar>
               </ListItemAvatar>
               <ListItemText
@@ -172,9 +173,9 @@ function Block7() {
                   >
                     {t('Finance')}
                     <LabelWrapper
-                      ml={1}
-                      component="span"
+                      as="span"
                       sx={{
+                        ml: 1,
                         background: `${alpha(theme.colors.info.light, 0.2)}`,
                         color: `${theme.colors.info.main}`
                       }}
@@ -231,9 +232,9 @@ function Block7() {
                   >
                     {t('Images')}
                     <LabelWrapper
-                      ml={1}
-                      component="span"
+                      as="span"
                       sx={{
+                        ml: 1,
                         background: `${alpha(theme.colors.error.light, 0.2)}`,
                         color: `${theme.colors.error.main}`
                       }}
@@ -339,9 +340,9 @@ function Block7() {
                   >
                     {t('Accounts')}
                     <LabelWrapper
-                      ml={1}
-                      component="span"
+                      as="span"
                       sx={{
+                        ml: 1,
                         background: `${alpha(theme.colors.warning.light, 0.2)}`,
                         color: `${theme.colors.warning.main}`
                       }}
@@ -365,14 +366,13 @@ function Block7() {
       </Box>
       <Divider />
       <Box
-        p={2}
         sx={{
+          p: 2,
           textAlign: 'center'
         }}
       >
         <Button
           sx={{
-            textTransform: 'uppercase',
             fontSize: `${theme.typography.pxToRem(12)}`
           }}
           variant="contained"

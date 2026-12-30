@@ -30,7 +30,12 @@ function Block2() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             background: `${theme.colors.gradients.blue4}`,
@@ -85,15 +90,18 @@ function Block2() {
                   )}`
                 }}
               >
-                You can build unlimited layout styles using any of the 500+
-                included components and elements. This is a powerful and unique
-                template for all modern web technologies.
+                Sample card content.
               </Typography>
             </Box>
           </CardActionArea>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <CardHover
           sx={{
             display: 'flex',
@@ -148,14 +156,17 @@ function Block2() {
                 )}`
               }}
             >
-              You can build unlimited layout styles using any of the 500+
-              included components and elements. This is a powerful and unique
-              template for all modern web technologies.
+              Sample card content.
             </Typography>
           </Box>
         </CardHover>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             display: 'flex',
@@ -205,9 +216,7 @@ function Block2() {
                 )}`
               }}
             >
-              You can build unlimited layout styles using any of the 500+
-              included components and elements. This is a powerful and unique
-              template for all modern web technologies.
+              Sample card content.
             </Typography>
           </Box>
         </Card>

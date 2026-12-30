@@ -60,15 +60,6 @@ function WatchListColumn() {
       }
     },
     fill: {
-      gradient: {
-        shade: 'light',
-        type: 'vertical',
-        shadeIntensity: 0.1,
-        inverseColors: false,
-        opacityFrom: 0.8,
-        opacityTo: 0,
-        stops: [0, 100]
-      }
     },
     colors: [theme.colors.primary.main],
     dataLabels: {
@@ -148,11 +139,18 @@ function WatchListColumn() {
     <Grid
       container
       direction="row"
-      justifyContent="center"
-      alignItems="stretch"
       spacing={3}
+      sx={{
+        justifyContent: 'center',
+        alignItems: 'stretch'
+      }}
     >
-      <Grid item md={4} xs={12}>
+      <Grid
+        size={{
+          md: 4,
+          xs: 12
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible'
@@ -163,7 +161,12 @@ function WatchListColumn() {
               p: 3
             }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarWrapper>
                 <img
                   alt="BTC"
@@ -210,8 +213,8 @@ function WatchListColumn() {
               <Label color="success">+$500</Label>
               <Typography
                 variant="body2"
-                color="text.secondary"
                 sx={{
+                  color: 'text.secondary',
                   pl: 1
                 }}
               >
@@ -227,7 +230,12 @@ function WatchListColumn() {
           />
         </Card>
       </Grid>
-      <Grid item md={4} xs={12}>
+      <Grid
+        size={{
+          md: 4,
+          xs: 12
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible'
@@ -238,7 +246,12 @@ function WatchListColumn() {
               p: 3
             }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarWrapper>
                 <img
                   alt="ETH"
@@ -285,8 +298,8 @@ function WatchListColumn() {
               <Label color="error">-$90</Label>
               <Typography
                 variant="body2"
-                color="text.secondary"
                 sx={{
+                  color: 'text.secondary',
                   pl: 1
                 }}
               >
@@ -302,7 +315,12 @@ function WatchListColumn() {
           />
         </Card>
       </Grid>
-      <Grid item md={4} xs={12}>
+      <Grid
+        size={{
+          md: 4,
+          xs: 12
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible'
@@ -313,7 +331,12 @@ function WatchListColumn() {
               p: 3
             }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarWrapper>
                 <img
                   alt="ADA"
@@ -360,8 +383,8 @@ function WatchListColumn() {
               <Label color="error">-$5</Label>
               <Typography
                 variant="body2"
-                color="text.secondary"
                 sx={{
+                  color: 'text.secondary',
                   pl: 1
                 }}
               >

@@ -94,7 +94,7 @@ function PowerConsumption() {
     stroke: {
       show: true,
       colors: [theme.colors.warning.main, theme.colors.primary.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     legend: {
@@ -164,7 +164,7 @@ function PowerConsumption() {
     stroke: {
       show: true,
       colors: [theme.colors.info.main, theme.colors.info.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     legend: {
@@ -225,7 +225,7 @@ function PowerConsumption() {
     stroke: {
       show: true,
       colors: [theme.colors.success.main, theme.colors.success.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     legend: {
@@ -282,10 +282,12 @@ function PowerConsumption() {
   return (
     <>
       <Box
-        mb={2}
-        display="flex"
-        justifyContent="space-between"
-        alignItems="center"
+        sx={{
+          mb: 2,
+          display: 'flex',
+          justifyContent: 'space-between',
+          alignItems: 'center'
+        }}
       >
         <Typography variant="h3">{t('Power consumption')}</Typography>
         <Box>
@@ -338,16 +340,29 @@ function PowerConsumption() {
       </Box>
       <Card>
         <Box
-          display="flex"
-          justifyContent="space-between"
-          p={3}
-          alignItems="center"
+          sx={{
+            display: 'flex',
+            justifyContent: 'space-between',
+            p: 3,
+            alignItems: 'center'
+          }}
         >
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <ElectricalServicesTwoToneIconWrapper />
             <Typography variant="h4">{t('Total energy saving')}</Typography>
           </Box>
-          <Typography fontWeight="bold">{t('65% capacity')}</Typography>
+          <Typography
+            sx={{
+              fontWeight: 'bold'
+            }}
+          >
+            {t('65% capacity')}
+          </Typography>
         </Box>
         {location === 'Daily' && (
           <Chart

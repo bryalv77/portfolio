@@ -1,3 +1,5 @@
+import TextField from '@mui/material/TextField';
+import ListItemButton from '@mui/material/ListItemButton';
 import { forwardRef, Ref, useState, ReactElement, ChangeEvent } from 'react';
 import {
   Avatar,
@@ -7,9 +9,7 @@ import {
   InputAdornment,
   lighten,
   List,
-  ListItem,
   ListItemAvatar,
-  TextField,
   useTheme,
   Typography,
   Dialog,
@@ -74,7 +74,6 @@ const SearchInputWrapperButton = styled(Button)(
 const BtnControl = styled(Box)(
   ({ theme }) => `
   font-weight: bold;
-  text-transform: uppercase;
   font-size: 11px !important;
   background: ${alpha(theme.colors.alpha.white[100], 0.8)};
   color: ${theme.colors.alpha.black[100]};
@@ -134,24 +133,26 @@ function HeaderSearch() {
 
       <DialogWrapper
         open={open}
-        TransitionComponent={Transition}
         keepMounted
         maxWidth="sm"
         fullWidth
         scroll="paper"
         onClose={handleClose}
+        slots={{ transition: Transition }}
       >
         <DialogTitleWrapper>
           <SearchInputWrapper
             value={searchValue}
             autoFocus
             onChange={handleSearchChange}
-            InputProps={{
-              startAdornment: (
-                <InputAdornment position="start">
-                  <SearchTwoToneIcon />
-                </InputAdornment>
-              )
+            slotProps={{
+              input: {
+                startAdornment: (
+                  <InputAdornment position="start">
+                    <SearchTwoToneIcon />
+                  </InputAdornment>
+                )
+              }
             }}
             placeholder={t('Search terms here...')}
             fullWidth
@@ -164,11 +165,11 @@ function HeaderSearch() {
             <>
               <Box
                 sx={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
                   pt: 0,
                   pb: 1
                 }}
-                display="flex"
-                justifyContent="space-between"
               >
                 <Typography variant="body2" component="span">
                   {t('Recent searches')}{' '}
@@ -183,17 +184,29 @@ function HeaderSearch() {
                 }}
               />
               <List disablePadding>
-                <ListItem
-                  button
+                <ListItemButton
                   sx={{
                     my: 1
                   }}
                 >
-                  <Box mr={2}>
+                  <Box
+                    sx={{
+                      mr: 2
+                    }}
+                  >
                     <FindInPageTwoToneIcon />
                   </Box>
-                  <Box flex={1}>
-                    <Box display="flex" justifyContent="space-between">
+                  <Box
+                    sx={{
+                      flex: 1
+                    }}
+                  >
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        justifyContent: 'space-between'
+                      }}
+                    >
                       <Link
                         href="#"
                         sx={{
@@ -217,18 +230,30 @@ function HeaderSearch() {
                     </Typography>
                   </Box>
                   <ChevronRightTwoToneIcon />
-                </ListItem>
-                <ListItem
-                  button
+                </ListItemButton>
+                <ListItemButton
                   sx={{
                     my: 1
                   }}
                 >
-                  <Box mr={2}>
+                  <Box
+                    sx={{
+                      mr: 2
+                    }}
+                  >
                     <FindInPageTwoToneIcon />
                   </Box>
-                  <Box flex={1}>
-                    <Box display="flex" justifyContent="space-between">
+                  <Box
+                    sx={{
+                      flex: 1
+                    }}
+                  >
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        justifyContent: 'space-between'
+                      }}
+                    >
                       <Link
                         href="#"
                         sx={{
@@ -252,18 +277,30 @@ function HeaderSearch() {
                     </Typography>
                   </Box>
                   <ChevronRightTwoToneIcon />
-                </ListItem>
-                <ListItem
-                  button
+                </ListItemButton>
+                <ListItemButton
                   sx={{
                     my: 1
                   }}
                 >
-                  <Box mr={2}>
+                  <Box
+                    sx={{
+                      mr: 2
+                    }}
+                  >
                     <FindInPageTwoToneIcon />
                   </Box>
-                  <Box flex={1}>
-                    <Box display="flex" justifyContent="space-between">
+                  <Box
+                    sx={{
+                      flex: 1
+                    }}
+                  >
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        justifyContent: 'space-between'
+                      }}
+                    >
                       <Link
                         href="#"
                         sx={{
@@ -287,7 +324,7 @@ function HeaderSearch() {
                     </Typography>
                   </Box>
                   <ChevronRightTwoToneIcon />
-                </ListItem>
+                </ListItemButton>
               </List>
               <Divider
                 sx={{
@@ -308,11 +345,11 @@ function HeaderSearch() {
             <>
               <Box
                 sx={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
                   pt: 0,
                   pb: 1
                 }}
-                display="flex"
-                justifyContent="space-between"
               >
                 <Typography variant="body2" component="span">
                   {t('Search results for')}{' '}
@@ -336,8 +373,7 @@ function HeaderSearch() {
                 }}
               />
               <List disablePadding>
-                <ListItem
-                  button
+                <ListItemButton
                   sx={{
                     my: 1
                   }}
@@ -358,8 +394,17 @@ function HeaderSearch() {
                       </Avatar>
                     </ListItemAvatar>
                   </Box>
-                  <Box flex={1}>
-                    <Box display="flex" justifyContent="space-between">
+                  <Box
+                    sx={{
+                      flex: 1
+                    }}
+                  >
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        justifyContent: 'space-between'
+                      }}
+                    >
                       <Link
                         href="#"
                         sx={{
@@ -383,15 +428,14 @@ function HeaderSearch() {
                     </Typography>
                   </Box>
                   <ChevronRightTwoToneIcon />
-                </ListItem>
+                </ListItemButton>
                 <Divider
                   sx={{
                     my: 1
                   }}
                   component="li"
                 />
-                <ListItem
-                  button
+                <ListItemButton
                   sx={{
                     my: 1
                   }}
@@ -412,8 +456,17 @@ function HeaderSearch() {
                       </Avatar>
                     </ListItemAvatar>
                   </Box>
-                  <Box flex={1}>
-                    <Box display="flex" justifyContent="space-between">
+                  <Box
+                    sx={{
+                      flex: 1
+                    }}
+                  >
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        justifyContent: 'space-between'
+                      }}
+                    >
                       <Link
                         href="#"
                         sx={{
@@ -437,15 +490,14 @@ function HeaderSearch() {
                     </Typography>
                   </Box>
                   <ChevronRightTwoToneIcon />
-                </ListItem>
+                </ListItemButton>
                 <Divider
                   sx={{
                     my: 1
                   }}
                   component="li"
                 />
-                <ListItem
-                  button
+                <ListItemButton
                   sx={{
                     my: 1
                   }}
@@ -466,8 +518,17 @@ function HeaderSearch() {
                       </Avatar>
                     </ListItemAvatar>
                   </Box>
-                  <Box flex={1}>
-                    <Box display="flex" justifyContent="space-between">
+                  <Box
+                    sx={{
+                      flex: 1
+                    }}
+                  >
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        justifyContent: 'space-between'
+                      }}
+                    >
                       <Link
                         href="#"
                         sx={{
@@ -491,7 +552,7 @@ function HeaderSearch() {
                     </Typography>
                   </Box>
                   <ChevronRightTwoToneIcon />
-                </ListItem>
+                </ListItemButton>
               </List>
             </>
           )}

@@ -8,18 +8,26 @@ function ContactSupport() {
   return (
     <>
       <Head>
-        <title>Contact Support - Tokyo White NextJS Typescript Admin Dashboard</title>
+        <title>
+          Contact Support - Tokyo White NextJS Typescript Admin Dashboard
+        </title>
       </Head>
       <Container maxWidth={false}>
         <Grid container spacing={4}>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <PageHeader heading="Contact Support" subheading="" />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Typography sx={{ mb: 2 }} variant="h2">
               Support Tickets
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               If you need help you can open a support ticket by sending an email
               to <code>support@bloomui.freshdesk.com</code>
             </Typography>

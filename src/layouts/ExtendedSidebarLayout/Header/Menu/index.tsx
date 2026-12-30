@@ -31,7 +31,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
   font-size: ${theme.typography.pxToRem(10)};
   font-weight: bold;
-  text-transform: uppercase;
   border-radius: ${theme.general.borderRadiusSm};
   padding: ${theme.spacing(0.5, 1, 0.4)};
 `
@@ -258,12 +257,12 @@ function HeaderMenu() {
       >
         <Box
           sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
             p: 2,
             background: alpha(theme.colors.alpha.black[100], 0.06)
           }}
-          display="flex"
-          alignItems="center"
-          justifyContent="space-between"
         >
           <Box>
             <Typography
@@ -293,17 +292,21 @@ function HeaderMenu() {
         <Stack
           direction={{ xs: 'column', sm: 'row' }}
           divider={<Divider orientation="vertical" flexItem />}
-          justifyContent="stretch"
-          alignItems="stretch"
           spacing={0}
+          sx={{
+            justifyContent: 'stretch',
+            alignItems: 'stretch'
+          }}
         >
           <MenuListWrapperSecondary disablePadding>
             <MenuItem selected>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Automation')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
               <ChevronRightTwoToneIcon
                 sx={{
@@ -314,12 +317,19 @@ function HeaderMenu() {
             </MenuItem>
             <MenuItem>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Analytics')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <DotLegend
                   style={{
                     background: `${theme.colors.success.main}`
@@ -336,10 +346,12 @@ function HeaderMenu() {
             </MenuItem>
             <MenuItem disabled>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Banking')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
               <ChevronRightTwoToneIcon
                 sx={{
@@ -350,10 +362,12 @@ function HeaderMenu() {
             </MenuItem>
             <MenuItem>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Commerce')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
               <ChevronRightTwoToneIcon
                 sx={{
@@ -364,10 +378,12 @@ function HeaderMenu() {
             </MenuItem>
             <MenuItem>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Crypto')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
               <ChevronRightTwoToneIcon
                 sx={{
@@ -380,10 +396,12 @@ function HeaderMenu() {
           <MenuListWrapperSuccess disablePadding>
             <MenuItem selected>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Finance')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
               <ChevronRightTwoToneIcon
                 sx={{
@@ -394,14 +412,21 @@ function HeaderMenu() {
             </MenuItem>
             <MenuItem>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Fitness')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <LabelWrapper
-                  component="span"
+                  as="span"
                   sx={{
                     background: `${theme.colors.primary.main}`,
                     color: `${theme.palette.getContrastText(
@@ -422,10 +447,12 @@ function HeaderMenu() {
             </MenuItem>
             <MenuItem disabled>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Healthcare')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
               <ChevronRightTwoToneIcon
                 sx={{
@@ -436,10 +463,12 @@ function HeaderMenu() {
             </MenuItem>
             <MenuItem>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Helpdesk')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
               <ChevronRightTwoToneIcon
                 sx={{
@@ -450,10 +479,12 @@ function HeaderMenu() {
             </MenuItem>
             <MenuItem>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Learning')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
               <ChevronRightTwoToneIcon
                 sx={{
@@ -466,10 +497,12 @@ function HeaderMenu() {
           <MenuListWrapperError disablePadding>
             <MenuItem selected>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Calendar')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
               <ChevronRightTwoToneIcon
                 sx={{
@@ -480,10 +513,12 @@ function HeaderMenu() {
             </MenuItem>
             <MenuItem>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('File Manager')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
               <ChevronRightTwoToneIcon
                 sx={{
@@ -495,10 +530,12 @@ function HeaderMenu() {
             </MenuItem>
             <MenuItem disabled>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Jobs Platform')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
               <ChevronRightTwoToneIcon
                 sx={{
@@ -509,12 +546,19 @@ function HeaderMenu() {
             </MenuItem>
             <MenuItem>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Messenger')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <DotLegend
                   style={{
                     background: `${theme.colors.primary.main}`
@@ -530,10 +574,12 @@ function HeaderMenu() {
             </MenuItem>
             <MenuItem>
               <ListItemText
-                primaryTypographyProps={{
-                  variant: 'h5'
-                }}
                 primary={t('Projects Board')}
+                slotProps={{
+                  primary: {
+                    variant: 'h5'
+                  }
+                }}
               />
               <ChevronRightTwoToneIcon
                 sx={{
@@ -577,15 +623,15 @@ function HeaderMenu() {
       >
         <Box
           sx={{
+            p: 3,
             maxWidth: 400
           }}
-          p={3}
         >
           <Typography
             variant="h4"
             gutterBottom
-            textAlign="center"
             sx={{
+              textAlign: 'center',
               color: theme.colors.alpha.trueWhite[100],
               fontSize: theme.typography.pxToRem(18)
             }}
@@ -594,15 +640,26 @@ function HeaderMenu() {
           </Typography>
           <Typography
             variant="subtitle2"
-            textAlign="center"
             sx={{
+              textAlign: 'center',
               color: theme.colors.alpha.trueWhite[70]
             }}
           >
             {t("This is just a menu example we've created")}
           </Typography>
-          <Grid container mt={1} spacing={2}>
-            <Grid item xs={12} sm={6}>
+          <Grid
+            container
+            spacing={2}
+            sx={{
+              mt: 1
+            }}
+          >
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Card>
                 <CardActionAreaWrapper
                   sx={{
@@ -620,7 +677,12 @@ function HeaderMenu() {
                 </CardActionAreaWrapper>
               </Card>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Card>
                 <CardActionAreaWrapper
                   sx={{
@@ -638,7 +700,12 @@ function HeaderMenu() {
                 </CardActionAreaWrapper>
               </Card>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Card>
                 <CardActionAreaWrapper
                   sx={{
@@ -656,7 +723,12 @@ function HeaderMenu() {
                 </CardActionAreaWrapper>
               </Card>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Card>
                 <CardActionAreaWrapper
                   sx={{

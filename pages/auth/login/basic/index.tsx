@@ -105,27 +105,23 @@ function LoginBasic() {
                 >
                   {t('Sign in')}
                 </Typography>
-                <Typography
-                  variant="h4"
-                  color="text.secondary"
-                  fontWeight="normal"
-                  sx={{
-                    mb: 3
-                  }}
-                >
-                  {t('Fill in the fields below to sign into your account.')}
-                </Typography>
               </Box>
               {method === 'Auth0' && <LoginAuth0 />}
               {method === 'FirebaseAuth' && <LoginFirebaseAuth />}
               {method === 'JWT' && <LoginJWT />}
               {method === 'Amplify' && <LoginAmplify />}
-              <Box my={4}>
+              <Box
+                sx={{
+                  my: 4
+                }}
+              >
                 <Typography
                   component="span"
                   variant="subtitle2"
-                  color="text.primary"
-                  fontWeight="bold"
+                  sx={{
+                    color: 'text.primary',
+                    fontWeight: 'bold'
+                  }}
                 >
                   {t('Don’t have an account, yet?')}
                 </Typography>{' '}

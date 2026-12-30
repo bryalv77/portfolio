@@ -9,23 +9,25 @@ function Block12() {
   return (
     <>
       <Grid container spacing={4}>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Card>
             <Stack
               direction={{ xs: 'column', md: 'row' }}
               divider={<Divider orientation="vertical" flexItem />}
-              justifyContent="center"
-              alignItems="center"
               spacing={0}
+              sx={{
+                justifyContent: 'center',
+                alignItems: 'center'
+              }}
             >
               <Box
                 sx={{
+                  p: 3,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
                   width: '100%'
                 }}
-                p={3}
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
               >
                 <Box>
                   <Typography gutterBottom variant="h4">
@@ -41,12 +43,12 @@ function Block12() {
               </Box>
               <Box
                 sx={{
+                  p: 3,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
                   width: '100%'
                 }}
-                p={3}
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
               >
                 <Box>
                   <Typography gutterBottom variant="h4">
@@ -62,12 +64,12 @@ function Block12() {
               </Box>
               <Box
                 sx={{
+                  p: 3,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
                   width: '100%'
                 }}
-                p={3}
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
               >
                 <Box>
                   <Typography gutterBottom variant="h4">
@@ -86,18 +88,20 @@ function Block12() {
             <Stack
               direction={{ xs: 'column', md: 'row' }}
               divider={<Divider orientation="vertical" flexItem />}
-              justifyContent="center"
-              alignItems="center"
               spacing={0}
+              sx={{
+                justifyContent: 'center',
+                alignItems: 'center'
+              }}
             >
               <Box
                 sx={{
+                  p: 3,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
                   width: '100%'
                 }}
-                p={3}
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
               >
                 <Box>
                   <Typography gutterBottom variant="h4">
@@ -113,12 +117,12 @@ function Block12() {
               </Box>
               <Box
                 sx={{
+                  p: 3,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
                   width: '100%'
                 }}
-                p={3}
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
               >
                 <Box>
                   <Typography gutterBottom variant="h4">
@@ -134,12 +138,12 @@ function Block12() {
               </Box>
               <Box
                 sx={{
+                  p: 3,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
                   width: '100%'
                 }}
-                p={3}
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
               >
                 <Box>
                   <Typography gutterBottom variant="h4">
@@ -156,23 +160,25 @@ function Block12() {
             </Stack>
           </Card>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Card>
             <Stack
               direction={{ xs: 'column', sm: 'row' }}
               divider={<Divider orientation="vertical" flexItem />}
-              justifyContent="center"
-              alignItems="center"
               spacing={0}
+              sx={{
+                justifyContent: 'center',
+                alignItems: 'center'
+              }}
             >
               <Box
                 sx={{
+                  p: 3,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
                   width: '100%'
                 }}
-                p={3}
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
               >
                 <Box>
                   <Typography gutterBottom variant="h4">
@@ -188,12 +194,12 @@ function Block12() {
               </Box>
               <Box
                 sx={{
+                  p: 3,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
                   width: '100%'
                 }}
-                p={3}
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
               >
                 <Box>
                   <Typography gutterBottom variant="h4">

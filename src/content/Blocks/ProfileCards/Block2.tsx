@@ -29,7 +29,6 @@ const Label = styled(Box)(
   ({ theme }) => `
     background: ${theme.palette.success.main};
     color: ${theme.palette.success.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -76,7 +75,11 @@ function Block2() {
           <Label>{t('New Profile')}</Label>
         </CardActions>
       </Box>
-      <Box p={4}>
+      <Box
+        sx={{
+          p: 4
+        }}
+      >
         <Avatar
           variant="rounded"
           sx={{
@@ -97,18 +100,23 @@ function Block2() {
           Zara Wagstaff
         </Typography>
         <Typography
+          variant="subtitle2"
           sx={{
+            textAlign: 'center',
             px: 3
           }}
-          variant="subtitle2"
-          textAlign="center"
         >
           {t(
-            'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+            'Sample card content.'
           )}
           .
         </Typography>
-        <Box mt={3} mx={3}>
+        <Box
+          sx={{
+            mt: 3,
+            mx: 3
+          }}
+        >
           <Tooltip arrow placement="top" title="Facebook">
             <IconButton
               sx={{

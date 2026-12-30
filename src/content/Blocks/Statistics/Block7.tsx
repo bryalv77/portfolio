@@ -5,7 +5,6 @@ import {
   Typography,
   Avatar,
   CardActionArea,
-  alpha,
   styled,
   useTheme
 } from '@mui/material';
@@ -49,7 +48,12 @@ function Block7() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
           <CardActionAreaWrapper
             sx={{
@@ -59,7 +63,11 @@ function Block7() {
               justifyContent: 'space-between'
             }}
           >
-            <Box display="flex">
+            <Box
+              sx={{
+                display: 'flex'
+              }}
+            >
               <Avatar
                 sx={{
                   width: `${theme.spacing(5.5)}`,
@@ -72,12 +80,23 @@ function Block7() {
               >
                 <AccountBoxTwoToneIcon />
               </Avatar>
-              <Box ml={2}>
+              <Box
+                sx={{
+                  ml: 2
+                }}
+              >
                 <Typography gutterBottom component="div" variant="caption">
                   {t('User Accounts')}
                 </Typography>
                 <Typography variant="h2">21,164</Typography>
-                <Box ml={-0.5} mt={1.5} display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    ml: -0.5,
+                    mt: 1.5,
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Typography
                     variant="subtitle2"
                     sx={{
@@ -105,7 +124,12 @@ function Block7() {
           </CardActionAreaWrapper>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             background: `${theme.colors.gradients.blue4}`
@@ -122,7 +146,11 @@ function Block7() {
               }
             }}
           >
-            <Box display="flex">
+            <Box
+              sx={{
+                display: 'flex'
+              }}
+            >
               <Avatar
                 sx={{
                   width: `${theme.spacing(5.5)}`,
@@ -135,7 +163,11 @@ function Block7() {
               >
                 <CompareArrowsTwoToneIcon />
               </Avatar>
-              <Box ml={2}>
+              <Box
+                sx={{
+                  ml: 2
+                }}
+              >
                 <Typography
                   sx={{
                     color: `${theme.colors.alpha.trueWhite[70]}`
@@ -154,7 +186,14 @@ function Block7() {
                 >
                   $68,483
                 </Typography>
-                <Box ml={-0.5} mt={1.5} display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    ml: -0.5,
+                    mt: 1.5,
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Typography
                     variant="subtitle2"
                     sx={{
@@ -192,18 +231,16 @@ function Block7() {
           </CardActionAreaWrapper>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.success.main}`,
-            boxShadow: `
-                    0 0.47rem 2.2rem ${alpha(theme.colors.success.main, 0.04)}, 
-                    0 0.94rem 1.4rem ${alpha(theme.colors.success.main, 0.04)}, 
-                    0 0.25rem 0.54rem ${alpha(
-                      theme.colors.success.main,
-                      0.06
-                    )}, 
-                    0 0.13rem 0.19rem ${alpha(theme.colors.success.main, 0.04)}`
+            boxShadow: theme.shadows[2]
           }}
         >
           <CardActionAreaWrapper
@@ -214,7 +251,11 @@ function Block7() {
               justifyContent: 'space-between'
             }}
           >
-            <Box display="flex">
+            <Box
+              sx={{
+                display: 'flex'
+              }}
+            >
               <Avatar
                 variant="rounded"
                 sx={{
@@ -228,12 +269,23 @@ function Block7() {
               >
                 <AddAlertTwoToneIcon />
               </Avatar>
-              <Box ml={2}>
+              <Box
+                sx={{
+                  ml: 2
+                }}
+              >
                 <Typography gutterBottom component="div" variant="caption">
                   {t('Orders')}
                 </Typography>
                 <Typography variant="h2">23,854</Typography>
-                <Box ml={-0.5} mt={1.5} display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    ml: -0.5,
+                    mt: 1.5,
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <Typography
                     variant="subtitle2"
                     sx={{

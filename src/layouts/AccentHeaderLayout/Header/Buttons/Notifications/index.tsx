@@ -1,3 +1,4 @@
+import ListItemButton from '@mui/material/ListItemButton';
 import {
   alpha,
   Avatar,
@@ -39,7 +40,6 @@ const AnimatedBadge = styled(Badge)(
             width: 100%;
             height: 100%;
             border-radius: 50%;
-            animation: ripple 1.2s infinite ease-in-out;
             border: 1px solid currentColor;
             content: "";
         }
@@ -137,10 +137,10 @@ function HeaderNotifications() {
       >
         <Box
           sx={{
+            display: 'flex',
+            justifyContent: 'space-between',
             p: 2
           }}
-          display="flex"
-          justifyContent="space-between"
         >
           <Typography variant="h5">{t('Notifications')}</Typography>
           <Link
@@ -159,11 +159,10 @@ function HeaderNotifications() {
             p: 2
           }}
         >
-          <ListItem
+          <ListItemButton
             sx={{
               display: { xs: 'block', sm: 'flex' }
             }}
-            button
             selected
           >
             <ListItemAvatar
@@ -173,10 +172,16 @@ function HeaderNotifications() {
             >
               <Avatar alt="James Dias" src="/static/images/avatars/1.jpg" />
             </ListItemAvatar>
-            <Box flex={1}>
+            <Box
+              sx={{
+                flex: 1
+              }}
+            >
               <Box
-                display={{ xs: 'block', sm: 'flex' }}
-                justifyContent="space-between"
+                sx={{
+                  display: { xs: 'block', sm: 'flex' },
+                  justifyContent: 'space-between'
+                }}
               >
                 <Typography
                   sx={{
@@ -208,12 +213,14 @@ function HeaderNotifications() {
               <Typography
                 component="span"
                 variant="body2"
-                color="text.secondary"
+                sx={{
+                  color: 'text.secondary'
+                }}
               >
                 — I'll be in your neighborhood…
               </Typography>
             </Box>
-          </ListItem>
+          </ListItemButton>
           <Divider
             variant="inset"
             sx={{
@@ -221,11 +228,10 @@ function HeaderNotifications() {
             }}
             component="li"
           />
-          <ListItem
+          <ListItemButton
             sx={{
               display: { xs: 'block', sm: 'flex' }
             }}
-            button
           >
             <ListItemAvatar
               sx={{
@@ -247,10 +253,16 @@ function HeaderNotifications() {
                 />
               </AnimatedBadge>
             </ListItemAvatar>
-            <Box flex={1}>
+            <Box
+              sx={{
+                flex: 1
+              }}
+            >
               <Box
-                display={{ xs: 'block', sm: 'flex' }}
-                justifyContent="space-between"
+                sx={{
+                  display: { xs: 'block', sm: 'flex' },
+                  justifyContent: 'space-between'
+                }}
               >
                 <Typography
                   sx={{
@@ -278,7 +290,7 @@ function HeaderNotifications() {
                 .
               </Typography>
             </Box>
-          </ListItem>
+          </ListItemButton>
           <Divider
             variant="inset"
             sx={{
@@ -299,10 +311,16 @@ function HeaderNotifications() {
             >
               <Avatar alt="Sarah James" src="/static/images/avatars/2.jpg" />
             </ListItemAvatar>
-            <Box flex={1}>
+            <Box
+              sx={{
+                flex: 1
+              }}
+            >
               <Box
-                display={{ xs: 'block', sm: 'flex' }}
-                justifyContent="space-between"
+                sx={{
+                  display: { xs: 'block', sm: 'flex' },
+                  justifyContent: 'space-between'
+                }}
               >
                 <Typography
                   sx={{
@@ -325,7 +343,9 @@ function HeaderNotifications() {
               <Typography
                 component="span"
                 variant="body2"
-                color="text.secondary"
+                sx={{
+                  color: 'text.secondary'
+                }}
               >
                 {t('Added some files to')}{' '}
                 <Link href="#" variant="body2">
@@ -345,8 +365,8 @@ function HeaderNotifications() {
                 }}
               >
                 <Box
-                  display={{ xs: 'block', md: 'flex' }}
                   sx={{
+                    display: { xs: 'block', md: 'flex' },
                     p: 1
                   }}
                 >
@@ -365,8 +385,8 @@ function HeaderNotifications() {
                   </Box>
                 </Box>
                 <Box
-                  display="flex"
                   sx={{
+                    display: 'flex',
                     p: 1
                   }}
                 >
@@ -412,8 +432,17 @@ function HeaderNotifications() {
                 <CommentTwoToneIcon />
               </Avatar>
             </ListItemAvatar>
-            <Box flex={1}>
-              <Box display="flex" justifyContent="space-between">
+            <Box
+              sx={{
+                flex: 1
+              }}
+            >
+              <Box
+                sx={{
+                  display: 'flex',
+                  justifyContent: 'space-between'
+                }}
+              >
                 <Typography
                   sx={{
                     fontWeight: 'bold'
@@ -432,13 +461,21 @@ function HeaderNotifications() {
                   })}
                 </Typography>
               </Box>
-              <Typography component="span" variant="body2" fontWeight="bold">
+              <Typography
+                component="span"
+                variant="body2"
+                sx={{
+                  fontWeight: 'bold'
+                }}
+              >
                 54
               </Typography>
               <Typography
                 component="span"
                 variant="body2"
-                color="text.secondary"
+                sx={{
+                  color: 'text.secondary'
+                }}
               >
                 {' '}
                 {t('new messages in your inbox')}
@@ -447,7 +484,11 @@ function HeaderNotifications() {
           </ListItem>
         </List>
         <Divider />
-        <Box m={1}>
+        <Box
+          sx={{
+            m: 1
+          }}
+        >
           <Button color="secondary" fullWidth>
             {t('View all notifications')}
           </Button>

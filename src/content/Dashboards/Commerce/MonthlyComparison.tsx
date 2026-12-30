@@ -49,8 +49,10 @@ function MonthlyComparison() {
             <Typography
               variant="body2"
               component="span"
-              fontWeight="bold"
-              color="text.secondary"
+              sx={{
+                fontWeight: 'bold',
+                color: 'text.secondary'
+              }}
             >
               (12 {t('weeks')})
             </Typography>
@@ -69,7 +71,12 @@ function MonthlyComparison() {
           }}
         >
           <Grid spacing={3} container>
-            <Grid xs={12} sm item>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 'grow'
+              }}
+            >
               <Typography variant="caption" gutterBottom>
                 {t('Revenue')}
               </Typography>
@@ -95,7 +102,12 @@ function MonthlyComparison() {
               </Box>
             </Grid>
             <Divider orientation="vertical" flexItem />
-            <Grid xs={12} sm item>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 'grow'
+              }}
+            >
               <Typography variant="caption" gutterBottom>
                 {t('Visitors')}
               </Typography>
@@ -121,7 +133,12 @@ function MonthlyComparison() {
               </Box>
             </Grid>
             <Divider orientation="vertical" flexItem />
-            <Grid xs={12} sm item>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 'grow'
+              }}
+            >
               <Typography variant="caption" gutterBottom>
                 {t('Conversion')}
               </Typography>

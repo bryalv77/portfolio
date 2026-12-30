@@ -30,7 +30,13 @@ function Block4() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -39,7 +45,12 @@ function Block4() {
             background: `${theme.colors.gradients.blue4}`
           }}
         >
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <AvatarWrapper
               sx={{
                 background: `${theme.colors.gradients.blue2}`
@@ -61,9 +72,9 @@ function Block4() {
             </Typography>
           </Box>
           <Box
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               ml: -2,
               pt: 2,
               pb: 1.5,
@@ -98,7 +109,13 @@ function Block4() {
           </Typography>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -107,7 +124,12 @@ function Block4() {
             background: `${theme.colors.gradients.blue3}`
           }}
         >
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <AvatarWrapper
               sx={{
                 background: `${theme.colors.gradients.orange1}`
@@ -129,9 +151,9 @@ function Block4() {
             </Typography>
           </Box>
           <Box
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               ml: -2,
               pt: 2,
               pb: 1.5,
@@ -166,7 +188,13 @@ function Block4() {
           </Typography>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -175,7 +203,12 @@ function Block4() {
             background: `${theme.colors.gradients.purple3}`
           }}
         >
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <AvatarWrapper
               sx={{
                 background: `${theme.colors.gradients.green1}`
@@ -197,9 +230,9 @@ function Block4() {
             </Typography>
           </Box>
           <Box
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               ml: -2,
               pt: 2,
               pb: 1.5,
@@ -234,7 +267,13 @@ function Block4() {
           </Typography>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -243,7 +282,12 @@ function Block4() {
             background: `${theme.colors.gradients.black2}`
           }}
         >
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <AvatarWrapper
               sx={{
                 background: `${theme.colors.gradients.blue1}`
@@ -265,9 +309,9 @@ function Block4() {
             </Typography>
           </Box>
           <Box
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               ml: -2,
               pt: 2,
               pb: 1.5,

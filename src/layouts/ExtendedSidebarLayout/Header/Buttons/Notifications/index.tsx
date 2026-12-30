@@ -98,7 +98,6 @@ const TabsWrapper = styled(Tabs)(
       }
 
       .MuiButtonBase-root {
-          text-transform: uppercase;
           font-size: ${theme.typography.pxToRem(12)};
 
           &:last-child {
@@ -127,7 +126,6 @@ const LabelPrimary = styled(Box)(
     font-weight: bold;
     border-radius: ${theme.general.borderRadiusSm};
     background: ${theme.colors.primary.main};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     padding: ${theme.spacing(0.5, 1.5)};
     color: ${theme.palette.primary.contrastText};
@@ -267,7 +265,6 @@ function HeaderNotifications() {
           sx={{
             '.MuiBadge-badge': {
               background: theme.colors.success.main,
-              animation: 'pulse 1s infinite',
               transition: `${theme.transitions.create(['all'])}`
             }
           }}
@@ -304,10 +301,16 @@ function HeaderNotifications() {
           horizontal: 'right'
         }}
       >
-        <Box minWidth={440} maxWidth={440} p={2}>
+        <Box
+          sx={{
+            minWidth: 440,
+            maxWidth: 440,
+            p: 2
+          }}
+        >
           <BoxComposed
-            mb={2}
             sx={{
+              mb: 2,
               borderRadius: `${theme.general.borderRadius}`,
               background: `${theme.colors.gradients.black1}`
             }}
@@ -325,17 +328,22 @@ function HeaderNotifications() {
                   'url("/static/images/placeholders/covers/1.jpg")'
               }}
             />
-            <BoxComposedContent py={3}>
+            <BoxComposedContent sx={{ py: 3 }}>
               <Typography
-                textAlign="center"
+                variant="h4"
                 sx={{
+                  textAlign: 'center',
                   pb: 0.5
                 }}
-                variant="h4"
               >
                 {t('Notifications')}
               </Typography>
-              <Typography textAlign="center" variant="subtitle2">
+              <Typography
+                variant="subtitle2"
+                sx={{
+                  textAlign: 'center'
+                }}
+              >
                 You have{' '}
                 <Text color="success">
                   <b>483</b>
@@ -403,10 +411,21 @@ function HeaderNotifications() {
                     <Typography variant="h5" gutterBottom>
                       Java exam day
                     </Typography>
-                    <Typography variant="body2" color="text.secondary">
+                    <Typography
+                      variant="body2"
+                      sx={{
+                        color: 'text.secondary'
+                      }}
+                    >
                       Bill Clinton's presidential scandal makes it online.
                     </Typography>
-                    <Box display="flex" mt={1} alignItems="flex-start">
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        mt: 1,
+                        alignItems: 'flex-start'
+                      }}
+                    >
                       <AvatarGroup max={4}>
                         <Tooltip arrow title="Remy Sharp">
                           <Avatar
@@ -503,11 +522,22 @@ function HeaderNotifications() {
                     <Typography variant="h5" gutterBottom>
                       Business investor meeting
                     </Typography>
-                    <Typography variant="body2" color="text.secondary">
+                    <Typography
+                      variant="body2"
+                      sx={{
+                        color: 'text.secondary'
+                      }}
+                    >
                       Mosaic, the first graphical browser, is introduced to the
                       average consumer.
                     </Typography>
-                    <Box display="flex" mt={2} alignItems="flex-start">
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        mt: 2,
+                        alignItems: 'flex-start'
+                      }}
+                    >
                       <Card
                         sx={{
                           mr: 2
@@ -582,10 +612,21 @@ function HeaderNotifications() {
                     <Typography variant="h5" gutterBottom>
                       Learning round table gathering
                     </Typography>
-                    <Typography variant="body2" color="text.secondary">
+                    <Typography
+                      variant="body2"
+                      sx={{
+                        color: 'text.secondary'
+                      }}
+                    >
                       First ever iPod launches.
                     </Typography>
-                    <Box display="flex" mt={1} alignItems="flex-start">
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        mt: 1,
+                        alignItems: 'flex-start'
+                      }}
+                    >
                       <Button size="small" variant="contained">
                         {t('Submit report')}
                       </Button>
@@ -603,14 +644,18 @@ function HeaderNotifications() {
             }}
           >
             <Scrollbar>
-              <Box p={3}>
+              <Box
+                sx={{
+                  p: 3
+                }}
+              >
                 <Typography
-                  sx={{
-                    pb: 1
-                  }}
                   component="div"
                   variant="caption"
-                  fontWeight="bold"
+                  sx={{
+                    fontWeight: 'bold',
+                    pb: 1
+                  }}
                 >
                   {t('Tasks for today')}
                 </Typography>
@@ -626,12 +671,18 @@ function HeaderNotifications() {
                   <Link
                     color="text.primary"
                     variant="h4"
-                    fontWeight="normal"
+                    sx={{ fontWeight: 'normal' }}
                     href="#"
                   >
                     Presentation site design
                   </Link>
-                  <Box mt={1.5} display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      mt: 1.5,
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <LabelPrimary>{t('On hold')}</LabelPrimary>
                     <Text flex color="error">
                       <AccessTimeTwoToneIcon
@@ -646,13 +697,13 @@ function HeaderNotifications() {
                   </Box>
                 </Card>
                 <Typography
+                  component="div"
+                  variant="caption"
                   sx={{
+                    fontWeight: 'bold',
                     pt: 3,
                     pb: 2
                   }}
-                  component="div"
-                  variant="caption"
-                  fontWeight="bold"
                 >
                   {t("Tomorrow's schedule")}
                 </Typography>
@@ -681,7 +732,11 @@ function HeaderNotifications() {
               height: 220
             }}
           >
-            <Box p={3}>
+            <Box
+              sx={{
+                p: 3
+              }}
+            >
               <Box
                 sx={{
                   textAlign: 'center'
@@ -705,8 +760,8 @@ function HeaderNotifications() {
         )}
         <Divider />
         <Box
-          p={2}
           sx={{
+            p: 2,
             textAlign: 'center'
           }}
         >

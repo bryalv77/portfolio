@@ -63,7 +63,12 @@ function Block7() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -76,11 +81,16 @@ function Block7() {
           <AvatarError variant="rounded">
             <AssessmentTwoToneIcon fontSize="large" />
           </AvatarError>
-          <Box px={3.5} pt={3.5}>
+          <Box
+            sx={{
+              px: 3.5,
+              pt: 3.5
+            }}
+          >
             <Typography
-              textAlign="center"
               variant="h1"
               sx={{
+                textAlign: 'center',
                 mb: 1,
                 fontSize: `${theme.typography.pxToRem(40)}`
               }}
@@ -88,9 +98,9 @@ function Block7() {
               $4,745
             </Typography>
             <Typography
-              textAlign="center"
               variant="subtitle2"
               sx={{
+                textAlign: 'center',
                 mb: 3,
                 fontSize: `${theme.typography.pxToRem(16)}`
               }}
@@ -109,7 +119,6 @@ function Block7() {
             >
               <Button
                 sx={{
-                  textTransform: 'uppercase',
                   fontSize: `${theme.typography.pxToRem(12)}`
                 }}
                 variant="text"
@@ -121,7 +130,12 @@ function Block7() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -134,11 +148,16 @@ function Block7() {
           <AvatarPrimary variant="rounded">
             <MonetizationOnTwoToneIcon fontSize="large" />
           </AvatarPrimary>
-          <Box px={3.5} pt={3.5}>
+          <Box
+            sx={{
+              px: 3.5,
+              pt: 3.5
+            }}
+          >
             <Typography
-              textAlign="center"
               variant="h1"
               sx={{
+                textAlign: 'center',
                 mb: 1,
                 fontSize: `${theme.typography.pxToRem(40)}`
               }}
@@ -146,9 +165,9 @@ function Block7() {
               $8,348
             </Typography>
             <Typography
-              textAlign="center"
               variant="subtitle2"
               sx={{
+                textAlign: 'center',
                 mb: 3,
                 fontSize: `${theme.typography.pxToRem(16)}`
               }}
@@ -167,7 +186,6 @@ function Block7() {
             >
               <Button
                 sx={{
-                  textTransform: 'uppercase',
                   fontSize: `${theme.typography.pxToRem(12)}`
                 }}
                 variant="text"
@@ -179,7 +197,12 @@ function Block7() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible',
@@ -192,11 +215,16 @@ function Block7() {
           <AvatarWarning variant="rounded">
             <SubscriptionsTwoToneIcon fontSize="large" />
           </AvatarWarning>
-          <Box px={3.5} pt={3.5}>
+          <Box
+            sx={{
+              px: 3.5,
+              pt: 3.5
+            }}
+          >
             <Typography
-              textAlign="center"
               variant="h1"
               sx={{
+                textAlign: 'center',
                 mb: 1,
                 fontSize: `${theme.typography.pxToRem(40)}`
               }}
@@ -204,9 +232,9 @@ function Block7() {
               889
             </Typography>
             <Typography
-              textAlign="center"
               variant="subtitle2"
               sx={{
+                textAlign: 'center',
                 mb: 3,
                 fontSize: `${theme.typography.pxToRem(16)}`
               }}
@@ -225,7 +253,6 @@ function Block7() {
             >
               <Button
                 sx={{
-                  textTransform: 'uppercase',
                   fontSize: `${theme.typography.pxToRem(12)}`
                 }}
                 variant="text"

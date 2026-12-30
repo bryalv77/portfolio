@@ -1,3 +1,4 @@
+import ListItemButton from '@mui/material/ListItemButton';
 import { useRef, useState } from 'react';
 import { useAuth } from 'src/hooks/useAuth';
 import { useRouter } from 'next/router';
@@ -9,7 +10,6 @@ import {
   Divider,
   alpha,
   List,
-  ListItem,
   ListItemText,
   Popover,
   Typography,
@@ -111,10 +111,12 @@ function SidebarTopSection() {
       <UserBoxButton fullWidth color="secondary" ref={ref} onClick={handleOpen}>
         <Avatar variant="rounded" alt={user.name} src={user.avatar} />
         <Box
-          display="flex"
-          flex={1}
-          alignItems="center"
-          justifyContent="space-between"
+          sx={{
+            display: 'flex',
+            flex: 1,
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
         >
           <UserBoxText>
             <UserBoxLabel variant="body1">{user.name}</UserBoxLabel>
@@ -144,12 +146,7 @@ function SidebarTopSection() {
           horizontal: 'center'
         }}
       >
-        <MenuUserBox
-          sx={{
-            minWidth: 210
-          }}
-          display="flex"
-        >
+        <MenuUserBox sx={{ display: 'flex', minWidth: 210 }}>
           <Avatar variant="rounded" alt={user.name} src={user.avatar} />
           <UserBoxText>
             <UserBoxLabel className="popoverTypo" variant="body1">
@@ -171,36 +168,37 @@ function SidebarTopSection() {
           }}
           component="nav"
         >
-          <ListItem
+          <ListItemButton
             onClick={() => {
               handleClose();
             }}
-            button
           >
             <AccountBoxTwoToneIcon fontSize="small" />
             <ListItemText primary={t('Profile')} />
-          </ListItem>
-          <ListItem
+          </ListItemButton>
+          <ListItemButton
             onClick={() => {
               handleClose();
             }}
-            button
           >
             <InboxTwoToneIcon fontSize="small" />
             <ListItemText primary={t('Inbox')} />
-          </ListItem>
-          <ListItem
+          </ListItemButton>
+          <ListItemButton
             onClick={() => {
               handleClose();
             }}
-            button
           >
             <AccountTreeTwoToneIcon fontSize="small" />
             <ListItemText primary={t('Projects')} />
-          </ListItem>
+          </ListItemButton>
         </List>
         <Divider />
-        <Box m={1}>
+        <Box
+          sx={{
+            m: 1
+          }}
+        >
           <Button color="primary" fullWidth onClick={handleLogout}>
             <LockOpenTwoToneIcon
               sx={{

@@ -1,3 +1,5 @@
+import TextField from '@mui/material/TextField';
+import ListItemButton from '@mui/material/ListItemButton';
 import { FC, ChangeEvent, useState, useRef } from 'react';
 import PropTypes from 'prop-types';
 import {
@@ -6,9 +8,7 @@ import {
   IconButton,
   Tooltip,
   Typography,
-  TextField,
   ListItemText,
-  ListItem,
   List,
   InputAdornment,
   Menu,
@@ -40,8 +40,8 @@ const SearchInputWrapper = styled(TextField)(
 
 const ActionBarItem: FC<ActionBarItemProps> = ({
   mails,
-  onDeselectAll,
-  onSelectAll,
+  onDeselectAll = () => {},
+  onSelectAll = () => {},
   selectedMails
 }) => {
   const handleCheckboxChange = (event: ChangeEvent<HTMLInputElement>) =>
@@ -67,33 +67,42 @@ const ActionBarItem: FC<ActionBarItemProps> = ({
   return (
     <>
       <Box
-        px={3}
         sx={{
+          px: 3,
+          pb: 1,
           pt: { lg: 3 }
         }}
-        pb={1}
       >
         <SearchInputWrapper
           autoFocus
-          InputProps={{
-            startAdornment: (
-              <InputAdornment position="start">
-                <SearchTwoToneIcon />
-              </InputAdornment>
-            )
+          slotProps={{
+            input: {
+              startAdornment: (
+                <InputAdornment position="start">
+                  <SearchTwoToneIcon />
+                </InputAdornment>
+              )
+            }
           }}
           placeholder={t('Search messages...')}
           fullWidth
         />
       </Box>
       <Box
-        px={1.5}
-        pb={1}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          px: 1.5,
+          pb: 1,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
-        <Box display="flex" alignItems="center">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <Tooltip arrow placement="top" title={t('Select all mails')}>
             <Checkbox
               checked={selectedAllMails}
@@ -151,7 +160,12 @@ const ActionBarItem: FC<ActionBarItemProps> = ({
         </Box>
 
         {mails > 0 && (
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <IconButton
               color="primary"
               sx={{
@@ -162,7 +176,12 @@ const ActionBarItem: FC<ActionBarItemProps> = ({
               <ChevronLeftTwoToneIcon />
             </IconButton>
 
-            <Typography variant="body2" color="text.secondary">
+            <Typography
+              variant="body2"
+              sx={{
+                color: 'text.secondary'
+              }}
+            >
               <b>1</b> - <b>{mails}</b> {t('of')} <b>{mails}</b>
             </Typography>
             <IconButton
@@ -198,38 +217,46 @@ const ActionBarItem: FC<ActionBarItemProps> = ({
           }}
           component="nav"
         >
-          <ListItem button>
+          <ListItemButton>
             <ListItemText
-              primaryTypographyProps={{
-                noWrap: true
-              }}
               primary={t('Mark as read')}
-            />
-          </ListItem>
-          <ListItem button>
-            <ListItemText
-              primaryTypographyProps={{
-                noWrap: true
+              slotProps={{
+                primary: {
+                  noWrap: true
+                }
               }}
+            />
+          </ListItemButton>
+          <ListItemButton>
+            <ListItemText
               primary={t('Mark as important')}
-            />
-          </ListItem>
-          <ListItem button>
-            <ListItemText
-              primaryTypographyProps={{
-                noWrap: true
+              slotProps={{
+                primary: {
+                  noWrap: true
+                }
               }}
+            />
+          </ListItemButton>
+          <ListItemButton>
+            <ListItemText
               primary={t('Show similar emails')}
-            />
-          </ListItem>
-          <ListItem button>
-            <ListItemText
-              primaryTypographyProps={{
-                noWrap: true
+              slotProps={{
+                primary: {
+                  noWrap: true
+                }
               }}
-              primary={t('Forward as attachment')}
             />
-          </ListItem>
+          </ListItemButton>
+          <ListItemButton>
+            <ListItemText
+              primary={t('Forward as attachment')}
+              slotProps={{
+                primary: {
+                  noWrap: true
+                }
+              }}
+            />
+          </ListItemButton>
         </List>
       </Menu>
     </>
@@ -241,11 +268,6 @@ ActionBarItem.propTypes = {
   onDeselectAll: PropTypes.func,
   onSelectAll: PropTypes.func,
   selectedMails: PropTypes.number.isRequired
-};
-
-ActionBarItem.defaultProps = {
-  onDeselectAll: () => {},
-  onSelectAll: () => {}
 };
 
 export default ActionBarItem;

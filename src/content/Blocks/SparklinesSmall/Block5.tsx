@@ -47,12 +47,12 @@ function Block5() {
     },
     stroke: {
       colors: [theme.colors.error.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.error.main],
     markers: {
-      size: 0
+      size: 4
     },
     grid: {
       padding: {
@@ -92,12 +92,12 @@ function Block5() {
     },
     stroke: {
       colors: [theme.colors.success.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.success.main],
     markers: {
-      size: 0
+      size: 4
     },
     grid: {
       padding: {
@@ -134,12 +134,12 @@ function Block5() {
     },
     stroke: {
       colors: [theme.colors.warning.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.warning.main],
     markers: {
-      size: 0
+      size: 4
     },
     grid: {
       padding: {
@@ -176,12 +176,12 @@ function Block5() {
     },
     stroke: {
       colors: [theme.colors.info.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.info.main],
     markers: {
-      size: 0
+      size: 4
     },
     grid: {
       padding: {
@@ -205,7 +205,13 @@ function Block5() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.error.main}`,
@@ -219,7 +225,6 @@ function Block5() {
                 background: `${theme.colors.error.lighter}`,
                 color: `${theme.colors.error.main}`,
                 borderRadius: 10,
-                textTransform: 'uppercase',
                 fontSize: `${theme.typography.pxToRem(11)}`,
 
                 '&:hover': {
@@ -237,7 +242,11 @@ function Block5() {
             <small>$</small>869
           </Typography>
           <Typography variant="subtitle2">{t('sales last month')}</Typography>
-          <Box mt={2}>
+          <Box
+            sx={{
+              mt: 2
+            }}
+          >
             <Chart
               options={chart1Options}
               series={chart1Data}
@@ -247,7 +256,13 @@ function Block5() {
           </Box>
         </CardBorderBottom>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.success.main}`,
@@ -261,7 +276,6 @@ function Block5() {
                 background: `${theme.colors.success.lighter}`,
                 color: `${theme.colors.success.main}`,
                 borderRadius: 10,
-                textTransform: 'uppercase',
                 fontSize: `${theme.typography.pxToRem(11)}`,
 
                 '&:hover': {
@@ -279,7 +293,11 @@ function Block5() {
             <small>$</small>98,548
           </Typography>
           <Typography variant="subtitle2">{t('sales this quarter')}</Typography>
-          <Box mt={2}>
+          <Box
+            sx={{
+              mt: 2
+            }}
+          >
             <Chart
               options={chart2Options}
               series={chart2Data}
@@ -289,7 +307,13 @@ function Block5() {
           </Box>
         </CardBorderBottom>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.warning.main}`,
@@ -303,7 +327,6 @@ function Block5() {
                 background: `${theme.colors.warning.lighter}`,
                 color: `${theme.colors.warning.main}`,
                 borderRadius: 10,
-                textTransform: 'uppercase',
                 fontSize: `${theme.typography.pxToRem(11)}`,
 
                 '&:hover': {
@@ -321,7 +344,11 @@ function Block5() {
             <small>$</small>465.39
           </Typography>
           <Typography variant="subtitle2">{t('sales made today')}</Typography>
-          <Box mt={2}>
+          <Box
+            sx={{
+              mt: 2
+            }}
+          >
             <Chart
               options={chart3Options}
               series={chart3Data}
@@ -331,7 +358,13 @@ function Block5() {
           </Box>
         </CardBorderBottom>
       </Grid>
-      <Grid item xs={12} md={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6,
+          lg: 3
+        }}
+      >
         <CardBorderBottom
           sx={{
             borderBottomColor: `${theme.colors.info.main}`,
@@ -345,7 +378,6 @@ function Block5() {
                 background: `${theme.colors.info.lighter}`,
                 color: `${theme.colors.info.main}`,
                 borderRadius: 10,
-                textTransform: 'uppercase',
                 fontSize: `${theme.typography.pxToRem(11)}`,
 
                 '&:hover': {
@@ -363,7 +395,11 @@ function Block5() {
             <small>$</small>4,658
           </Typography>
           <Typography variant="subtitle2">{t('lifetime sales')}</Typography>
-          <Box mt={2}>
+          <Box
+            sx={{
+              mt: 2
+            }}
+          >
             <Chart
               options={chart4Options}
               series={chart4Data}

@@ -27,7 +27,12 @@ function Block4() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 2.5
@@ -35,11 +40,18 @@ function Block4() {
           variant="outlined"
         >
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Avatar
                 sx={{
                   background: `${theme.colors.error.main}`,
@@ -53,7 +65,11 @@ function Block4() {
               >
                 SW
               </Avatar>
-              <Box ml={1.5}>
+              <Box
+                sx={{
+                  ml: 1.5
+                }}
+              >
                 <Link
                   href="#"
                   color="text.primary"
@@ -74,7 +90,12 @@ function Block4() {
                 </Typography>
               </Box>
             </Box>
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Avatar
                 sx={{
                   mr: 0.8,
@@ -106,7 +127,13 @@ function Block4() {
               mt: 2.5
             }}
           />
-          <Box display="flex" justifyContent="center" py={2}>
+          <Box
+            sx={{
+              display: 'flex',
+              justifyContent: 'center',
+              py: 2
+            }}
+          >
             <Tooltip arrow placement="top" title={t('View details')}>
               <IconButton color="primary">
                 <VisibilityTwoToneIcon
@@ -142,14 +169,14 @@ function Block4() {
           </Box>
           <Divider />
           <Stack
+            direction="row"
+            spacing={2}
             sx={{
+              justifyContent: 'space-evenly',
+              alignItems: 'center',
               mt: 2.5,
               textAlign: 'center'
             }}
-            direction="row"
-            justifyContent="space-evenly"
-            alignItems="center"
-            spacing={2}
           >
             <Box>
               <Typography gutterBottom variant="subtitle2">
@@ -172,7 +199,12 @@ function Block4() {
           </Stack>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 2.5
@@ -180,11 +212,18 @@ function Block4() {
           variant="outlined"
         >
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Avatar
                 sx={{
                   width: 50,
@@ -193,7 +232,11 @@ function Block4() {
                 }}
                 src="/static/images/avatars/3.jpg"
               />
-              <Box ml={1.5}>
+              <Box
+                sx={{
+                  ml: 1.5
+                }}
+              >
                 <Link
                   href="#"
                   color="text.primary"
@@ -214,7 +257,12 @@ function Block4() {
                 </Typography>
               </Box>
             </Box>
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Avatar
                 sx={{
                   mr: 0.8,
@@ -246,7 +294,13 @@ function Block4() {
               mt: 2.5
             }}
           />
-          <Box display="flex" justifyContent="center" py={2}>
+          <Box
+            sx={{
+              display: 'flex',
+              justifyContent: 'center',
+              py: 2
+            }}
+          >
             <Tooltip arrow placement="top" title={t('View details')}>
               <IconButton color="success">
                 <VisibilityTwoToneIcon
@@ -282,14 +336,14 @@ function Block4() {
           </Box>
           <Divider />
           <Stack
+            direction="row"
+            spacing={2}
             sx={{
+              justifyContent: 'space-evenly',
+              alignItems: 'center',
               mt: 2.5,
               textAlign: 'center'
             }}
-            direction="row"
-            justifyContent="space-evenly"
-            alignItems="center"
-            spacing={2}
           >
             <Box>
               <Typography gutterBottom variant="subtitle2">
@@ -312,7 +366,12 @@ function Block4() {
           </Stack>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 2.5
@@ -320,11 +379,18 @@ function Block4() {
           variant="outlined"
         >
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Avatar
                 sx={{
                   width: 50,
@@ -333,7 +399,11 @@ function Block4() {
                 }}
                 src="/static/images/avatars/2.jpg"
               />
-              <Box ml={1.5}>
+              <Box
+                sx={{
+                  ml: 1.5
+                }}
+              >
                 <Link
                   href="#"
                   color="text.primary"
@@ -354,7 +424,12 @@ function Block4() {
                 </Typography>
               </Box>
             </Box>
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Avatar
                 sx={{
                   mr: 0.8,
@@ -386,7 +461,13 @@ function Block4() {
               mt: 2.5
             }}
           />
-          <Box display="flex" justifyContent="center" py={2}>
+          <Box
+            sx={{
+              display: 'flex',
+              justifyContent: 'center',
+              py: 2
+            }}
+          >
             <IconButton disabled color="error">
               <VisibilityTwoToneIcon
                 sx={{
@@ -417,15 +498,15 @@ function Block4() {
           </Box>
           <Divider />
           <Stack
+            direction="row"
+            spacing={2}
             sx={{
+              justifyContent: 'space-evenly',
+              alignItems: 'center',
               mt: 2.5,
               opacity: 0.7,
               textAlign: 'center'
             }}
-            direction="row"
-            justifyContent="space-evenly"
-            alignItems="center"
-            spacing={2}
           >
             <Box>
               <Typography gutterBottom variant="subtitle2">

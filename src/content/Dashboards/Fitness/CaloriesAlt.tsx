@@ -43,7 +43,9 @@ function CaloriesAlt() {
             <Typography
               align="right"
               variant="subtitle2"
-              color="text.secondary"
+              sx={{
+                color: 'text.secondary'
+              }}
             >
               {t('kCal')}
             </Typography>

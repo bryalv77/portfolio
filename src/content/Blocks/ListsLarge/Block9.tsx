@@ -102,16 +102,18 @@ function Block9() {
       }}
     >
       <Box
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
-        p={2}
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          p: 2
+        }}
       >
         <Box>
           <Typography
             variant="caption"
-            fontWeight="bold"
             sx={{
+              fontWeight: 'bold',
               fontSize: `${theme.typography.pxToRem(12)}`
             }}
           >
@@ -177,7 +179,12 @@ function Block9() {
           <ListItemText
             disableTypography
             primary={
-              <Typography color="text.primary" variant="h5">
+              <Typography
+                variant="h5"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 Presentation UI
               </Typography>
             }
@@ -192,9 +199,11 @@ function Block9() {
                   value={73}
                 />
                 <Box
-                  display="flex"
-                  alignItems="center"
-                  justifyContent="space-between"
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between'
+                  }}
                 >
                   <Typography
                     sx={{
@@ -254,7 +263,12 @@ function Block9() {
           <ListItemText
             disableTypography
             primary={
-              <Typography color="text.primary" variant="h5">
+              <Typography
+                variant="h5"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 Review Comps.
               </Typography>
             }
@@ -269,9 +283,11 @@ function Block9() {
                   value={29}
                 />
                 <Box
-                  display="flex"
-                  alignItems="center"
-                  justifyContent="space-between"
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between'
+                  }}
                 >
                   <Typography
                     sx={{
@@ -331,7 +347,12 @@ function Block9() {
           <ListItemText
             disableTypography
             primary={
-              <Typography color="text.primary" variant="h5">
+              <Typography
+                variant="h5"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 Build React UI
               </Typography>
             }
@@ -346,9 +367,11 @@ function Block9() {
                   value={87}
                 />
                 <Box
-                  display="flex"
-                  alignItems="center"
-                  justifyContent="space-between"
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between'
+                  }}
                 >
                   <Typography
                     sx={{
@@ -406,7 +429,12 @@ function Block9() {
           <ListItemText
             disableTypography
             primary={
-              <Typography color="text.primary" variant="h5">
+              <Typography
+                variant="h5"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 Newsletters
               </Typography>
             }
@@ -421,9 +449,11 @@ function Block9() {
                   value={54}
                 />
                 <Box
-                  display="flex"
-                  alignItems="center"
-                  justifyContent="space-between"
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between'
+                  }}
                 >
                   <Typography
                     sx={{

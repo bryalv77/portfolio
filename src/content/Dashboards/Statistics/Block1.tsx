@@ -63,7 +63,12 @@ function Block1() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             p: 2.5,
@@ -71,10 +76,12 @@ function Block1() {
           }}
         >
           <Box
-            pb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography
@@ -108,7 +115,12 @@ function Block1() {
               <AccountBoxTwoToneIcon />
             </Avatar>
           </Box>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               variant="subtitle2"
               sx={{
@@ -138,7 +150,12 @@ function Block1() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             p: 2.5,
@@ -146,10 +163,12 @@ function Block1() {
           }}
         >
           <Box
-            pb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography
@@ -183,7 +202,12 @@ function Block1() {
               <ThumbUpTwoToneIcon />
             </Avatar>
           </Box>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               variant="subtitle2"
               sx={{
@@ -213,7 +237,12 @@ function Block1() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             p: 2.5,
@@ -221,10 +250,12 @@ function Block1() {
           }}
         >
           <Box
-            pb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography
@@ -258,7 +289,12 @@ function Block1() {
               <AddAlertTwoToneIcon />
             </Avatar>
           </Box>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               variant="subtitle2"
               sx={{
@@ -288,7 +324,12 @@ function Block1() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card
           sx={{
             p: 2.5,
@@ -296,10 +337,12 @@ function Block1() {
           }}
         >
           <Box
-            pb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography
@@ -333,7 +376,12 @@ function Block1() {
               <AddAlertTwoToneIcon />
             </Avatar>
           </Box>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               variant="subtitle2"
               sx={{
@@ -363,24 +411,28 @@ function Block1() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <Stack
             direction={{ xs: 'column', sm: 'row' }}
-            justifyContent="center"
-            alignItems="stretch"
             divider={<Divider orientation="vertical" flexItem />}
             spacing={0}
+            sx={{
+              justifyContent: 'center',
+              alignItems: 'stretch'
+            }}
           >
             <Box
-              display="flex"
-              flex={1}
-              justifyContent="space-evenly"
-              alignItems="stretch"
+              sx={{
+                display: 'flex',
+                flex: 1,
+                justifyContent: 'space-evenly',
+                alignItems: 'stretch'
+              }}
             >
               <Box
-                p={3}
                 sx={{
+                  p: 3,
                   textAlign: 'center'
                 }}
               >
@@ -391,8 +443,8 @@ function Block1() {
                 <Typography variant="subtitle2">{t('revenue')}</Typography>
               </Box>
               <Box
-                p={3}
                 sx={{
+                  p: 3,
                   textAlign: 'center'
                 }}
               >
@@ -404,14 +456,16 @@ function Block1() {
               </Box>
             </Box>
             <Box
-              display="flex"
-              flex={1}
-              justifyContent="space-evenly"
-              alignItems="stretch"
+              sx={{
+                display: 'flex',
+                flex: 1,
+                justifyContent: 'space-evenly',
+                alignItems: 'stretch'
+              }}
             >
               <Box
-                p={3}
                 sx={{
+                  p: 3,
                   textAlign: 'center'
                 }}
               >
@@ -422,8 +476,8 @@ function Block1() {
                 <Typography variant="subtitle2">{t('orders')}</Typography>
               </Box>
               <Box
-                p={3}
                 sx={{
+                  p: 3,
                   textAlign: 'center'
                 }}
               >
@@ -455,20 +509,24 @@ function Block1() {
           <Divider />
           <Stack
             direction={{ xs: 'column', sm: 'row' }}
-            justifyContent="center"
-            alignItems="stretch"
             divider={<Divider orientation="vertical" flexItem />}
             spacing={0}
+            sx={{
+              justifyContent: 'center',
+              alignItems: 'stretch'
+            }}
           >
             <Box
-              display="flex"
-              flex={1}
-              justifyContent="space-evenly"
-              alignItems="stretch"
+              sx={{
+                display: 'flex',
+                flex: 1,
+                justifyContent: 'space-evenly',
+                alignItems: 'stretch'
+              }}
             >
               <Box
-                p={3}
                 sx={{
+                  p: 3,
                   textAlign: 'center'
                 }}
               >

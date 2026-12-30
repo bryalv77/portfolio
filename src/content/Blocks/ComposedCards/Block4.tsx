@@ -1,4 +1,5 @@
-import { ChangeEvent, useState } from 'react';
+import { useUrlTab } from 'src/hooks/useUrlTab';
+import { ChangeEvent } from 'react';
 import {
   Box,
   CardHeader,
@@ -109,7 +110,7 @@ function Block4() {
   const { t }: { t: any } = useTranslation();
   const theme = useTheme();
 
-  const [currentTab, setCurrentTab] = useState<string>('timeline');
+  const [currentTab, setCurrentTab] = useUrlTab('timeline');
 
   const tabs = [
     { value: 'timeline', label: t('Timeline') },
@@ -220,17 +221,23 @@ function Block4() {
             backgroundImage: 'url("/static/images/placeholders/covers/2.jpg")'
           }}
         />
-        <BoxComposedContent py={4}>
+        <BoxComposedContent sx={{ py: 4 }}>
           <Typography
-            textAlign="center"
+            variant="h3"
             sx={{
+              textAlign: 'center',
               pb: 1
             }}
-            variant="h3"
           >
             {t('Notifications')}
           </Typography>
-          <Typography textAlign="center" fontWeight="normal" variant="h4">
+          <Typography
+            variant="h4"
+            sx={{
+              textAlign: 'center',
+              fontWeight: 'normal'
+            }}
+          >
             {t('You have')}{' '}
             <Text color="warning">
               <b>574</b>
@@ -239,7 +246,11 @@ function Block4() {
           </Typography>
         </BoxComposedContent>
       </BoxComposed>
-      <Box p={2}>
+      <Box
+        sx={{
+          p: 2
+        }}
+      >
         <TabsWrapper
           centered
           onChange={handleTabsChange}
@@ -272,10 +283,10 @@ function Block4() {
               >
                 <TimelineOppositeContent
                   sx={{
+                    color: 'text.secondary',
                     width: '120px',
                     flex: 'none'
                   }}
-                  color="text.secondary"
                 >
                   09:25
                 </TimelineOppositeContent>
@@ -302,7 +313,12 @@ function Block4() {
                   <Typography variant="h4" gutterBottom>
                     1991
                   </Typography>
-                  <Typography variant="body2" color="text.secondary">
+                  <Typography
+                    variant="body2"
+                    sx={{
+                      color: 'text.secondary'
+                    }}
+                  >
                     The World Wide Web goes live with its first web page.
                   </Typography>
                 </TimelineContent>
@@ -314,10 +330,10 @@ function Block4() {
               >
                 <TimelineOppositeContent
                   sx={{
+                    color: 'text.secondary',
                     width: '120px',
                     flex: 'none'
                   }}
-                  color="text.secondary"
                 >
                   09:45
                 </TimelineOppositeContent>
@@ -344,10 +360,21 @@ function Block4() {
                   <Typography variant="h4" gutterBottom>
                     Java exam day
                   </Typography>
-                  <Typography variant="body2" color="text.secondary">
+                  <Typography
+                    variant="body2"
+                    sx={{
+                      color: 'text.secondary'
+                    }}
+                  >
                     Bill Clinton's presidential scandal makes it online.
                   </Typography>
-                  <Box display="flex" mt={1} alignItems="flex-start">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      mt: 1,
+                      alignItems: 'flex-start'
+                    }}
+                  >
                     <AvatarGroup max={4}>
                       <Tooltip arrow title="Remy Sharp">
                         <Avatar
@@ -420,10 +447,10 @@ function Block4() {
               >
                 <TimelineOppositeContent
                   sx={{
+                    color: 'text.secondary',
                     width: '120px',
                     flex: 'none'
                   }}
-                  color="text.secondary"
                 >
                   10:30
                 </TimelineOppositeContent>
@@ -450,11 +477,22 @@ function Block4() {
                   <Typography variant="h4" gutterBottom>
                     Business investor meeting
                   </Typography>
-                  <Typography variant="body2" color="text.secondary">
+                  <Typography
+                    variant="body2"
+                    sx={{
+                      color: 'text.secondary'
+                    }}
+                  >
                     Mosaic, the first graphical browser, is introduced to the
                     average consumer.
                   </Typography>
-                  <Box display="flex" mt={2} alignItems="flex-start">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      mt: 2,
+                      alignItems: 'flex-start'
+                    }}
+                  >
                     <Card
                       sx={{
                         mr: 2
@@ -507,10 +545,10 @@ function Block4() {
               >
                 <TimelineOppositeContent
                   sx={{
+                    color: 'text.secondary',
                     width: '120px',
                     flex: 'none'
                   }}
-                  color="text.secondary"
                 >
                   11:15
                 </TimelineOppositeContent>
@@ -537,10 +575,21 @@ function Block4() {
                   <Typography variant="h4" gutterBottom>
                     Learning round table gathering
                   </Typography>
-                  <Typography variant="body2" color="text.secondary">
+                  <Typography
+                    variant="body2"
+                    sx={{
+                      color: 'text.secondary'
+                    }}
+                  >
                     First ever iPod launches.
                   </Typography>
-                  <Box display="flex" mt={1} alignItems="flex-start">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      mt: 1,
+                      alignItems: 'flex-start'
+                    }}
+                  >
                     <Button size="small" variant="outlined">
                       {t('Submit report')}
                     </Button>
@@ -554,10 +603,10 @@ function Block4() {
               >
                 <TimelineOppositeContent
                   sx={{
+                    color: 'text.secondary',
                     width: '120px',
                     flex: 'none'
                   }}
-                  color="text.secondary"
                 >
                   12:15
                 </TimelineOppositeContent>
@@ -584,7 +633,12 @@ function Block4() {
                   <Typography variant="h4" gutterBottom>
                     2003
                   </Typography>
-                  <Typography variant="body2" color="text.secondary">
+                  <Typography
+                    variant="body2"
+                    sx={{
+                      color: 'text.secondary'
+                    }}
+                  >
                     MySpace becomes the most popular social network.
                   </Typography>
                 </TimelineContent>
@@ -602,11 +656,11 @@ function Block4() {
           >
             <Scrollbar>
               <Box
-                display="flex"
-                py={4}
-                flexDirection="column"
-                alignItems="center"
                 sx={{
+                  display: 'flex',
+                  py: 4,
+                  flexDirection: 'column',
+                  alignItems: 'center',
                   textAlign: 'center'
                 }}
               >
@@ -637,10 +691,10 @@ function Block4() {
           >
             <Scrollbar>
               <Box
-                display="flex"
-                flexDirection="column"
-                alignItems="center"
                 sx={{
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
                   textAlign: 'center'
                 }}
               >
@@ -655,10 +709,21 @@ function Block4() {
                   <Button variant="contained">{t('Income')}</Button>
                   <Button>{t('Expenses')}</Button>
                 </ButtonGroup>
-                <Typography textAlign="center" variant="h3" gutterBottom>
+                <Typography
+                  variant="h3"
+                  gutterBottom
+                  sx={{
+                    textAlign: 'center'
+                  }}
+                >
                   {t('Total Sales')}
                 </Typography>
-                <Typography textAlign="center" variant="subtitle2">
+                <Typography
+                  variant="subtitle2"
+                  sx={{
+                    textAlign: 'center'
+                  }}
+                >
                   {t('Total performance for selected period')}
                 </Typography>
 
@@ -680,8 +745,8 @@ function Block4() {
         </>
       )}
       <Box
-        p={3}
         sx={{
+          p: 3,
           textAlign: 'center'
         }}
       >

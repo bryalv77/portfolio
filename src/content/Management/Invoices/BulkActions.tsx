@@ -1,3 +1,4 @@
+import ListItemButton from '@mui/material/ListItemButton';
 import { useState, useRef } from 'react';
 
 import {
@@ -6,7 +7,6 @@ import {
   IconButton,
   Button,
   ListItemText,
-  ListItem,
   List,
   Typography,
   styled
@@ -42,9 +42,25 @@ function BulkActions() {
 
   return (
     <>
-      <Box display="flex" alignItems="center" justifyContent="space-between">
-        <Box display="flex" alignItems="center">
-          <Typography variant="h5" color="text.secondary">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
+      >
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
+          <Typography
+            variant="h5"
+            sx={{
+              color: 'text.secondary'
+            }}
+          >
             {t('Bulk actions')}:
           </Typography>
           <ButtonError
@@ -90,12 +106,12 @@ function BulkActions() {
           }}
           component="nav"
         >
-          <ListItem button>
+          <ListItemButton>
             <ListItemText primary={t('Bulk delete selected')} />
-          </ListItem>
-          <ListItem button>
+          </ListItemButton>
+          <ListItemButton>
             <ListItemText primary={t('Resend email notification')} />
-          </ListItem>
+          </ListItemButton>
         </List>
       </Menu>
     </>

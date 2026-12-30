@@ -128,7 +128,9 @@ function AppointmentsAlt() {
             <Typography
               align="right"
               variant="subtitle1"
-              color="text.secondary"
+              sx={{
+                color: 'text.secondary'
+              }}
             >
               {t('since last month')}
             </Typography>
@@ -141,7 +143,13 @@ function AppointmentsAlt() {
           pt: 2
         }}
       >
-        <Box display="flex" alignItems="center" justifyContent="space-between">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
+        >
           <Box>
             <Typography
               variant="h4"
@@ -153,7 +161,12 @@ function AppointmentsAlt() {
             </Typography>
             <Typography variant="h2">678</Typography>
           </Box>
-          <Box height={90} width={200}>
+          <Box
+            sx={{
+              height: 90,
+              width: 200
+            }}
+          >
             <Chart
               options={Box1Options}
               series={Box1Data}

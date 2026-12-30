@@ -74,7 +74,12 @@ function TopProducts() {
             {products.slice(0, 3).map((product) => (
               <TableRow hover key={product.id}>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       sx={{
                         mr: 2,
@@ -118,7 +123,13 @@ function TopProducts() {
           </TableBody>
         </Table>
       </TableContainer>
-      <Box p={2} display="flex" justifyContent="center">
+      <Box
+        sx={{
+          p: 2,
+          display: 'flex',
+          justifyContent: 'center'
+        }}
+      >
         <Button variant="outlined">{t('View all Products')}</Button>
       </Box>
     </Card>

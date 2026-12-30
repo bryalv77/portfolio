@@ -92,7 +92,12 @@ function Block13() {
               </Typography>
             }
           />
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               sx={{
                 pr: 1
@@ -132,7 +137,12 @@ function Block13() {
               </Typography>
             }
           />
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               sx={{
                 pr: 1

@@ -162,8 +162,19 @@ function HealthStatus() {
           p: 2
         }}
       >
-        <Grid container spacing={6} alignItems="center">
-          <Grid item xs={12} sm={4}>
+        <Grid
+          container
+          spacing={6}
+          sx={{
+            alignItems: 'center'
+          }}
+        >
+          <Grid
+            size={{
+              xs: 12,
+              sm: 4
+            }}
+          >
             <BoxChartWrapperText>
               <div className="ChartText">
                 <IconButtonWrapper>
@@ -179,15 +190,20 @@ function HealthStatus() {
               />
             </BoxChartWrapperText>
           </Grid>
-          <Grid item xs={12} sm={8}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 8
+            }}
+          >
             <Box
               sx={{
+                display: 'flex',
+                alignItems: 'flex-start',
+                flexGrow: 1,
+                flexDirection: 'column',
                 mt: `-${theme.spacing(2)}`
               }}
-              display="flex"
-              alignItems="flex-start"
-              flexGrow={1}
-              flexDirection="column"
             >
               <Box
                 sx={{
@@ -195,10 +211,10 @@ function HealthStatus() {
                 }}
               >
                 <Typography
-                  color="text.primary"
                   variant="h1"
-                  lineHeight={1}
                   sx={{
+                    color: 'text.primary',
+                    lineHeight: 1,
                     pr: 0.5,
                     display: 'inline-flex',
                     fontSize: `${theme.typography.pxToRem(50)}`
@@ -207,10 +223,10 @@ function HealthStatus() {
                   82
                 </Typography>
                 <Typography
-                  color="text.secondary"
                   variant="h2"
-                  lineHeight={1}
                   sx={{
+                    color: 'text.secondary',
+                    lineHeight: 1,
                     pr: 2,
                     display: 'inline-flex'
                   }}
@@ -232,9 +248,16 @@ function HealthStatus() {
                 >
                   <ListItemText
                     primary={t('High accuracy test run')}
-                    primaryTypographyProps={{ variant: 'subtitle2' }}
+                    slotProps={{
+                      primary: { variant: 'subtitle2' }
+                    }}
                   />
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Text color="success">
                       <b>{t('Ok')}</b>
                     </Text>
@@ -255,9 +278,16 @@ function HealthStatus() {
                 >
                   <ListItemText
                     primary={t('Storage capacity')}
-                    primaryTypographyProps={{ variant: 'subtitle2' }}
+                    slotProps={{
+                      primary: { variant: 'subtitle2' }
+                    }}
                   />
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Text color="success">
                       <b>{t('Ok')}</b>
                     </Text>
@@ -278,9 +308,16 @@ function HealthStatus() {
                 >
                   <ListItemText
                     primary={t('Performance test')}
-                    primaryTypographyProps={{ variant: 'subtitle2' }}
+                    slotProps={{
+                      primary: { variant: 'subtitle2' }
+                    }}
                   />
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Text color="error">
                       <b>{t('Failed')}</b>
                     </Text>
@@ -300,8 +337,8 @@ function HealthStatus() {
       </Box>
       <Divider />
       <Box
-        py={2}
         sx={{
+          py: 2,
           textAlign: 'center'
         }}
       >

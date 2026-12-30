@@ -93,7 +93,6 @@ const LabelWarning = styled(Box)(
     display: inline-block;
     background: ${theme.palette.warning.main};
     color: ${theme.palette.warning.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -108,7 +107,6 @@ const LabelError = styled(Box)(
     display: inline-block;
     background: ${theme.palette.error.main};
     color: ${theme.palette.error.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -123,7 +121,6 @@ const LabelSuccess = styled(Box)(
     display: inline-block;
     background: ${theme.palette.success.main};
     color: ${theme.palette.success.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -156,11 +153,13 @@ function Block2() {
   return (
     <Card>
       <Box
-        px={3}
-        py={2}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          px: 3,
+          py: 2,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography
@@ -181,7 +180,12 @@ function Block2() {
         </IconButton>
       </Box>
       <Divider />
-      <Box px={3} pb={3}>
+      <Box
+        sx={{
+          px: 3,
+          pb: 3
+        }}
+      >
         <TableContainer>
           <TableWrapper>
             <TableHeadWrapper>
@@ -259,19 +263,19 @@ function Block2() {
                   <div>
                     <Typography
                       sx={{
+                        color: 'text.secondary',
                         display: 'flex',
                         justifyContent: 'flex-end',
                         alignItems: 'center'
                       }}
-                      color="text.secondary"
                     >
                       <Typography
-                        sx={{
-                          pr: 0.5
-                        }}
                         component="span"
                         variant="h4"
-                        color="text.primary"
+                        sx={{
+                          color: 'text.primary',
+                          pr: 0.5
+                        }}
                       >
                         $68,492
                       </Typography>
@@ -349,19 +353,19 @@ function Block2() {
                   <div>
                     <Typography
                       sx={{
+                        color: 'text.secondary',
                         display: 'flex',
                         justifyContent: 'flex-end',
                         alignItems: 'center'
                       }}
-                      color="text.secondary"
                     >
                       <Typography
-                        sx={{
-                          pr: 0.5
-                        }}
                         component="span"
                         variant="h4"
-                        color="text.primary"
+                        sx={{
+                          color: 'text.primary',
+                          pr: 0.5
+                        }}
                       >
                         $68,492
                       </Typography>
@@ -439,11 +443,11 @@ function Block2() {
                   <div>
                     <Typography
                       sx={{
+                        color: 'text.secondary',
                         display: 'flex',
                         justifyContent: 'flex-end',
                         alignItems: 'center'
                       }}
-                      color="text.secondary"
                     >
                       <Typography
                         sx={{

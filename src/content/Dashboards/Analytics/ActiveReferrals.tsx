@@ -40,7 +40,12 @@ function ActiveReferrals() {
   return (
     <Card>
       <CardContentWrapper>
-        <Typography variant="overline" color="text.primary">
+        <Typography
+          variant="overline"
+          sx={{
+            color: 'text.primary'
+          }}
+        >
           {t('Active Referrals')}
         </Typography>
 
@@ -59,12 +64,14 @@ function ActiveReferrals() {
 
           <ListItemText
             primary="275"
-            primaryTypographyProps={{
-              variant: 'h1',
-              sx: {
-                ml: 2
-              },
-              noWrap: true
+            slotProps={{
+              primary: {
+                variant: 'h1',
+                sx: {
+                  ml: 2
+                },
+                noWrap: true
+              }
             }}
           />
         </ListItem>
@@ -79,7 +86,7 @@ function ActiveReferrals() {
           <ListItemText
             primary={
               <>
-                <Link fontWeight="bold" href="#">
+                <Link sx={{ fontWeight: 'bold' }} href="#">
                   {t('See referring domains')}
                 </Link>
                 <Box
@@ -92,7 +99,9 @@ function ActiveReferrals() {
                 </Box>
               </>
             }
-            primaryTypographyProps={{ variant: 'body2', noWrap: true }}
+            slotProps={{
+              primary: { variant: 'body2', noWrap: true }
+            }}
           />
         </ListItem>
       </CardContentWrapper>

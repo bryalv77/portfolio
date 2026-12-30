@@ -317,27 +317,51 @@ function Routing() {
       </Head>
       <Container maxWidth={false}>
         <Grid container spacing={4}>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <PageHeader heading="Routing" subheading="" />
           </Grid>
-          <Grid item xs={12}>
-            <Typography paragraph>
+          <Grid size={12}>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               In Next.js, a page is a React Component exported from a .js, .jsx,
               .ts, or .tsx file in the pages directory. Each page is associated
               with a route based on its file name.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Example: If you create <code>pages/about.tsx</code> or{' '}
               <code>pages/About/index.tsx</code> that exports a React component
               like below, it will be accessible at <code>/about</code>.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Any route like /post/1, /post/abc, etc. will be matched by{' '}
               <code>pages/post/[pid].js</code>. The matched path parameter will
               be sent as a query parameter to the page, and it will be merged
               with the other query parameters.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               The example below is a sample from the <code>/pages</code> folder.
             </Typography>
             <Prism
@@ -352,7 +376,13 @@ function Routing() {
             <Typography variant="h2" sx={{ mb: 2 }}>
               Sidebar Navigation
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               To modify the current sidebar navigation, edit the following file{' '}
               <code>
                 src\layouts\ExtendedSidebarLayout\Sidebar\SidebarMenu\items.ts

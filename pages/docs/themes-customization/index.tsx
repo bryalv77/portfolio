@@ -7,13 +7,13 @@ import { Prism } from 'react-syntax-highlighter';
 import a11yDark from 'react-syntax-highlighter/dist/cjs/styles/prism/a11y-dark';
 
 function ThemesCustomization() {
-  const themeDir = `📦theme
-  ┣ 📂schemes
-  ┃ ┣ 📜GreyGooseTheme.ts
-  ┃ ┣ 📜PureLightTheme.ts
-  ┃ ┗ 📜PurpleFlowTheme.ts
-  ┣ 📜base.ts
-  ┗ 📜ThemeProvider.tsx`;
+  const themeDir = `theme
+  ┣ schemes
+  ┃ ┣ GreyGooseTheme.ts
+  ┃ ┣ PureLightTheme.ts
+  ┃ ┗ PurpleFlowTheme.ts
+  ┣ base.ts
+  ┗ ThemeProvider.tsx`;
 
   const themeCustom = `const themeColors = {
     primary: '#5569ff',
@@ -89,16 +89,28 @@ function ThemesCustomization() {
       </Head>
       <Container maxWidth={false}>
         <Grid container spacing={4}>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <PageHeader heading="Themes Customization" subheading="" />
           </Grid>
-          <Grid item xs={12}>
-            <Typography paragraph>
-              Tokyo White NextJS Typescript Admin Dashboard comes with 3 predefined
-              color schemes: <code>Pure Light</code>,{' '}
+          <Grid size={12}>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
+              Tokyo White NextJS Typescript Admin Dashboard comes with 3
+              predefined color schemes: <code>Pure Light</code>,{' '}
               <code>Purple Flow</code> and <code>Grey Goose</code>.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               If you're looking to use only a single color scheme, then you'll
               need to remove the files and references for the color schemes that
               you're not going to use from <code>/src/theme/schemes</code>,{' '}
@@ -106,7 +118,13 @@ function ThemesCustomization() {
               <code>/src/theme/ThemeProvider.tsx</code>.
             </Typography>
             <br />
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               You can find all the theme logic inside the{' '}
               <code>/src/theme/</code> folder. Switch between themes using the
               top right 'cog' menu in the live preview demo.
@@ -123,11 +141,23 @@ function ThemesCustomization() {
             <Typography variant="h2" sx={{ mb: 2 }}>
               Custom Schemes
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Each color scheme has it's individual file making it easy to
               create new ones or modify existing.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               For example, if you were to modify the sidebar style for the{' '}
               <code>Pure Light</code> theme you would have to edit sidebar
               colors section inside{' '}

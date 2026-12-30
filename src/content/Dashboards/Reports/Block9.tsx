@@ -29,12 +29,12 @@ function Block9() {
     },
     stroke: {
       colors: [theme.colors.primary.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.primary.main],
     markers: {
-      size: 0
+      size: 4
     },
     tooltip: {
       fixed: {
@@ -89,12 +89,12 @@ function Block9() {
     },
     stroke: {
       colors: [theme.colors.alpha.trueWhite[100]],
-      curve: 'smooth',
+      curve: 'straight',
       width: 3
     },
     colors: [theme.colors.alpha.trueWhite[100]],
     markers: {
-      size: 0
+      size: 4
     },
     tooltip: {
       fixed: {
@@ -141,16 +141,23 @@ function Block9() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <Card
           sx={{
             p: 3
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography gutterBottom variant="h1">
@@ -169,7 +176,6 @@ function Block9() {
               variant="outlined"
               size="small"
               sx={{
-                textTransform: 'uppercase',
                 fontWeight: 'bold',
                 py: 0.6,
                 fontSize: `${theme.typography.pxToRem(11)}`
@@ -188,7 +194,12 @@ function Block9() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <Card
           sx={{
             p: 3,
@@ -196,9 +207,11 @@ function Block9() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography
@@ -231,7 +244,12 @@ function Block9() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <Card
           sx={{
             p: 3,
@@ -239,9 +257,11 @@ function Block9() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography
@@ -274,7 +294,12 @@ function Block9() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <Card
           sx={{
             p: 3,
@@ -282,9 +307,11 @@ function Block9() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography

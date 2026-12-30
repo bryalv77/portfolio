@@ -44,7 +44,7 @@ function Block1() {
     stroke: {
       show: true,
       colors: [theme.colors.warning.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 2
     },
     legend: {
@@ -224,7 +224,12 @@ function Block1() {
 
   return (
     <Grid container spacing={3}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible'
@@ -234,17 +239,19 @@ function Block1() {
             sx={{
               p: 3
             }}
-            titleTypographyProps={{
-              component: 'h5',
-              variant: 'caption',
-              fontWeight: 'bold'
-            }}
             action={
               <IconButton size="small" color="secondary">
                 <MoreVertTwoToneIcon />
               </IconButton>
             }
             title={t('Monthly sales')}
+            slotProps={{
+              title: {
+                component: 'h5',
+                variant: 'caption',
+                fontWeight: 'bold'
+              }
+            }}
           />
           <CardContent
             sx={{
@@ -264,7 +271,12 @@ function Block1() {
             >
               $8,489
             </Typography>
-            <Typography fontWeight="bold" variant="h4">
+            <Typography
+              variant="h4"
+              sx={{
+                fontWeight: 'bold'
+              }}
+            >
               <Text color="success">+54</Text>
             </Typography>
           </CardContent>
@@ -276,7 +288,12 @@ function Block1() {
           />
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible'
@@ -286,17 +303,19 @@ function Block1() {
             sx={{
               p: 3
             }}
-            titleTypographyProps={{
-              component: 'h5',
-              variant: 'caption',
-              fontWeight: 'bold'
-            }}
             action={
               <IconButton size="small" color="secondary">
                 <MoreVertTwoToneIcon />
               </IconButton>
             }
             title={t('Last 10 orders')}
+            slotProps={{
+              title: {
+                component: 'h5',
+                variant: 'caption',
+                fontWeight: 'bold'
+              }
+            }}
           />
           <CardContent
             sx={{
@@ -316,7 +335,12 @@ function Block1() {
             >
               $1,598
             </Typography>
-            <Typography fontWeight="bold" variant="h4">
+            <Typography
+              variant="h4"
+              sx={{
+                fontWeight: 'bold'
+              }}
+            >
               <Text color="error">-20%</Text>
             </Typography>
           </CardContent>
@@ -328,7 +352,12 @@ function Block1() {
           />
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             overflow: 'visible'
@@ -338,17 +367,19 @@ function Block1() {
             sx={{
               p: 3
             }}
-            titleTypographyProps={{
-              component: 'h5',
-              variant: 'caption',
-              fontWeight: 'bold'
-            }}
             action={
               <IconButton size="small" color="secondary">
                 <MoreVertTwoToneIcon />
               </IconButton>
             }
             title={'2022 ' + t('Total sales')}
+            slotProps={{
+              title: {
+                component: 'h5',
+                variant: 'caption',
+                fontWeight: 'bold'
+              }
+            }}
           />
           <CardContent
             sx={{
@@ -368,7 +399,12 @@ function Block1() {
             >
               $9,324
             </Typography>
-            <Typography fontWeight="bold" variant="h4">
+            <Typography
+              variant="h4"
+              sx={{
+                fontWeight: 'bold'
+              }}
+            >
               <Text color="info">+546</Text>
             </Typography>
           </CardContent>

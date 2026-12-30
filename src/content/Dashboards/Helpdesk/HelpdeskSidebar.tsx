@@ -10,6 +10,9 @@ import {
 import { useTranslation } from 'react-i18next';
 import Text from 'src/components/Text';
 import { Chart } from 'src/components/Chart';
+import SentimentDissatisfiedTwoToneIcon from '@mui/icons-material/SentimentDissatisfiedTwoTone';
+import SentimentNeutralTwoToneIcon from '@mui/icons-material/SentimentNeutralTwoTone';
+import SentimentSatisfiedTwoToneIcon from '@mui/icons-material/SentimentSatisfiedTwoTone';
 import type { ApexOptions } from 'apexcharts';
 
 const BoxChartWrapperText = styled(Box)(
@@ -144,7 +147,11 @@ function HelpdeskSidebar() {
   const chartSeries = [25, 41, 34];
 
   return (
-    <Box p={{ xs: 2, md: 4 }}>
+    <Box
+      sx={{
+        p: { xs: 2, md: 4 }
+      }}
+    >
       <Typography variant="h4" gutterBottom>
         {t('Customer Satisfaction')}
       </Typography>
@@ -172,50 +179,66 @@ function HelpdeskSidebar() {
       </BoxChartWrapperText>
 
       <Box
-        display="flex"
-        alignItems="center"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
           my: 1
         }}
       >
-        <AvatarUnhappy variant="rounded">🙁</AvatarUnhappy>
+        <AvatarUnhappy variant="rounded">
+          <SentimentDissatisfiedTwoToneIcon />
+        </AvatarUnhappy>
         <Box>
           <Typography variant="h5">
-            <Text color="error">{t('Bad, bad, bad')}</Text>
+            <Text color="error">{t('Bad')}</Text>
           </Typography>
-          <Typography variant="subtitle1" color="text.secondary">
+          <Typography
+            variant="subtitle1"
+            sx={{
+              color: 'text.secondary'
+            }}
+          >
             <b>5</b> {t('customers are unhappy')}
           </Typography>
         </Box>
       </Box>
       <Box
-        display="flex"
-        alignItems="center"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
           my: 1
         }}
       >
-        <AvatarOk variant="rounded">😐</AvatarOk>
+        <AvatarOk variant="rounded">
+          <SentimentNeutralTwoToneIcon />
+        </AvatarOk>
         <Box>
           <Typography variant="h5">
-            <Text color="warning">{t("Meh, it's ok!")}</Text>
+            <Text color="warning">{t('Ok')}</Text>
           </Typography>
-          <Typography variant="subtitle1" color="text.secondary">
+          <Typography
+            variant="subtitle1"
+            sx={{
+              color: 'text.secondary'
+            }}
+          >
             <b>232</b> {t('customers could use some improvements')}
           </Typography>
         </Box>
       </Box>
       <Box
-        display="flex"
-        alignItems="center"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
           my: 1
         }}
       >
-        <AvatarHappy variant="rounded">😀</AvatarHappy>
+        <AvatarHappy variant="rounded">
+          <SentimentSatisfiedTwoToneIcon />
+        </AvatarHappy>
         <Box>
           <Typography variant="h5">
-            <Text color="success">{t('Everything is super!')}</Text>
+            <Text color="success">{t('Good')}</Text>
           </Typography>
         </Box>
       </Box>
@@ -230,14 +253,26 @@ function HelpdeskSidebar() {
         {t('Tickets by Channel')}
       </Typography>
 
-      <Box py={2}>
-        <Box display="flex" alignItems="center" justifyContent="space-between">
+      <Box
+        sx={{
+          py: 2
+        }}
+      >
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
+        >
           <Typography variant="h5">
             {t('Website')}{' '}
             <Typography
               variant="subtitle1"
-              color="text.secondary"
               component="span"
+              sx={{
+                color: 'text.secondary'
+              }}
             >
               (23)
             </Typography>
@@ -250,14 +285,26 @@ function HelpdeskSidebar() {
           variant="determinate"
         />
       </Box>
-      <Box py={2}>
-        <Box display="flex" alignItems="center" justifyContent="space-between">
+      <Box
+        sx={{
+          py: 2
+        }}
+      >
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
+        >
           <Typography variant="h5">
             {t('Email')}{' '}
             <Typography
               variant="subtitle1"
-              color="text.secondary"
               component="span"
+              sx={{
+                color: 'text.secondary'
+              }}
             >
               (23)
             </Typography>
@@ -270,14 +317,26 @@ function HelpdeskSidebar() {
           variant="determinate"
         />
       </Box>
-      <Box pt={2}>
-        <Box display="flex" alignItems="center" justifyContent="space-between">
+      <Box
+        sx={{
+          pt: 2
+        }}
+      >
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
+        >
           <Typography variant="h5">
             {t('Social Accounts')}{' '}
             <Typography
               variant="subtitle1"
-              color="text.secondary"
               component="span"
+              sx={{
+                color: 'text.secondary'
+              }}
             >
               (23)
             </Typography>
@@ -301,14 +360,26 @@ function HelpdeskSidebar() {
         {t('Tickets by Topics')}
       </Typography>
 
-      <Box py={2}>
-        <Box display="flex" alignItems="center" justifyContent="space-between">
+      <Box
+        sx={{
+          py: 2
+        }}
+      >
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
+        >
           <Typography variant="h5">
             {t('Shipment')}{' '}
             <Typography
               variant="subtitle1"
-              color="text.secondary"
               component="span"
+              sx={{
+                color: 'text.secondary'
+              }}
             >
               (15)
             </Typography>
@@ -321,14 +392,26 @@ function HelpdeskSidebar() {
           variant="determinate"
         />
       </Box>
-      <Box py={2}>
-        <Box display="flex" alignItems="center" justifyContent="space-between">
+      <Box
+        sx={{
+          py: 2
+        }}
+      >
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
+        >
           <Typography variant="h5">
             {t('Troubleshooting')}{' '}
             <Typography
               variant="subtitle1"
-              color="text.secondary"
               component="span"
+              sx={{
+                color: 'text.secondary'
+              }}
             >
               (12)
             </Typography>
@@ -341,14 +424,26 @@ function HelpdeskSidebar() {
           variant="determinate"
         />
       </Box>
-      <Box pt={2}>
-        <Box display="flex" alignItems="center" justifyContent="space-between">
+      <Box
+        sx={{
+          pt: 2
+        }}
+      >
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
+        >
           <Typography variant="h5">
             {t('eCommerce Issues')}{' '}
             <Typography
               variant="subtitle1"
-              color="text.secondary"
               component="span"
+              sx={{
+                color: 'text.secondary'
+              }}
             >
               (66)
             </Typography>

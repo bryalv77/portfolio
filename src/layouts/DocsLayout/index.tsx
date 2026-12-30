@@ -42,7 +42,7 @@ const DocsLayout: FC<DocsLayoutProps> = ({ children }) => {
                 borderTopLeftRadius: 0
               }}
             >
-              {children || { children }}
+              {children}
             </Card>
           </Container>
           <Footer />

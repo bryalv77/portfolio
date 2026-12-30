@@ -12,11 +12,13 @@ function Footer() {
   return (
     <FooterWrapper className="footer-wrapper">
       <Box
-        p={4}
-        display={{ xs: 'block', md: 'flex' }}
-        alignItems="center"
-        textAlign={{ xs: 'center', md: 'left' }}
-        justifyContent="space-between"
+        sx={{
+          p: 4,
+          display: { xs: 'block', md: 'flex' },
+          alignItems: 'center',
+          textAlign: { xs: 'center', md: 'left' },
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography variant="subtitle1">

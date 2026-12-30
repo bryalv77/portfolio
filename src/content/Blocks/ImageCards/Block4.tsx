@@ -31,7 +31,6 @@ const Label = styled(Box)(
   ({ theme }) => `
     background: ${theme.palette.success.main};
     color: ${theme.palette.success.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -85,7 +84,12 @@ function Block4() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             textAlign: 'center',
@@ -112,9 +116,11 @@ function Block4() {
           }}
         >
           <BgComposed
-            display="flex"
-            alignItems="center"
-            justifyContent="center"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
             className="MuiBgComposed"
           >
             <IconButtonWrapper
@@ -182,7 +188,12 @@ function Block4() {
           </CardActions>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             textAlign: 'center',
@@ -215,10 +226,12 @@ function Block4() {
           }}
         >
           <BgComposed
-            display="flex"
-            flexDirection="column"
-            alignItems="center"
-            justifyContent="center"
+            sx={{
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
             className="MuiBgComposed"
           >
             <Avatar
@@ -301,7 +314,12 @@ function Block4() {
           </CardActions>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             textAlign: 'center',
@@ -328,9 +346,11 @@ function Block4() {
           }}
         >
           <BgComposed
-            display="flex"
-            alignItems="center"
-            justifyContent="center"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
             className="MuiBgComposed"
           >
             <IconButtonWrapper

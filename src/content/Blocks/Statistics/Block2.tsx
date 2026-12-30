@@ -9,7 +9,13 @@ function Block2() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             p: 3,
@@ -25,10 +31,12 @@ function Block2() {
             {t('Income')}
           </Typography>
           <Box
-            pt={1.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pt: 1.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               variant="h2"
@@ -59,7 +67,13 @@ function Block2() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             p: 3,
@@ -75,10 +89,12 @@ function Block2() {
             {t('Spendings')}
           </Typography>
           <Box
-            pt={1.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pt: 1.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               variant="h2"
@@ -109,7 +125,13 @@ function Block2() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             p: 3,
@@ -125,10 +147,12 @@ function Block2() {
             {t('Earnings')}
           </Typography>
           <Box
-            pt={1.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pt: 1.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               variant="h2"
@@ -159,7 +183,13 @@ function Block2() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} md={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 3
+        }}
+      >
         <Card
           sx={{
             p: 3,
@@ -175,10 +205,12 @@ function Block2() {
             {t('Losses')}
           </Typography>
           <Box
-            pt={1.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pt: 1.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               variant="h2"

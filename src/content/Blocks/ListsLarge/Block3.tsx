@@ -155,16 +155,18 @@ function Block3() {
         sx={{
           p: 2
         }}
-        titleTypographyProps={{
-          component: 'h4',
-          variant: 'h3'
-        }}
         action={
           <Button size="small" variant="text">
             {'View all'}
           </Button>
         }
         title={t('Top sellers')}
+        slotProps={{
+          title: {
+            component: 'h4',
+            variant: 'h3'
+          }
+        }}
       />
       <Divider />
       <Box
@@ -173,20 +175,22 @@ function Block3() {
         }}
       >
         <Box
-          p={3}
-          display="flex"
-          alignItems="flex-start"
-          justifyContent="space-between"
+          sx={{
+            p: 3,
+            display: 'flex',
+            alignItems: 'flex-start',
+            justifyContent: 'space-between'
+          }}
         >
           <Box>
             <Typography
-              fontWeight="bold"
               gutterBottom
-              sx={{
-                fontSize: `${theme.typography.pxToRem(12)}`
-              }}
               component="h6"
               variant="caption"
+              sx={{
+                fontWeight: 'bold',
+                fontSize: `${theme.typography.pxToRem(12)}`
+              }}
             >
               {t('New accounts')}
             </Typography>
@@ -199,7 +203,12 @@ function Block3() {
             >
               $8,489
             </Typography>
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Text flex color="error">
                 <ArrowUpwardTwoToneIcon fontSize="small" />
               </Text>
@@ -224,7 +233,11 @@ function Block3() {
             <EmojiObjectsTwoToneIcon />
           </Avatar>
         </Box>
-        <Box px={2}>
+        <Box
+          sx={{
+            px: 2
+          }}
+        >
           <Chart
             options={Box2Options}
             series={Box2Data}
@@ -235,14 +248,14 @@ function Block3() {
       </Box>
       <Divider />
       <Typography
-        fontWeight="bold"
+        component="h6"
+        variant="caption"
         sx={{
+          fontWeight: 'bold',
           py: 1,
           px: 2,
           fontSize: `${theme.typography.pxToRem(13)}`
         }}
-        component="h6"
-        variant="caption"
       >
         {t('Top Sellers')}
       </Typography>
@@ -267,7 +280,12 @@ function Block3() {
                     mr: 1.5
                   }}
                 >
-                  <Box display="inline-flex" position="relative">
+                  <Box
+                    sx={{
+                      display: 'inline-flex',
+                      position: 'relative'
+                    }}
+                  >
                     <Box
                       sx={{
                         animationDuration: '550ms',
@@ -341,13 +359,13 @@ function Block3() {
                       {item.username}
                     </Link>
                   }
-                  primaryTypographyProps={{
-                    variant: 'h5',
-                    noWrap: true
-                  }}
                   secondary={
                     <>
-                      <Box mt={0.5}>
+                      <Box
+                        sx={{
+                          mt: 0.5
+                        }}
+                      >
                         <Label color="secondary">
                           <b>{item.sales}</b>
                         </Label>{' '}
@@ -355,12 +373,24 @@ function Block3() {
                       </Box>
                     </>
                   }
-                  secondaryTypographyProps={{
-                    variant: 'subtitle2',
-                    noWrap: true
+                  slotProps={{
+                    primary: {
+                      variant: 'h5',
+                      noWrap: true
+                    },
+
+                    secondary: {
+                      variant: 'subtitle2',
+                      noWrap: true
+                    }
                   }}
                 />
-                <Typography variant="subtitle2" fontWeight="bold">
+                <Typography
+                  variant="subtitle2"
+                  sx={{
+                    fontWeight: 'bold'
+                  }}
+                >
                   ${item.value}
                 </Typography>
               </ListItem>

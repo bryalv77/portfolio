@@ -52,7 +52,7 @@ function Block1() {
     },
     stroke: {
       colors: [theme.colors.primary.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 4
     },
     grid: {
@@ -90,17 +90,23 @@ function Block1() {
 
   return (
     <Card>
-      <Box p={3}>
+      <Box
+        sx={{
+          p: 3
+        }}
+      >
         <Stack
           direction="row"
-          justifyContent="space-evenly"
-          alignItems="stretch"
           divider={<Divider orientation="vertical" flexItem />}
           spacing={0}
+          sx={{
+            justifyContent: 'space-evenly',
+            alignItems: 'stretch'
+          }}
         >
           <Box
-            p={1}
             sx={{
+              p: 1,
               textAlign: 'center'
             }}
           >
@@ -111,8 +117,8 @@ function Block1() {
             <Typography variant="subtitle2">{t('revenue')}</Typography>
           </Box>
           <Box
-            p={1}
             sx={{
+              p: 1,
               textAlign: 'center'
             }}
           >
@@ -123,8 +129,8 @@ function Block1() {
             <Typography variant="subtitle2">{t('users')}</Typography>
           </Box>
           <Box
-            p={1}
             sx={{
+              p: 1,
               textAlign: 'center'
             }}
           >
@@ -138,8 +144,8 @@ function Block1() {
       </Box>
       <Divider />
       <Box
-        p={2}
         sx={{
+          p: 2,
           textAlign: 'center'
         }}
       >
@@ -149,9 +155,9 @@ function Block1() {
       </Box>
       <Divider />
       <Box
-        px={2}
-        py={3}
         sx={{
+          px: 2,
+          py: 3,
           background: `${theme.colors.alpha.black[5]}`
         }}
       >

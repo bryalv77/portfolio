@@ -232,12 +232,7 @@ function HeaderUserbox() {
           horizontal: 'right'
         }}
       >
-        <MenuUserBox
-          sx={{
-            minWidth: 210
-          }}
-          display="flex"
-        >
+        <MenuUserBox sx={{ display: 'flex', minWidth: 210 }}>
           <Avatar variant="rounded" alt={user.name} src={user.avatar} />
           <UserBoxText>
             <UserBoxLabel variant="body1">{user.name}</UserBoxLabel>
@@ -254,10 +249,12 @@ function HeaderUserbox() {
         <MenuListWrapperPrimary disablePadding>
           <MenuItem>
             <ListItemText
-              primaryTypographyProps={{
-                variant: 'h5'
-              }}
               primary={t('My account')}
+              slotProps={{
+                primary: {
+                  variant: 'h5'
+                }
+              }}
             />
             <ChevronRightTwoToneIcon
               sx={{
@@ -268,12 +265,19 @@ function HeaderUserbox() {
           </MenuItem>
           <MenuItem>
             <ListItemText
-              primaryTypographyProps={{
-                variant: 'h5'
-              }}
               primary={t('Profile settings')}
+              slotProps={{
+                primary: {
+                  variant: 'h5'
+                }
+              }}
             />
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <DotLegend
                 style={{
                   background: `${theme.colors.warning.main}`
@@ -290,10 +294,12 @@ function HeaderUserbox() {
           </MenuItem>
           <MenuItem>
             <ListItemText
-              primaryTypographyProps={{
-                variant: 'h5'
-              }}
               primary={t('Active tasks')}
+              slotProps={{
+                primary: {
+                  variant: 'h5'
+                }
+              }}
             />
             <ChevronRightTwoToneIcon
               sx={{
@@ -304,12 +310,28 @@ function HeaderUserbox() {
           </MenuItem>
         </MenuListWrapperPrimary>
         <Divider />
-        <Box m={1}>
-          <Box px={2} pt={1} pb={0.5} display="flex" alignItems="flex-start">
+        <Box
+          sx={{
+            m: 1
+          }}
+        >
+          <Box
+            sx={{
+              px: 2,
+              pt: 1,
+              pb: 0.5,
+              display: 'flex',
+              alignItems: 'flex-start'
+            }}
+          >
             <Text color="warning">
               <MonetizationOnTwoToneIcon fontSize="large" />
             </Text>
-            <Box ml={1}>
+            <Box
+              sx={{
+                ml: 1
+              }}
+            >
               <Typography variant="h3">$14,264</Typography>
               <Typography noWrap variant="subtitle2">
                 {t('total value')}
@@ -324,7 +346,11 @@ function HeaderUserbox() {
           />
         </Box>
         <Divider />
-        <Box m={1}>
+        <Box
+          sx={{
+            m: 1
+          }}
+        >
           <Button color="primary" fullWidth onClick={handleLogout}>
             <LockOpenTwoToneIcon
               sx={{

@@ -63,7 +63,12 @@ function Block3() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative'
@@ -113,9 +118,7 @@ function Block3() {
                 lineHeight: 1.5
               }}
             >
-              You can build unlimited layout styles using any of the 500+
-              included components and elements. This is a powerful and unique
-              template for all modern web technologies.
+              Sample card content.
             </Typography>
             <Label color="primary">
               <b>$1,685</b>
@@ -127,7 +130,13 @@ function Block3() {
                 width: '60%'
               }}
             />
-            <Box display="flex" alignItems="center" justifyContent="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
+            >
               <Dot
                 sx={{
                   background: `${theme.colors.gradients.blue2}`
@@ -162,7 +171,12 @@ function Block3() {
           </CardContent>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative'
@@ -212,9 +226,7 @@ function Block3() {
                 lineHeight: 1.5
               }}
             >
-              You can build unlimited layout styles using any of the 500+
-              included components and elements. This is a powerful and unique
-              template for all modern web technologies.
+              Sample card content.
             </Typography>
             <Label color="primary">
               <b>$176</b>
@@ -226,7 +238,13 @@ function Block3() {
                 width: '60%'
               }}
             />
-            <Box display="flex" alignItems="center" justifyContent="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
+            >
               <Dot
                 sx={{
                   background: `${theme.colors.gradients.black2}`
@@ -256,7 +274,12 @@ function Block3() {
           </CardContent>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative'
@@ -306,9 +329,7 @@ function Block3() {
                 lineHeight: 1.5
               }}
             >
-              You can build unlimited layout styles using any of the 500+
-              included components and elements. This is a powerful and unique
-              template for all modern web technologies.
+              Sample card content.
             </Typography>
             <Label color="primary">
               <b>$299</b>
@@ -320,7 +341,13 @@ function Block3() {
                 width: '60%'
               }}
             />
-            <Box display="flex" alignItems="center" justifyContent="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
+            >
               <Dot
                 sx={{
                   background: `${theme.colors.gradients.blue4}`

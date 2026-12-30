@@ -39,8 +39,6 @@ function ActivityTab() {
             <MoreHorizTwoToneIcon />
           </IconButton>
         }
-        titleTypographyProps={{ variant: 'h4' }}
-        subheaderTypographyProps={{ variant: 'subtitle2' }}
         title="Allison Lipshutz"
         subheader={
           <>
@@ -48,9 +46,23 @@ function ActivityTab() {
             <Link href="#">#managers</Link>, Google Inc.
           </>
         }
+        slotProps={{
+          title: { variant: 'h4' },
+          subheader: { variant: 'subtitle2' }
+        }}
       />
-      <Box px={3} pb={2}>
-        <Typography variant="h4" fontWeight="normal">
+      <Box
+        sx={{
+          px: 3,
+          pb: 2
+        }}
+      >
+        <Typography
+          variant="h4"
+          sx={{
+            fontWeight: 'normal'
+          }}
+        >
           Welcome to organizing your remote office for maximum productivity.
         </Typography>
       </Box>
@@ -61,7 +73,11 @@ function ActivityTab() {
         image="/static/images/placeholders/covers/6.jpg"
         title="Card Cover"
       />
-      <Box p={3}>
+      <Box
+        sx={{
+          p: 3
+        }}
+      >
         <Typography
           variant="h2"
           sx={{
@@ -71,7 +87,10 @@ function ActivityTab() {
           Organizing Your Remote Office for Maximum Productivity
         </Typography>
         <Typography variant="subtitle2">
-          <Link href="#">example.com</Link> • 4 {t('mins read')}
+          <Link href="#">example.com</Link>
+          <Box component="span" sx={{ ml: 1 }}>
+            4 {t('mins read')}
+          </Box>
         </Typography>
       </Box>
       <Divider />
@@ -108,11 +127,13 @@ function ActivityTab() {
             <Text color="black">
               <b>485</b>
             </Text>{' '}
-            {t('reactions')} •{' '}
-            <Text color="black">
-              <b>63</b>
-            </Text>{' '}
-            {t('comments')}
+            {t('reactions')}
+            <Box component="span" sx={{ ml: 1 }}>
+              <Text color="black">
+                <b>63</b>
+              </Text>{' '}
+              {t('comments')}
+            </Box>
           </Typography>
         </Box>
       </CardActionsWrapper>

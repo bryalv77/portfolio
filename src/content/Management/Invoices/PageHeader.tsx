@@ -33,7 +33,7 @@ import {
   useMediaQuery,
   TableFooter
 } from '@mui/material';
-import DatePicker from '@mui/lab/DatePicker';
+import { DatePicker } from '@mui/x-date-pickers/DatePicker';
 import { useSnackbar } from 'notistack';
 import AddTwoToneIcon from '@mui/icons-material/AddTwoTone';
 import DeleteTwoToneIcon from '@mui/icons-material/DeleteTwoTone';
@@ -134,16 +134,19 @@ function PageHeader() {
 
   return (
     <>
-      <Grid container justifyContent="space-between" alignItems="center">
-        <Grid item>
+      <Grid
+        container
+        sx={{
+          justifyContent: 'space-between',
+          alignItems: 'center'
+        }}
+      >
+        <Grid>
           <Typography variant="h3" component="h3" gutterBottom>
             {t('Invoices')}
           </Typography>
-          <Typography variant="subtitle2">
-            {t('All recent invoices can be found below')}
-          </Typography>
         </Grid>
-        <Grid item>
+        <Grid>
           <Button
             sx={{
               mt: { xs: 2, sm: 0 }
@@ -169,9 +172,6 @@ function PageHeader() {
         >
           <Typography variant="h4" gutterBottom>
             {t('Create invoice')}
-          </Typography>
-          <Typography variant="subtitle2">
-            {t('Use this modal dialog to create a new invoice')}
           </Typography>
         </DialogTitle>
         <Formik
@@ -219,8 +219,17 @@ function PageHeader() {
                 }}
               >
                 <Grid container spacing={3}>
-                  <Grid item xs={12} md={6}>
-                    <Box pb={1}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      md: 6
+                    }}
+                  >
+                    <Box
+                      sx={{
+                        pb: 1
+                      }}
+                    >
                       <b>{t('Invoice Number')}:</b>
                     </Box>
                     <TextField
@@ -235,8 +244,12 @@ function PageHeader() {
                       variant="outlined"
                     />
                   </Grid>
-                  <Grid item xs={12}>
-                    <Box pb={1}>
+                  <Grid size={12}>
+                    <Box
+                      sx={{
+                        pb: 1
+                      }}
+                    >
                       <b>{t('Recipient')}:</b>
                     </Box>
                     <Autocomplete
@@ -264,26 +277,39 @@ function PageHeader() {
                           {...params}
                           variant="outlined"
                           fullWidth
-                          InputLabelProps={{
-                            shrink: true
+                          slotProps={{
+                            ...params.slotProps,
+                            inputLabel: {
+                              ...params.slotProps.inputLabel,
+                              shrink: true
+                            }
                           }}
                           placeholder={t('Select invoice recipient...')}
                         />
                       )}
-                      renderTags={(members, getTagProps) =>
+                      renderValue={(members, getItemProps) =>
                         members.map((ev, index: number) => (
                           <Chip
                             key={ev.name}
                             label={ev.name}
-                            {...getTagProps({ index })}
+                            {...getItemProps({ index })}
                             avatar={<Avatar src={ev.avatar} />}
                           />
                         ))
                       }
                     />
                   </Grid>
-                  <Grid item xs={12} md={6}>
-                    <Box pb={1}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      md: 6
+                    }}
+                  >
+                    <Box
+                      sx={{
+                        pb: 1
+                      }}
+                    >
                       <b>{t('Invoice Date')}:</b>
                     </Box>
                     <DatePicker
@@ -291,17 +317,24 @@ function PageHeader() {
                       onChange={(newValue) => {
                         setValue(newValue);
                       }}
-                      renderInput={(params) => (
-                        <TextField
-                          fullWidth
-                          placeholder={t('Select date...')}
-                          {...params}
-                        />
-                      )}
+                      slotProps={{
+                        textField: {
+                          fullWidth: true
+                        }
+                      }}
                     />
                   </Grid>
-                  <Grid item xs={12} md={6}>
-                    <Box pb={1}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      md: 6
+                    }}
+                  >
+                    <Box
+                      sx={{
+                        pb: 1
+                      }}
+                    >
                       <b>{t('Due Date')}:</b>
                     </Box>
                     <DatePicker
@@ -309,13 +342,11 @@ function PageHeader() {
                       onChange={(newValue1) => {
                         setValue1(newValue1);
                       }}
-                      renderInput={(params) => (
-                        <TextField
-                          fullWidth
-                          placeholder={t('Select date...')}
-                          {...params}
-                        />
-                      )}
+                      slotProps={{
+                        textField: {
+                          fullWidth: true
+                        }
+                      }}
                     />
                   </Grid>
                 </Grid>
@@ -368,12 +399,19 @@ function PageHeader() {
                         <Typography
                           gutterBottom
                           variant="caption"
-                          color="text.secondary"
-                          fontWeight="bold"
+                          sx={{
+                            color: 'text.secondary',
+                            fontWeight: 'bold'
+                          }}
                         >
                           {t('Total')}:
                         </Typography>
-                        <Typography variant="h3" fontWeight="bold">
+                        <Typography
+                          variant="h3"
+                          sx={{
+                            fontWeight: 'bold'
+                          }}
+                        >
                           {numeral(9458).format(`$0,0.00`)}
                         </Typography>
                       </TableCell>
@@ -381,7 +419,12 @@ function PageHeader() {
                   </TableFooter>
                 </Table>
               </TableContainer>
-              <Box px={3} pt={3}>
+              <Box
+                sx={{
+                  px: 3,
+                  pt: 3
+                }}
+              >
                 <TextField
                   label={t('Additional informations')}
                   multiline

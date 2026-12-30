@@ -20,7 +20,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
     font-size: ${theme.typography.pxToRem(13)};
     font-weight: bold;
-    text-transform: uppercase;
     border-radius: ${theme.general.borderRadiusSm};
     padding: ${theme.spacing(0.9, 1.5, 0.7)};
     line-height: 1;
@@ -100,7 +99,11 @@ function Block13() {
       >
         Senior UX Designer
       </Typography>
-      <Box mt={1}>
+      <Box
+        sx={{
+          mt: 1
+        }}
+      >
         <LabelWrapper
           sx={{
             background: `${theme.colors.warning.main}`,
@@ -119,11 +122,16 @@ function Block13() {
         }}
       >
         {t(
-          'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+          'Sample card content.'
         )}
         .
       </Typography>
-      <Box display="flex" justifyContent="center">
+      <Box
+        sx={{
+          display: 'flex',
+          justifyContent: 'center'
+        }}
+      >
         <Tooltip arrow placement="top" title={t('View details')}>
           <IconButton
             sx={{

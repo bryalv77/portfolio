@@ -60,7 +60,13 @@ function Block10() {
           <MoreHorizTwoToneIcon />
         </IconButton>
       </CardActions>
-      <Box mb={2} display="flex" alignItems="center">
+      <Box
+        sx={{
+          mb: 2,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Avatar
           variant="rounded"
           sx={{
@@ -71,9 +77,9 @@ function Block10() {
         />
         <Box
           sx={{
+            ml: 1.5,
             width: '100%'
           }}
-          ml={1.5}
         >
           <Link
             href="#"
@@ -95,10 +101,10 @@ function Block10() {
             Freelance Designer, Mutual Inc.
           </Typography>
           <Box
-            display="flex"
-            alignItems="center"
-            flex={1}
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              flex: 1,
               width: '100%'
             }}
           >
@@ -111,12 +117,12 @@ function Block10() {
               value={63}
             />
             <Typography
+              variant="body1"
               sx={{
+                fontWeight: 'bold',
+                textAlign: 'right',
                 pl: 1
               }}
-              fontWeight="bold"
-              variant="body1"
-              textAlign="right"
             >
               +63%
             </Typography>
@@ -125,7 +131,7 @@ function Block10() {
       </Box>
       <Typography variant="subtitle2">
         {t(
-          'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+          'Sample card content.'
         )}
         .
       </Typography>
@@ -140,28 +146,34 @@ function Block10() {
         <List dense>
           <ListItem>
             <ListItemText
-              primaryTypographyProps={{
-                variant: 'h5'
-              }}
               primary={t('Email') + ':'}
+              slotProps={{
+                primary: {
+                  variant: 'h5'
+                }
+              }}
             />
             <Typography variant="subtitle1">russotry@russo.com</Typography>
           </ListItem>
           <ListItem>
             <ListItemText
-              primaryTypographyProps={{
-                variant: 'h5'
-              }}
               primary={t('Job Description') + ':'}
+              slotProps={{
+                primary: {
+                  variant: 'h5'
+                }
+              }}
             />
             <Typography variant="subtitle1">Project Manager</Typography>
           </ListItem>
           <ListItem>
             <ListItemText
-              primaryTypographyProps={{
-                variant: 'h5'
-              }}
               primary={t('Location') + ':'}
+              slotProps={{
+                primary: {
+                  variant: 'h5'
+                }
+              }}
             />
             <Typography variant="subtitle1">San Francisco, USA</Typography>
           </ListItem>
@@ -173,7 +185,6 @@ function Block10() {
         color="success"
         sx={{
           backgroundColor: `${theme.colors.success.lighter}`,
-          textTransform: 'uppercase',
           py: 1.5,
           '&:hover': {
             backgroundColor: `${theme.colors.success.main}`,

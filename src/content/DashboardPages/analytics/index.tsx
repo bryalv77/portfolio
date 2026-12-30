@@ -21,48 +21,94 @@ function DashboardAnalyticsContent() {
         <PageHeader />
       </PageTitleWrapper>
       <Grid
-        sx={{ px: 4 }}
         container
         direction="row"
-        justifyContent="center"
-        alignItems="stretch"
         spacing={3}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch',
+          px: 4
+        }}
       >
-        <Grid item lg={8} md={6} xs={12}>
+        <Grid
+          size={{
+            lg: 8,
+            md: 6,
+            xs: 12
+          }}
+        >
           <Grid
             container
             spacing={3}
             direction="row"
-            justifyContent="center"
-            alignItems="stretch"
+            sx={{
+              justifyContent: 'center',
+              alignItems: 'stretch'
+            }}
           >
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <ActiveReferrals />
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <PendingInvitations />
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <BounceRate />
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <ConversionsAlt />
             </Grid>
           </Grid>
         </Grid>
-        <Grid item lg={4} md={6} xs={12}>
+        <Grid
+          size={{
+            lg: 4,
+            md: 6,
+            xs: 12
+          }}
+        >
           <SessionsByCountry />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <AudienceOverview />
         </Grid>
-        <Grid item md={5} xs={12}>
+        <Grid
+          size={{
+            md: 5,
+            xs: 12
+          }}
+        >
           <Conversions />
         </Grid>
-        <Grid item md={7} xs={12}>
+        <Grid
+          size={{
+            md: 7,
+            xs: 12
+          }}
+        >
           <TopLandingPages />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <TrafficSources />
         </Grid>
       </Grid>

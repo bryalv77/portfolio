@@ -47,14 +47,16 @@ function ManagementProductSingle() {
       </PageTitleWrapper>
 
       <Grid
-        sx={{ px: 4 }}
         container
         direction="row"
-        justifyContent="center"
-        alignItems="stretch"
         spacing={3}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch',
+          px: 4
+        }}
       >
-        <Grid item xs={12}>
+        <Grid size={12}>
           <ProductBody product={product} />
         </Grid>
       </Grid>

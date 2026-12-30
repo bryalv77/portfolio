@@ -103,11 +103,14 @@ function SalesByCategory() {
       <CardContent>
         <Grid container spacing={3}>
           <Grid
-            md={6}
-            item
-            display="flex"
-            justifyContent="center"
-            alignItems="center"
+            size={{
+              md: 6
+            }}
+            sx={{
+              display: 'flex',
+              justifyContent: 'center',
+              alignItems: 'center'
+            }}
           >
             <Chart
               height={228}
@@ -116,7 +119,15 @@ function SalesByCategory() {
               type="donut"
             />
           </Grid>
-          <Grid md={6} item display="flex" alignItems="center">
+          <Grid
+            size={{
+              md: 6
+            }}
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Box>
               {sales.labels.map((label: string, i: number) => (
                 <Typography

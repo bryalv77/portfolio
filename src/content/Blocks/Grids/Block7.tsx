@@ -53,7 +53,12 @@ function Block7() {
       }}
     >
       <Grid container spacing={4}>
-        <Grid item xs={12} md={3}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 3
+          }}
+        >
           <CardBorderBottom
             sx={{
               boxShadow: `${theme.colors.shadows.success}`,
@@ -65,7 +70,11 @@ function Block7() {
                 <Text color="success">
                   <PersonTwoToneIcon fontSize="large" />
                 </Text>
-                <Box mt={0.5}>
+                <Box
+                  sx={{
+                    mt: 0.5
+                  }}
+                >
                   <Typography component="span" variant="h4">
                     1,585
                   </Typography>{' '}
@@ -76,8 +85,8 @@ function Block7() {
               </Box>
               <Typography
                 component="span"
-                color="text.secondary"
                 sx={{
+                  color: 'text.secondary',
                   opacity: 0.5,
                   display: 'flex'
                 }}
@@ -87,7 +96,12 @@ function Block7() {
             </CardActionAreaWrapper>
           </CardBorderBottom>
         </Grid>
-        <Grid item xs={12} md={3}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 3
+          }}
+        >
           <CardBorderBottom
             sx={{
               boxShadow: `${theme.colors.shadows.warning}`,
@@ -99,7 +113,11 @@ function Block7() {
                 <Text color="warning">
                   <MonetizationOnTwoToneIcon fontSize="large" />
                 </Text>
-                <Box mt={0.5}>
+                <Box
+                  sx={{
+                    mt: 0.5
+                  }}
+                >
                   <Typography component="span" variant="h4">
                     32,595
                   </Typography>{' '}
@@ -110,8 +128,8 @@ function Block7() {
               </Box>
               <Typography
                 component="span"
-                color="text.secondary"
                 sx={{
+                  color: 'text.secondary',
                   opacity: 0.5,
                   display: 'flex'
                 }}
@@ -121,7 +139,12 @@ function Block7() {
             </CardActionAreaWrapper>
           </CardBorderBottom>
         </Grid>
-        <Grid item xs={12} md={3}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 3
+          }}
+        >
           <CardBorderBottom
             sx={{
               boxShadow: `${theme.colors.shadows.primary}`,
@@ -133,7 +156,11 @@ function Block7() {
                 <Text color="primary">
                   <AccountBalanceWalletTwoToneIcon fontSize="large" />
                 </Text>
-                <Box mt={0.5}>
+                <Box
+                  sx={{
+                    mt: 0.5
+                  }}
+                >
                   <Typography component="span" variant="h4">
                     $12,634
                   </Typography>{' '}
@@ -144,8 +171,8 @@ function Block7() {
               </Box>
               <Typography
                 component="span"
-                color="text.secondary"
                 sx={{
+                  color: 'text.secondary',
                   opacity: 0.5,
                   display: 'flex'
                 }}
@@ -155,7 +182,12 @@ function Block7() {
             </CardActionAreaWrapper>
           </CardBorderBottom>
         </Grid>
-        <Grid item xs={12} md={3}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 3
+          }}
+        >
           <CardBorderBottom
             sx={{
               boxShadow: `${theme.colors.shadows.error}`,
@@ -167,7 +199,11 @@ function Block7() {
                 <Text color="error">
                   <SubscriptionsTwoToneIcon fontSize="large" />
                 </Text>
-                <Box mt={0.5}>
+                <Box
+                  sx={{
+                    mt: 0.5
+                  }}
+                >
                   <Typography component="span" variant="h4">
                     643
                   </Typography>{' '}
@@ -178,8 +214,8 @@ function Block7() {
               </Box>
               <Typography
                 component="span"
-                color="text.secondary"
                 sx={{
+                  color: 'text.secondary',
                   opacity: 0.5,
                   display: 'flex'
                 }}

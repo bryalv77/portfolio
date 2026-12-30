@@ -37,7 +37,7 @@ function ActiveServers() {
 
   const chartOptions: ApexOptions = {
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       width: [0, 5]
     },
     theme: {
@@ -56,7 +56,7 @@ function ActiveServers() {
       hover: {
         sizeOffset: 2
       },
-      shape: 'circle',
+      shape: 'square',
       size: 6,
       strokeWidth: 3,
       strokeOpacity: 1,
@@ -68,11 +68,6 @@ function ActiveServers() {
       opacity: 1
     },
     states: {
-      normal: {
-        filter: {
-          type: 'none'
-        }
-      },
       hover: {
         filter: {
           type: 'none'
@@ -162,7 +157,12 @@ function ActiveServers() {
       <CardHeader title={t('Active Servers')} />
       <Divider />
       <Grid container>
-        <Grid item xs={12} md>
+        <Grid
+          size={{
+            xs: 12,
+            md: 'grow'
+          }}
+        >
           <List disablePadding component="div">
             <ListItemWrapper>
               <ListItemAvatar
@@ -176,9 +176,11 @@ function ActiveServers() {
               </ListItemAvatar>
               <ListItemText
                 primary="Frankfurt"
-                primaryTypographyProps={{ variant: 'h5' }}
                 secondary="material-ui.com"
-                secondaryTypographyProps={{ variant: 'subtitle1' }}
+                slotProps={{
+                  primary: { variant: 'h5' },
+                  secondary: { variant: 'subtitle1' }
+                }}
               />
 
               <Box
@@ -190,9 +192,9 @@ function ActiveServers() {
                 <Typography
                   align="right"
                   variant="body2"
-                  color="text.secondary"
                   noWrap
                   sx={{
+                    color: 'text.secondary',
                     pt: 0.5
                   }}
                 >
@@ -216,9 +218,11 @@ function ActiveServers() {
               </ListItemAvatar>
               <ListItemText
                 primary="San Francisco"
-                primaryTypographyProps={{ variant: 'h5' }}
                 secondary="google.com"
-                secondaryTypographyProps={{ variant: 'subtitle1' }}
+                slotProps={{
+                  primary: { variant: 'h5' },
+                  secondary: { variant: 'subtitle1' }
+                }}
               />
 
               <Box
@@ -230,9 +234,9 @@ function ActiveServers() {
                 <Typography
                   align="right"
                   variant="body2"
-                  color="text.secondary"
                   noWrap
                   sx={{
+                    color: 'text.secondary',
                     pt: 0.5
                   }}
                 >
@@ -256,9 +260,11 @@ function ActiveServers() {
               </ListItemAvatar>
               <ListItemText
                 primary="Barcelona"
-                primaryTypographyProps={{ variant: 'h5' }}
                 secondary="example.xyz"
-                secondaryTypographyProps={{ variant: 'subtitle1' }}
+                slotProps={{
+                  primary: { variant: 'h5' },
+                  secondary: { variant: 'subtitle1' }
+                }}
               />
 
               <Box
@@ -270,9 +276,9 @@ function ActiveServers() {
                 <Typography
                   align="right"
                   variant="body2"
-                  color="text.secondary"
                   noWrap
                   sx={{
+                    color: 'text.secondary',
                     pt: 0.5
                   }}
                 >
@@ -296,9 +302,11 @@ function ActiveServers() {
               </ListItemAvatar>
               <ListItemText
                 primary="Toulouse"
-                primaryTypographyProps={{ variant: 'h5' }}
                 secondary="city.example"
-                secondaryTypographyProps={{ variant: 'subtitle1' }}
+                slotProps={{
+                  primary: { variant: 'h5' },
+                  secondary: { variant: 'subtitle1' }
+                }}
               />
 
               <Box
@@ -310,9 +318,9 @@ function ActiveServers() {
                 <Typography
                   align="right"
                   variant="body2"
-                  color="text.secondary"
                   noWrap
                   sx={{
+                    color: 'text.secondary',
                     pt: 0.5
                   }}
                 >
@@ -326,7 +334,12 @@ function ActiveServers() {
           </List>
         </Grid>
         <Divider orientation="vertical" flexItem />
-        <Grid item xs={12} md>
+        <Grid
+          size={{
+            xs: 12,
+            md: 'grow'
+          }}
+        >
           <Box
             sx={{
               p: 3,

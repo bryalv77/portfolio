@@ -30,7 +30,13 @@ function Block3() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} sm={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -38,7 +44,12 @@ function Block3() {
             pt: 3
           }}
         >
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <AvatarWrapper
               sx={{
                 background: `${theme.colors.gradients.blue4}`
@@ -59,9 +70,9 @@ function Block3() {
             </Typography>
           </Box>
           <Box
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               ml: -2,
               pt: 2,
               pb: 1.5,
@@ -87,14 +98,22 @@ function Block3() {
             align="center"
             variant="body2"
             noWrap
-            color="text.secondary"
             component="div"
+            sx={{
+              color: 'text.secondary'
+            }}
           >
             <b>+36%</b> from last month
           </Typography>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -102,7 +121,12 @@ function Block3() {
             pt: 3
           }}
         >
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <AvatarWrapper
               sx={{
                 background: `${theme.colors.gradients.orange3}`
@@ -123,9 +147,9 @@ function Block3() {
             </Typography>
           </Box>
           <Box
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               ml: -2,
               pt: 2,
               pb: 1.5,
@@ -151,14 +175,22 @@ function Block3() {
             align="center"
             variant="body2"
             noWrap
-            color="text.secondary"
             component="div"
+            sx={{
+              color: 'text.secondary'
+            }}
           >
             <b>+65%</b> from last month
           </Typography>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -166,7 +198,12 @@ function Block3() {
             pt: 3
           }}
         >
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <AvatarWrapper
               sx={{
                 background: `${theme.colors.success.main}`
@@ -187,9 +224,9 @@ function Block3() {
             </Typography>
           </Box>
           <Box
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               ml: -2,
               pt: 2,
               pb: 1.5,
@@ -215,14 +252,22 @@ function Block3() {
             align="center"
             variant="body2"
             noWrap
-            color="text.secondary"
             component="div"
+            sx={{
+              color: 'text.secondary'
+            }}
           >
             <b>+22%</b> from last month
           </Typography>
         </Card>
       </Grid>
-      <Grid item xs={12} sm={6} lg={3}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          lg: 3
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -230,7 +275,12 @@ function Block3() {
             pt: 3
           }}
         >
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <AvatarWrapper
               sx={{
                 background: `${theme.colors.primary.main}`
@@ -251,9 +301,9 @@ function Block3() {
             </Typography>
           </Box>
           <Box
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               ml: -2,
               pt: 2,
               pb: 1.5,
@@ -279,8 +329,10 @@ function Block3() {
             align="center"
             variant="body2"
             noWrap
-            color="text.secondary"
             component="div"
+            sx={{
+              color: 'text.secondary'
+            }}
           >
             <b>-15.35%</b> from last month
           </Typography>

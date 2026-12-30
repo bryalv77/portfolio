@@ -62,10 +62,10 @@ function Projects() {
   return (
     <>
       <Box
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
           pb: 3
         }}
       >
@@ -77,7 +77,12 @@ function Projects() {
         </Box>
       </Box>
       <Grid container spacing={4}>
-        <Grid item xs={12} md={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 4
+          }}
+        >
           <Box>
             <CardHeader
               sx={{
@@ -95,9 +100,11 @@ function Projects() {
                 </IconButton>
               }
               title={t('Fix Urgent Mobile App Bugs')}
-              titleTypographyProps={{
-                variant: 'h5',
-                color: 'textPrimary'
+              slotProps={{
+                title: {
+                  variant: 'h5',
+                  color: 'textPrimary'
+                }
               }}
             />
             <Box>
@@ -221,7 +228,12 @@ function Projects() {
             </Box>
           </Box>
         </Grid>
-        <Grid item xs={12} md={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 4
+          }}
+        >
           <Box>
             <CardHeader
               sx={{
@@ -243,9 +255,11 @@ function Projects() {
                 </IconButton>
               }
               title={t('Replace Placeholder Images')}
-              titleTypographyProps={{
-                variant: 'h5',
-                color: 'textPrimary'
+              slotProps={{
+                title: {
+                  variant: 'h5',
+                  color: 'textPrimary'
+                }
               }}
             />
             <Box>
@@ -345,7 +359,12 @@ function Projects() {
             </Box>
           </Box>
         </Grid>
-        <Grid item xs={12} md={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 4
+          }}
+        >
           <Box>
             <CardHeader
               sx={{
@@ -380,9 +399,11 @@ function Projects() {
                 </IconButton>
               }
               title={t('BloomUI Redesign Project')}
-              titleTypographyProps={{
-                variant: 'h5',
-                color: 'textPrimary'
+              slotProps={{
+                title: {
+                  variant: 'h5',
+                  color: 'textPrimary'
+                }
               }}
             />
             <Box>

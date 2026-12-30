@@ -1,6 +1,5 @@
 import { Grid, Typography, Avatar, useTheme } from '@mui/material';
 import { useTranslation } from 'react-i18next';
-import { format } from 'date-fns';
 
 function PageHeader() {
   const { t }: { t: any } = useTranslation();
@@ -13,8 +12,13 @@ function PageHeader() {
   };
 
   return (
-    <Grid container alignItems="center">
-      <Grid item>
+    <Grid
+      container
+      sx={{
+        alignItems: 'center'
+      }}
+    >
+      <Grid>
         <Avatar
           sx={{
             mr: 2,
@@ -26,13 +30,9 @@ function PageHeader() {
           src={user.avatar}
         />
       </Grid>
-      <Grid item>
+      <Grid>
         <Typography variant="h3" component="h3" gutterBottom>
           {t('Welcome')}, {user.name}!
-        </Typography>
-        <Typography variant="subtitle2">
-          {t('These are your analytics stats for today')},{' '}
-          <b>{format(new Date(), 'MMMM dd yyyy')}</b>
         </Typography>
       </Grid>
     </Grid>

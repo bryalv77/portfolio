@@ -1,7 +1,9 @@
-import { Fragment, ChangeEvent, useState, useEffect } from 'react';
+import { useUrlTab } from 'src/hooks/useUrlTab';
+import TextField from '@mui/material/TextField';
+import { Fragment, ChangeEvent, useEffect } from 'react';
 
-import { DragDropContext } from 'react-beautiful-dnd';
-import type { DropResult } from 'react-beautiful-dnd';
+import { DragDropContext } from '@hello-pangea/dnd';
+import type { DropResult } from '@hello-pangea/dnd';
 import { useDispatch, useSelector } from 'src/store';
 import { getProject, moveTask } from 'src/slices/projects_board';
 import Head from 'next/head';
@@ -26,7 +28,6 @@ import {
   Avatar,
   Box,
   Autocomplete,
-  TextField,
   Chip,
   Divider,
   Typography,
@@ -192,7 +193,7 @@ const TabsContainerWrapper = styled(Box)(
 function ApplicationsProjectsBoard() {
   const { t }: { t: any } = useTranslation();
 
-  const [currentTab, setCurrentTab] = useState<string>('development_meeting');
+  const [currentTab, setCurrentTab] = useUrlTab('development_meeting');
 
   const tabs = [
     { value: 'react_migration', label: t('React Project Migration') },
@@ -314,14 +315,16 @@ function ApplicationsProjectsBoard() {
       </PageTitleWrapper>
 
       <Grid
-        sx={{ px: 4 }}
         container
         direction="row"
-        justifyContent="center"
-        alignItems="stretch"
         spacing={3}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch',
+          px: 4
+        }}
       >
-        <Grid item xs={12}>
+        <Grid size={12}>
           <TabsContainerWrapper>
             <Tabs
               onChange={handleTabsChange}
@@ -348,11 +351,19 @@ function ApplicationsProjectsBoard() {
             <Grid
               container
               direction="row"
-              justifyContent="center"
-              alignItems="stretch"
               spacing={3}
+              sx={{
+                justifyContent: 'center',
+                alignItems: 'stretch'
+              }}
             >
-              <Grid item xs={12} lg={6} md={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  lg: 6,
+                  md: 6
+                }}
+              >
                 <Autocomplete
                   multiple
                   sx={{ m: 2 }}
@@ -371,26 +382,36 @@ function ApplicationsProjectsBoard() {
                       {...params}
                       variant="outlined"
                       fullWidth
-                      InputLabelProps={{
-                        shrink: true
+                      slotProps={{
+                        ...params.slotProps,
+                        inputLabel: {
+                          ...params.slotProps.inputLabel,
+                          shrink: true
+                        }
                       }}
                       label={t('Assigned')}
                       placeholder={t('Select assignees...')}
                     />
                   )}
-                  renderTags={(assignees, getTagProps) =>
+                  renderValue={(assignees, getItemProps) =>
                     assignees.map((ev, index: number) => (
                       <Chip
                         key={ev.name}
                         label={ev.name}
-                        {...getTagProps({ index })}
+                        {...getItemProps({ index })}
                         avatar={<Avatar src={ev.avatar} />}
                       />
                     ))
                   }
                 />
               </Grid>
-              <Grid item xs={12} lg={6} md={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  lg: 6,
+                  md: 6
+                }}
+              >
                 <Autocomplete
                   sx={{ m: 2 }}
                   limitTags={2}
@@ -399,12 +420,19 @@ function ApplicationsProjectsBoard() {
                   renderOption={(props, option) => (
                     <Fragment key={option.name}>
                       <li {...props}>
-                        <Box flex={1} py={1}>
+                        <Box
+                          sx={{
+                            flex: 1,
+                            py: 1
+                          }}
+                        >
                           <Box
-                            display="flex"
-                            alignItems="center"
-                            justifyContent="space-between"
-                            pb={1}
+                            sx={{
+                              display: 'flex',
+                              alignItems: 'center',
+                              justifyContent: 'space-between',
+                              pb: 1
+                            }}
                           >
                             <Typography variant="h5">{option.name}</Typography>
                             <Label color="success">{option.progress}%</Label>
@@ -427,8 +455,12 @@ function ApplicationsProjectsBoard() {
                       {...params}
                       variant="outlined"
                       fullWidth
-                      InputLabelProps={{
-                        shrink: true
+                      slotProps={{
+                        ...params.slotProps,
+                        inputLabel: {
+                          ...params.slotProps.inputLabel,
+                          shrink: true
+                        }
                       }}
                       label={t('Sprint')}
                       placeholder={t('Select sprint...')}
@@ -439,7 +471,7 @@ function ApplicationsProjectsBoard() {
             </Grid>
           </FilterOptions>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <TasksWrapperContent>
             <DragDropContext onDragEnd={handleDragEnd}>
               <TasksWrapper>

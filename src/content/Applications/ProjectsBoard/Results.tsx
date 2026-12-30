@@ -1,7 +1,7 @@
 import { useState, FC, ChangeEvent } from 'react';
 import PropTypes from 'prop-types';
 import { useSnackbar } from 'notistack';
-import { Droppable, Draggable } from 'react-beautiful-dnd';
+import { Droppable, Draggable } from '@hello-pangea/dnd';
 import {
   Box,
   ClickAwayListener,
@@ -121,11 +121,13 @@ const Results: FC<ResultsProps> = ({ listId }) => {
       }}
     >
       <Box
-        px={2}
-        pt={2}
-        display="flex"
-        justifyContent="space-between"
-        alignItems="center"
+        sx={{
+          px: 2,
+          pt: 2,
+          display: 'flex',
+          justifyContent: 'space-between',
+          alignItems: 'center'
+        }}
       >
         {isRenaming ? (
           <ClickAwayListener onClickAway={handleRename}>
@@ -139,11 +141,22 @@ const Results: FC<ResultsProps> = ({ listId }) => {
             />
           </ClickAwayListener>
         ) : (
-          <Typography color="inherit" variant="h3" onClick={handleRenameInit}>
+          <Typography
+            variant="h3"
+            onClick={handleRenameInit}
+            sx={{
+              color: 'inherit'
+            }}
+          >
             {list.name}
           </Typography>
         )}
-        <Box display="flex" alignItems="center">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <Tooltip arrow placement="top" title={t('Rename')}>
             <IconButtonEdit onClick={handleRenameInit}>
               <EditTwoToneIcon />
@@ -154,7 +167,12 @@ const Results: FC<ResultsProps> = ({ listId }) => {
           </Label>
         </Box>
       </Box>
-      <Box px={2} pt={2}>
+      <Box
+        sx={{
+          px: 2,
+          pt: 2
+        }}
+      >
         <Tooltip placement="top" arrow title={t('Add new task')}>
           <ButtonAdd size="small" color="secondary" fullWidth>
             <AddTwoToneIcon fontSize="small" />
@@ -162,7 +180,12 @@ const Results: FC<ResultsProps> = ({ listId }) => {
         </Tooltip>
       </Box>
       {list.taskIds.length === 0 && (
-        <Box p={4} textAlign="center">
+        <Box
+          sx={{
+            p: 4,
+            textAlign: 'center'
+          }}
+        >
           <Typography variant="subtitle2">
             {t('Drag tasks here to assign them to this board')}
           </Typography>
@@ -198,7 +221,12 @@ const Results: FC<ResultsProps> = ({ listId }) => {
           </Box>
         )}
       </Droppable>
-      <Box px={2} pb={2}>
+      <Box
+        sx={{
+          px: 2,
+          pb: 2
+        }}
+      >
         <Tooltip placement="top" arrow title={t('Add new task')}>
           <ButtonAdd size="small" color="secondary" fullWidth>
             <AddTwoToneIcon fontSize="small" />

@@ -30,7 +30,7 @@ function TimeSpent() {
 
   const chartOptions: ApexOptions = {
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       width: [0, 5]
     },
     theme: {
@@ -46,7 +46,7 @@ function TimeSpent() {
       hover: {
         sizeOffset: 1
       },
-      shape: 'circle',
+      shape: 'square',
       size: 8,
       strokeWidth: 4,
       strokeOpacity: 1,
@@ -144,9 +144,9 @@ function TimeSpent() {
         }
         action={
           <Box
-            display="flex"
-            alignItems="flex-start"
             sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
               p: 1
             }}
           >
@@ -165,7 +165,9 @@ function TimeSpent() {
               <Typography
                 align="center"
                 variant="subtitle2"
-                color="text.secondary"
+                sx={{
+                  color: 'text.secondary'
+                }}
               >
                 {t('total spent')}
               </Typography>
@@ -173,7 +175,9 @@ function TimeSpent() {
           </Box>
         }
         title={t('Time Spent')}
-        titleTypographyProps={{ variant: 'h4' }}
+        slotProps={{
+          title: { variant: 'h4' }
+        }}
       />
       <CardContent
         sx={{

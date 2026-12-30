@@ -39,14 +39,14 @@ function ResourcesAlarm() {
       }
     },
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       width: [3, 3]
     },
     theme: {
       mode: theme.palette.mode
     },
     markers: {
-      size: 0
+      size: 4
     },
     colors: [theme.colors.primary.main, theme.colors.error.main],
     labels: [

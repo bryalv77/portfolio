@@ -51,7 +51,12 @@ function Block3() {
 
   return (
     <Grid container spacing={3}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -81,8 +86,8 @@ function Block3() {
             </Typography>
             <Typography
               variant="subtitle2"
-              fontWeight="bold"
               sx={{
+                fontWeight: 'bold',
                 fontSize: `${theme.typography.pxToRem(15)}`
               }}
             >
@@ -100,7 +105,12 @@ function Block3() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -130,8 +140,8 @@ function Block3() {
             </Typography>
             <Typography
               variant="subtitle2"
-              fontWeight="bold"
               sx={{
+                fontWeight: 'bold',
                 fontSize: `${theme.typography.pxToRem(15)}`
               }}
             >
@@ -149,7 +159,12 @@ function Block3() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             px: 3,
@@ -179,8 +194,8 @@ function Block3() {
             </Typography>
             <Typography
               variant="subtitle2"
-              fontWeight="bold"
               sx={{
+                fontWeight: 'bold',
                 fontSize: `${theme.typography.pxToRem(15)}`
               }}
             >

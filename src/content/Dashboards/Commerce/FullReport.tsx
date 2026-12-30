@@ -39,8 +39,10 @@ function FullReport() {
           }}
           title={t('Want full report?')}
           subheader={t('Get it today by clicking the button below.')}
-          subheaderTypographyProps={{ variant: 'body1' }}
-          titleTypographyProps={{ variant: 'h3', gutterBottom: true }}
+          slotProps={{
+            title: { variant: 'h3', gutterBottom: true },
+            subheader: { variant: 'body1' }
+          }}
         />
         <ImgWrapper src="/static/images/placeholders/illustrations/5.svg" />
         <CardActions

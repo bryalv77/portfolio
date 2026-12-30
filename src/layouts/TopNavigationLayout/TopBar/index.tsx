@@ -122,8 +122,18 @@ function TopBar() {
         }}
         maxWidth="xl"
       >
-        <Box display="flex" justifyContent="space-between" alignItems="center">
-          <Box display="flex">
+        <Box
+          sx={{
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center'
+          }}
+        >
+          <Box
+            sx={{
+              display: 'flex'
+            }}
+          >
             <Logo />
             <Box
               component="span"
@@ -134,7 +144,11 @@ function TopBar() {
               <Search />
             </Box>
           </Box>
-          <Box display="flex">
+          <Box
+            sx={{
+              display: 'flex'
+            }}
+          >
             <Box
               component="span"
               sx={{
@@ -142,7 +156,11 @@ function TopBar() {
               }}
             >
               <LanguageSwitcher />
-              <Box mx={1}>
+              <Box
+                sx={{
+                  mx: 1
+                }}
+              >
                 <Notifications />
               </Box>
             </Box>
@@ -168,9 +186,8 @@ function TopBar() {
           }}
         />
         <Box
-          display="flex"
-          alignItems="center"
           sx={{
+            alignItems: 'center',
             width: '100%',
             display: { xs: 'none', md: 'inline-block' }
           }}

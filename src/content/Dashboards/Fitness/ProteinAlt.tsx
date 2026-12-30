@@ -43,7 +43,9 @@ function ProteinAlt() {
             <Typography
               align="right"
               variant="subtitle2"
-              color="text.secondary"
+              sx={{
+                color: 'text.secondary'
+              }}
             >
               {t('grams')}
             </Typography>

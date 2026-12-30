@@ -1,11 +1,5 @@
-import {
-  Box,
-  Typography,
-  List,
-  ListItem,
-  ListItemText,
-  styled
-} from '@mui/material';
+import ListItemButton from '@mui/material/ListItemButton';
+import { Box, Typography, List, ListItemText, styled } from '@mui/material';
 import Scrollbar from 'src/components/Scrollbar';
 import ChevronRightTwoToneIcon from '@mui/icons-material/ChevronRightTwoTone';
 import Link from 'src/components/Link';
@@ -25,7 +19,7 @@ const SidebarWrapper = styled(Box)(
 
 const ListWrapper = styled(List)(
   ({ theme }) => `
-  .MuiListItem-button {
+  .MuiListItemButton-root {
     margin: ${theme.spacing(0.5)} 0;
     color: ${theme.colors.alpha.black[70]};
 
@@ -69,32 +63,33 @@ function Sidebar() {
       <Scrollbar>
         <Typography
           component="div"
-          fontWeight="bold"
-          color="text.primary"
+          variant="caption"
           sx={{
+            fontWeight: 'bold',
+            color: 'text.primary',
             pt: 2,
             px: 2
           }}
-          variant="caption"
         >
           Documentation
         </Typography>
         <ListWrapper sx={{ p: 2 }}>
           {links.map((link) => (
-            <ListItem
+            <ListItemButton
               sx={{ pr: 0.5 }}
               key={link.id}
-              button
               activeClassName="Mui-selected"
               component={Link}
               href={link.url}
             >
               <ListItemText
-                primaryTypographyProps={{ variant: 'h4' }}
                 primary={link.title}
+                slotProps={{
+                  primary: { variant: 'h4' }
+                }}
               />
               <ChevronRightTwoToneIcon />
-            </ListItem>
+            </ListItemButton>
           ))}
         </ListWrapper>
       </Scrollbar>

@@ -50,11 +50,11 @@ function SidebarFooter() {
   return (
     <Box
       sx={{
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
         height: 60
       }}
-      display="flex"
-      alignItems="center"
-      justifyContent="center"
     >
       <LightTooltip placement="top" arrow title={t('Events Calendar')}>
         <IconButton
@@ -83,7 +83,6 @@ function SidebarFooter() {
           }}
           sx={{
             '.MuiBadge-badge': {
-              animation: 'pulse 1s infinite',
               top: '5%',
               transition: `${theme.transitions.create(['all'])}`
             }

@@ -82,11 +82,12 @@ function ReviewsTab() {
     <>
       <Grid container spacing={0}>
         <Grid
-          xs={12}
-          md={6}
-          item
           sx={{
             position: 'relative'
+          }}
+          size={{
+            xs: 12,
+            md: 6
           }}
         >
           <Box
@@ -106,10 +107,20 @@ function ReviewsTab() {
               flexItem
             />
           </Box>
-          <Box p={3}>
+          <Box
+            sx={{
+              p: 3
+            }}
+          >
             <Typography variant="h2">
               {t('Customer Reviews')}{' '}
-              <Typography component="span" variant="h2" color="text.secondary">
+              <Typography
+                component="span"
+                variant="h2"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 (75)
               </Typography>
             </Typography>
@@ -132,7 +143,12 @@ function ReviewsTab() {
                 >
                   <Typography variant="h5">5 {t('stars')}</Typography>
                 </Box>
-                <Box px={2} flexGrow={1}>
+                <Box
+                  sx={{
+                    px: 2,
+                    flexGrow: 1
+                  }}
+                >
                   <LinearProgressWrapper
                     value={84}
                     color="primary"
@@ -160,7 +176,12 @@ function ReviewsTab() {
                 >
                   <Typography variant="h5">4 {t('stars')}</Typography>
                 </Box>
-                <Box px={2} flexGrow={1}>
+                <Box
+                  sx={{
+                    px: 2,
+                    flexGrow: 1
+                  }}
+                >
                   <LinearProgressWrapper
                     value={7}
                     color="primary"
@@ -188,7 +209,12 @@ function ReviewsTab() {
                 >
                   <Typography variant="h5">3 {t('stars')}</Typography>
                 </Box>
-                <Box px={2} flexGrow={1}>
+                <Box
+                  sx={{
+                    px: 2,
+                    flexGrow: 1
+                  }}
+                >
                   <LinearProgressWrapper
                     value={5}
                     color="primary"
@@ -216,7 +242,12 @@ function ReviewsTab() {
                 >
                   <Typography variant="h5">2 {t('stars')}</Typography>
                 </Box>
-                <Box px={2} flexGrow={1}>
+                <Box
+                  sx={{
+                    px: 2,
+                    flexGrow: 1
+                  }}
+                >
                   <LinearProgressWrapper
                     value={3}
                     color="primary"
@@ -244,7 +275,12 @@ function ReviewsTab() {
                 >
                   <Typography variant="h5">1 {t('star')}</Typography>
                 </Box>
-                <Box px={2} flexGrow={1}>
+                <Box
+                  sx={{
+                    px: 2,
+                    flexGrow: 1
+                  }}
+                >
                   <LinearProgressWrapper
                     value={1}
                     color="primary"
@@ -262,8 +298,18 @@ function ReviewsTab() {
             </List>
           </Box>
         </Grid>
-        <Grid item xs={12} md={6}>
-          <Box p={4} flex={1}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
+          <Box
+            sx={{
+              p: 4,
+              flex: 1
+            }}
+          >
             <Box>
               <Typography
                 sx={{
@@ -274,14 +320,20 @@ function ReviewsTab() {
                 4.9
                 <Typography
                   component="span"
-                  color="text.secondary"
                   variant="h1"
+                  sx={{
+                    color: 'text.secondary'
+                  }}
                 >
                   /5
                 </Typography>
               </Typography>
             </Box>
-            <Box py={2}>
+            <Box
+              sx={{
+                py: 2
+              }}
+            >
               <Rating size="large" defaultValue={4} precision={1} />
             </Box>
             <Tooltip
@@ -332,7 +384,11 @@ function ReviewsTab() {
             </Typography>
             <US title="USA" />
           </Box>
-          <Box flex={1}>
+          <Box
+            sx={{
+              flex: 1
+            }}
+          >
             <Typography
               sx={{
                 mb: 3
@@ -344,12 +400,17 @@ function ReviewsTab() {
             </Typography>
             <Box
               sx={{
+                alignItems: 'center',
+                justifyContent: 'space-between',
                 display: { xs: 'block', md: 'flex' }
               }}
-              alignItems="center"
-              justifyContent="space-between"
             >
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <AvatarSuccess
                   sx={{
                     mr: 1
@@ -365,7 +426,12 @@ function ReviewsTab() {
                 >
                   {t('Verified purchase')}
                 </Typography>
-                <Typography variant="subtitle2" color="text.primary">
+                <Typography
+                  variant="subtitle2"
+                  sx={{
+                    color: 'text.primary'
+                  }}
+                >
                   21 July 2021
                 </Typography>
               </Box>
@@ -420,7 +486,11 @@ function ReviewsTab() {
             </Typography>
             <DE title="Germany" />
           </Box>
-          <Box flex={1}>
+          <Box
+            sx={{
+              flex: 1
+            }}
+          >
             <Typography
               sx={{
                 mb: 3
@@ -432,12 +502,17 @@ function ReviewsTab() {
             </Typography>
             <Box
               sx={{
+                alignItems: 'center',
+                justifyContent: 'space-between',
                 display: { xs: 'block', md: 'flex' }
               }}
-              alignItems="center"
-              justifyContent="space-between"
             >
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <AvatarSuccess
                   sx={{
                     mr: 1
@@ -453,7 +528,12 @@ function ReviewsTab() {
                 >
                   {t('Verified purchase')}
                 </Typography>
-                <Typography variant="subtitle2" color="text.primary">
+                <Typography
+                  variant="subtitle2"
+                  sx={{
+                    color: 'text.primary'
+                  }}
+                >
                   20 March 2021
                 </Typography>
               </Box>

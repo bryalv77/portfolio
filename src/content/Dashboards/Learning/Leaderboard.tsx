@@ -127,7 +127,12 @@ function Leaderboard() {
         <TableBody>
           <TableRow hover>
             <TableCell>
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <AvatarLight
                   sx={{
                     mr: 1
@@ -141,7 +146,12 @@ function Leaderboard() {
               </Box>
             </TableCell>
             <TableCell>
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Badge
                   sx={{
                     mr: 1
@@ -168,7 +178,12 @@ function Leaderboard() {
           </TableRow>
           <TableRow hover>
             <TableCell>
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <AvatarLight
                   sx={{
                     mr: 1
@@ -182,7 +197,12 @@ function Leaderboard() {
               </Box>
             </TableCell>
             <TableCell>
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Badge
                   sx={{
                     mr: 1
@@ -209,7 +229,12 @@ function Leaderboard() {
           </TableRow>
           <TableRow hover>
             <TableCell>
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <AvatarLight
                   sx={{
                     mr: 1
@@ -223,7 +248,12 @@ function Leaderboard() {
               </Box>
             </TableCell>
             <TableCell>
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <Badge
                   sx={{
                     mr: 1

@@ -137,16 +137,23 @@ function Block10() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 3
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <AvatarWarning variant="rounded">
               <AssessmentTwoToneIcon />
@@ -166,7 +173,7 @@ function Block10() {
           </Typography>
           <Typography variant="subtitle2">
             {t(
-              'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+              'Sample card content.'
             )}
             .
           </Typography>
@@ -178,9 +185,11 @@ function Block10() {
             value={67.5}
           />
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <ButtonWrapper
               sx={{
@@ -212,16 +221,23 @@ function Block10() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 3
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <AvatarError variant="rounded">
               <SubscriptionsTwoToneIcon />
@@ -241,7 +257,7 @@ function Block10() {
           </Typography>
           <Typography variant="subtitle2">
             {t(
-              'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+              'Sample card content.'
             )}
             .
           </Typography>
@@ -253,9 +269,11 @@ function Block10() {
             value={67.5}
           />
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <ButtonWrapper
               sx={{
@@ -287,7 +305,12 @@ function Block10() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             background: `${theme.colors.gradients.blue2}`,
@@ -295,9 +318,11 @@ function Block10() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <AvatarPrimary variant="rounded">
               <MonetizationOnTwoToneIcon />
@@ -323,7 +348,7 @@ function Block10() {
             variant="subtitle2"
           >
             {t(
-              'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+              'Sample card content.'
             )}
             .
           </Typography>
@@ -335,9 +360,11 @@ function Block10() {
             value={34.5}
           />
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
             <ButtonWrapper
               sx={{

@@ -21,37 +21,57 @@ function DashboardExpensesContent() {
       </PageTitleWrapper>
 
       <Grid
-        sx={{
-          px: 4
-        }}
         container
         direction="row"
-        justifyContent="center"
-        alignItems="stretch"
         spacing={4}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch',
+          px: 4
+        }}
       >
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Block1 />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Block2 />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Block3 />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <Block4 />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <Block5 />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <Block6 />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <Block7 />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Block8 />
         </Grid>
       </Grid>

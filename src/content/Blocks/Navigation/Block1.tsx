@@ -33,7 +33,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
     font-size: ${theme.typography.pxToRem(13)};
     font-weight: bold;
-    text-transform: uppercase;
     border-radius: ${theme.general.borderRadiusSm};
     padding: ${theme.spacing(1.2, 2.5, 1)};
     line-height: 1;
@@ -159,30 +158,30 @@ function Block1() {
     <Card>
       <Grid container spacing={0}>
         <Grid
-          item
-          xs={12}
-          lg={5}
           sx={{
             display: 'flex'
           }}
+          size={{
+            xs: 12,
+            lg: 5
+          }}
         >
           <BoxComposed
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               position: 'relative',
               minHeight: '100%',
               background: `${theme.colors.gradients.black1}`
             }}
           >
-            <CardActions display="flex" alignItems="center">
+            <CardActions sx={{ display: 'flex', alignItems: 'center' }}>
               <Label color="black">
                 <Typography
-                  fontWeight="bold"
                   sx={{
+                    fontWeight: 'bold',
                     px: 1,
                     fontSize: `${theme.typography.pxToRem(10)}`,
-                    textTransform: 'uppercase'
                   }}
                 >
                   {t('New release')}
@@ -216,33 +215,43 @@ function Block1() {
               }}
             />
             <BoxComposedContent
-              display="flex"
-              flexGrow={1}
-              alignItems="center"
-              flexDirection="column"
               sx={{
+                display: 'flex',
+                flexGrow: 1,
+                alignItems: 'center',
+                flexDirection: 'column',
+                p: { xs: 4, xl: 8 },
                 textAlign: 'center'
               }}
-              p={{ xs: 4, xl: 8 }}
             >
               <Typography
-                lineHeight="1.4"
+                variant="h1"
                 sx={{
+                  lineHeight: '1.4',
                   pt: 3,
                   pb: 2,
                   fontSize: `${theme.typography.pxToRem(32)}`
                 }}
-                variant="h1"
               >
                 {t('The Ultimate UI Design System at your fingertips!')}
               </Typography>
-              <Typography lineHeight="1.5" fontWeight="normal" variant="h4">
+              <Typography
+                variant="h4"
+                sx={{
+                  lineHeight: '1.5',
+                  fontWeight: 'normal'
+                }}
+              >
                 {t(
-                  'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+                  'Sample card content.'
                 )}
                 .
               </Typography>
-              <Box mt={2}>
+              <Box
+                sx={{
+                  mt: 2
+                }}
+              >
                 <ButtonWrapper
                   disableRipple={false}
                   variant="outlined"
@@ -260,23 +269,24 @@ function Block1() {
           </BoxComposed>
         </Grid>
         <Grid
-          item
-          xs={12}
-          lg={7}
           sx={{
             display: 'flex',
             flexDirection: 'column'
           }}
+          size={{
+            xs: 12,
+            lg: 7
+          }}
         >
           <Box
-            display="flex"
-            justifyContent="center"
-            alignItems="center"
-            flexGrow={1}
-            pt={6}
-            pb={5}
-            px={5}
             sx={{
+              display: 'flex',
+              justifyContent: 'center',
+              alignItems: 'center',
+              flexGrow: 1,
+              pt: 6,
+              pb: 5,
+              px: 5,
               position: 'relative',
               textAlign: 'center'
             }}
@@ -338,8 +348,8 @@ function Block1() {
                 Senior Frontend Developer at <b>Google Inc.</b>
               </Typography>
               <Box
-                mt={1.5}
                 sx={{
+                  mt: 1.5,
                   textAlign: 'center'
                 }}
               >
@@ -368,9 +378,14 @@ function Block1() {
             </Box>
           </Box>
           <Divider />
-          <CardWrapper p={3}>
+          <CardWrapper sx={{ p: 3 }}>
             <Grid container spacing={2}>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Card variant="outlined">
                   <CardActionAreaWrapper
                     sx={{
@@ -393,7 +408,12 @@ function Block1() {
                   </CardActionAreaWrapper>
                 </Card>
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Card variant="outlined">
                   <CardActionAreaWrapper
                     sx={{
@@ -416,7 +436,12 @@ function Block1() {
                   </CardActionAreaWrapper>
                 </Card>
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Card variant="outlined">
                   <CardActionAreaWrapper
                     sx={{
@@ -439,7 +464,12 @@ function Block1() {
                   </CardActionAreaWrapper>
                 </Card>
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Card variant="outlined">
                   <CardActionAreaWrapper
                     sx={{

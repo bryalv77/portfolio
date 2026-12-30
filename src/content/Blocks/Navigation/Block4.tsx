@@ -106,7 +106,13 @@ function Block4() {
           }}
         />
       </CardActions>
-      <Box p={3} display="flex" alignItems="center">
+      <Box
+        sx={{
+          p: 3,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Badge
           anchorOrigin={{
             vertical: 'bottom',
@@ -144,7 +150,11 @@ function Block4() {
             src="/static/images/avatars/5.jpg"
           />
         </Badge>
-        <Box ml={2.5}>
+        <Box
+          sx={{
+            ml: 2.5
+          }}
+        >
           <Typography gutterBottom variant="h4">
             Matteo Mcphee
           </Typography>

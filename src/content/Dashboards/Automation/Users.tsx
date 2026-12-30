@@ -18,10 +18,12 @@ function Users() {
   return (
     <>
       <Box
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
-        mb={1}
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          mb: 1
+        }}
       >
         <Typography variant="h3">{t('Top users')}</Typography>
         <Tooltip placement="top" title={t('View all')} arrow>
@@ -38,14 +40,18 @@ function Users() {
         <Stack
           spacing={3}
           direction="row"
-          justifyContent="space-evenly"
           divider={<Divider orientation="vertical" flexItem />}
+          sx={{
+            justifyContent: 'space-evenly'
+          }}
         >
           <Box
-            display="flex"
-            flexDirection="column"
-            alignItems="center"
-            justifyContent="center"
+            sx={{
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
           >
             <Tooltip placement="top" title={t('View profile')} arrow>
               <Avatar
@@ -60,15 +66,23 @@ function Users() {
               />
             </Tooltip>
             <Typography variant="h4">Randy</Typography>
-            <Typography variant="subtitle2" textAlign="center" noWrap>
+            <Typography
+              variant="subtitle2"
+              noWrap
+              sx={{
+                textAlign: 'center'
+              }}
+            >
               Admin
             </Typography>
           </Box>
           <Box
-            display="flex"
-            flexDirection="column"
-            alignItems="center"
-            justifyContent="center"
+            sx={{
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
           >
             <Tooltip placement="top" title={t('View profile')} arrow>
               <Avatar
@@ -83,15 +97,23 @@ function Users() {
               />
             </Tooltip>
             <Typography variant="h4">Adeline</Typography>
-            <Typography variant="subtitle2" textAlign="center" noWrap>
+            <Typography
+              variant="subtitle2"
+              noWrap
+              sx={{
+                textAlign: 'center'
+              }}
+            >
               Admin
             </Typography>
           </Box>
           <Box
-            display="flex"
-            flexDirection="column"
-            alignItems="center"
-            justifyContent="center"
+            sx={{
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
           >
             <Tooltip placement="top" title={t('View profile')} arrow>
               <Avatar
@@ -106,7 +128,13 @@ function Users() {
               />
             </Tooltip>
             <Typography variant="h4">Benjamin</Typography>
-            <Typography variant="subtitle2" textAlign="center" noWrap>
+            <Typography
+              variant="subtitle2"
+              noWrap
+              sx={{
+                textAlign: 'center'
+              }}
+            >
               Restricted
             </Typography>
           </Box>

@@ -95,22 +95,28 @@ function ApplicationsFileManager() {
       >
         <MainContentWrapper>
           <Grid
-            sx={{
-              px: 4
-            }}
             container
             direction="row"
-            justifyContent="center"
-            alignItems="stretch"
             spacing={4}
+            sx={{
+              justifyContent: 'center',
+              alignItems: 'stretch',
+              px: 4
+            }}
           >
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Box
-                display="flex"
-                alignItems="center"
-                justifyContent="space-between"
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between'
+                }}
               >
-                <Box my={4}>
+                <Box
+                  sx={{
+                    my: 4
+                  }}
+                >
                   <PageHeader />
                 </Box>
                 <IconButtonToggle
@@ -126,13 +132,13 @@ function ApplicationsFileManager() {
               </Box>
               <Divider />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <QuickAccess />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <TeamFolders />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <AllFolders />
             </Grid>
           </Grid>

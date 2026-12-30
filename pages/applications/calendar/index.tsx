@@ -7,11 +7,15 @@ import ExtendedSidebarLayout from 'src/layouts/ExtendedSidebarLayout';
 import PageTitleWrapper from 'src/components/PageTitleWrapper';
 import PageHeader from 'src/content/Applications/Calendar/PageHeader';
 import Footer from 'src/components/Footer';
-import FullCalendar from '@fullcalendar/react';
-import dayGridPlugin from '@fullcalendar/daygrid';
-import timeGridPlugin from '@fullcalendar/timegrid';
-import interactionPlugin from '@fullcalendar/interaction';
-import listPlugin from '@fullcalendar/list';
+import FullCalendar, { CalendarRef } from '@fullcalendar/react';
+import themePlugin from '@fullcalendar/react/themes/classic';
+import '@fullcalendar/react/skeleton.css';
+import '@fullcalendar/react/themes/classic/theme.css';
+import '@fullcalendar/react/themes/classic/palette.css';
+import dayGridPlugin from '@fullcalendar/react/daygrid';
+import timeGridPlugin from '@fullcalendar/react/timegrid';
+import interactionPlugin from '@fullcalendar/react/interaction';
+import listPlugin from '@fullcalendar/react/list';
 
 import {
   Grid,
@@ -31,84 +35,42 @@ import { getEvents, updateEvent } from 'src/slices/calendar';
 import Actions from 'src/content/Applications/Calendar/Actions';
 import EventDrawer from 'src/content/Applications/Calendar/EventDrawer';
 
+// FullCalendar v7 dropped the .fc-* classes: colours go through the theme
+// variables, the rest through the *Class options set on <FullCalendar>.
 const FullCalendarWrapper = styled(Box)(
   ({ theme }) => `
     padding: ${theme.spacing(3)};
+    --fc-classic-primary: ${theme.colors.primary.main};
+    --fc-classic-primary-foreground: ${theme.palette.primary.contrastText};
+    --fc-classic-border: ${theme.colors.alpha.black[10]};
+    --fc-classic-strong-border: ${theme.colors.alpha.black[30]};
+    --fc-classic-background: ${theme.colors.alpha.white[100]};
+    --fc-classic-foreground: ${theme.colors.alpha.black[100]};
+    --fc-classic-muted: ${theme.colors.alpha.black[10]};
+    --fc-classic-faint: ${theme.colors.alpha.black[5]};
+    --fc-classic-today: ${theme.colors.primary.lighter};
+    --fc-classic-highlight: ${theme.colors.alpha.black[10]};
 
-    & .fc-license-message {
-      display: none;
+    .cal-day-header {
+      background: ${theme.colors.alpha.black[5]};
     }
-    .fc {
 
-      .fc-col-header-cell {
-        padding: ${theme.spacing(1)};
-        background: ${theme.colors.alpha.black[5]};
-      }
+    .cal-day-header-inner {
+      padding: ${theme.spacing(1)};
+    }
 
-      .fc-scrollgrid {
-        border: 2px solid ${theme.colors.alpha.black[10]};
-        border-right-width: 1px;
-        border-bottom-width: 1px;
-      }
+    .cal-list-day-header {
+      background: ${theme.colors.alpha.black[10]};
+      color: ${theme.colors.alpha.black[70]};
+    }
 
-      .fc-cell-shaded,
-      .fc-list-day-cushion {
-        background: ${theme.colors.alpha.black[5]};
-      }
+    .cal-day-top {
+      padding: ${theme.spacing(1)};
+      font-weight: bold;
+    }
 
-      .fc-list-event-graphic {
-        padding-right: ${theme.spacing(1)};
-      }
-
-      .fc-theme-standard td, .fc-theme-standard th,
-      .fc-col-header-cell {
-        border: 1px solid ${theme.colors.alpha.black[10]};
-      }
-
-      .fc-event {
-        padding: ${theme.spacing(0.1)} ${theme.spacing(0.3)};
-      }
-
-      .fc-list-day-side-text {
-        font-weight: normal;
-        color: ${theme.colors.alpha.black[70]};
-      }
-
-      .fc-list-event:hover td,
-      td.fc-daygrid-day.fc-day-today {
-        background-color: ${theme.colors.primary.lighter};
-      }
-
-      td.fc-daygrid-day:hover,
-      .fc-highlight {
-        background: ${theme.colors.alpha.black[10]};
-      }
-
-      .fc-daygrid-dot-event:hover, 
-      .fc-daygrid-dot-event.fc-event-mirror {
-        background: ${theme.colors.primary.lighter};
-      }
-
-      .fc-daygrid-day-number {
-        padding: ${theme.spacing(1)};
-        font-weight: bold;
-      }
-
-      .fc-list-sticky .fc-list-day > * {
-        background: ${theme.colors.alpha.black[5]} !important;
-      }
-
-      .fc-cell-shaded, 
-      .fc-list-day-cushion {
-        background: ${theme.colors.alpha.black[10]} !important;
-        color: ${theme.colors.alpha.black[70]} !important;
-      }
-
-      &.fc-theme-standard td, 
-      &.fc-theme-standard th,
-      &.fc-theme-standard .fc-list {
-        border-color: ${theme.colors.alpha.black[30]};
-      }
+    .cal-event {
+      padding: ${theme.spacing(0.1)} ${theme.spacing(0.3)};
     }
 `
 );
@@ -116,7 +78,7 @@ const FullCalendarWrapper = styled(Box)(
 function ApplicationsCalendar() {
   const theme = useTheme();
 
-  const calendarRef = useRef<FullCalendar | null>(null);
+  const calendarRef = useRef<CalendarRef | null>(null);
   const mobile = useMediaQuery(theme.breakpoints.down('md'));
   const dispatch = useDispatch();
   const { events } = useSelector((state) => state.calendar);
@@ -266,18 +228,22 @@ function ApplicationsCalendar() {
         <PageHeader handleCreateEvent={handleAddClick} />
       </PageTitleWrapper>
       <Grid
-        sx={{
-          px: 4
-        }}
         container
         direction="row"
-        justifyContent="center"
-        alignItems="stretch"
         spacing={4}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch',
+          px: 4
+        }}
       >
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Card>
-            <Box p={3}>
+            <Box
+              sx={{
+                p: 3
+              }}
+            >
               <Actions
                 date={date}
                 onNext={handleDateNext}
@@ -305,11 +271,16 @@ function ApplicationsCalendar() {
                 headerToolbar={false}
                 height={660}
                 ref={calendarRef}
-                rerenderDelay={10}
                 select={handleRangeSelect}
                 selectable
                 weekends
+                dayHeaderClass="cal-day-header"
+                dayHeaderInnerClass="cal-day-header-inner"
+                listDayHeaderClass="cal-list-day-header"
+                dayCellTopClass="cal-day-top"
+                eventClass="cal-event"
                 plugins={[
+                  themePlugin,
                   dayGridPlugin,
                   timeGridPlugin,
                   interactionPlugin,

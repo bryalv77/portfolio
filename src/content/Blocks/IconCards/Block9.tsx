@@ -34,7 +34,12 @@ function Block9() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative',
@@ -71,10 +76,12 @@ function Block9() {
             </Tooltip>
           </CardActions>
           <Box
-            mb={2}
-            display="flex"
-            justifyContent="space-between"
-            alignItems="center"
+            sx={{
+              mb: 2,
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center'
+            }}
           >
             <Avatar
               sx={{
@@ -86,7 +93,12 @@ function Block9() {
             >
               <NotificationImportantTwoToneIcon fontSize="small" />
             </Avatar>
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Avatar
                 sx={{
                   mr: 0.5,
@@ -102,7 +114,12 @@ function Block9() {
                   }}
                 />
               </Avatar>
-              <Typography variant="body1" color="text.secondary">
+              <Typography
+                variant="body1"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 {t('Target achieved')}
               </Typography>
             </Box>
@@ -113,7 +130,12 @@ function Block9() {
           <Typography variant="subtitle2">{t("Today's analytics")}</Typography>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative',
@@ -150,10 +172,12 @@ function Block9() {
             </Tooltip>
           </CardActions>
           <Box
-            mb={2}
-            display="flex"
-            justifyContent="space-between"
-            alignItems="center"
+            sx={{
+              mb: 2,
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center'
+            }}
           >
             <Avatar
               sx={{
@@ -165,7 +189,12 @@ function Block9() {
             >
               <CameraAltTwoToneIcon fontSize="small" />
             </Avatar>
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Avatar
                 sx={{
                   mr: 0.5,
@@ -181,7 +210,12 @@ function Block9() {
                   }}
                 />
               </Avatar>
-              <Typography variant="body1" color="text.secondary">
+              <Typography
+                variant="body1"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 {t('Target achieved')}
               </Typography>
             </Box>
@@ -192,7 +226,12 @@ function Block9() {
           <Typography variant="subtitle2">{t('Successful orders')}</Typography>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative',
@@ -229,10 +268,12 @@ function Block9() {
             </Tooltip>
           </CardActions>
           <Box
-            mb={2}
-            display="flex"
-            justifyContent="space-between"
-            alignItems="center"
+            sx={{
+              mb: 2,
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center'
+            }}
           >
             <Avatar
               sx={{
@@ -244,7 +285,12 @@ function Block9() {
             >
               <InsertCommentTwoToneIcon fontSize="small" />
             </Avatar>
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <Avatar
                 sx={{
                   mr: 0.5,

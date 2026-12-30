@@ -69,18 +69,20 @@ function Block5() {
   return (
     <Card>
       <Box
-        p={2}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          p: 2,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography
+            variant="caption"
             sx={{
+              fontWeight: 'bold',
               pb: 1
             }}
-            variant="caption"
-            fontWeight="bold"
           >
             {t('Messenger')}
           </Typography>
@@ -97,12 +99,18 @@ function Block5() {
         }}
       >
         <Scrollbar>
-          <Box px={2}>
+          <Box
+            sx={{
+              px: 2
+            }}
+          >
             <Box
-              display="flex"
-              alignItems="flex-start"
-              justifyContent="flex-start"
-              py={3}
+              sx={{
+                display: 'flex',
+                alignItems: 'flex-start',
+                justifyContent: 'flex-start',
+                py: 3
+              }}
             >
               <Avatar
                 variant="rounded"
@@ -114,11 +122,13 @@ function Block5() {
                 src="/static/images/avatars/1.jpg"
               />
               <Box
-                display="flex"
-                alignItems="flex-start"
-                flexDirection="column"
-                justifyContent="flex-start"
-                ml={2}
+                sx={{
+                  display: 'flex',
+                  alignItems: 'flex-start',
+                  flexDirection: 'column',
+                  justifyContent: 'flex-start',
+                  ml: 2
+                }}
               >
                 <CardWrapperSecondary>
                   Hi. Can you send me the missing invoices asap?
@@ -145,17 +155,21 @@ function Block5() {
             </Box>
 
             <Box
-              display="flex"
-              alignItems="flex-start"
-              justifyContent="flex-end"
-              py={3}
+              sx={{
+                display: 'flex',
+                alignItems: 'flex-start',
+                justifyContent: 'flex-end',
+                py: 3
+              }}
             >
               <Box
-                display="flex"
-                alignItems="flex-end"
-                flexDirection="column"
-                justifyContent="flex-end"
-                mr={2}
+                sx={{
+                  display: 'flex',
+                  alignItems: 'flex-end',
+                  flexDirection: 'column',
+                  justifyContent: 'flex-end',
+                  mr: 2
+                }}
               >
                 <CardWrapperPrimary>
                   Yes, I'll email them right now. I'll let you know once the
@@ -192,17 +206,21 @@ function Block5() {
             </Box>
 
             <Box
-              display="flex"
-              alignItems="flex-start"
-              justifyContent="flex-end"
-              py={3}
+              sx={{
+                display: 'flex',
+                alignItems: 'flex-start',
+                justifyContent: 'flex-end',
+                py: 3
+              }}
             >
               <Box
-                display="flex"
-                alignItems="flex-end"
-                flexDirection="column"
-                justifyContent="flex-end"
-                mr={2}
+                sx={{
+                  display: 'flex',
+                  alignItems: 'flex-end',
+                  flexDirection: 'column',
+                  justifyContent: 'flex-end',
+                  mr: 2
+                }}
               >
                 <CardWrapperPrimary>Hey! Are you there?</CardWrapperPrimary>
                 <CardWrapperPrimary
@@ -242,10 +260,12 @@ function Block5() {
               />
             </Box>
             <Box
-              display="flex"
-              alignItems="flex-start"
-              justifyContent="flex-start"
-              py={3}
+              sx={{
+                display: 'flex',
+                alignItems: 'flex-start',
+                justifyContent: 'flex-start',
+                py: 3
+              }}
             >
               <Avatar
                 variant="rounded"
@@ -257,11 +277,13 @@ function Block5() {
                 src="/static/images/avatars/1.jpg"
               />
               <Box
-                display="flex"
-                alignItems="flex-start"
-                flexDirection="column"
-                justifyContent="flex-start"
-                ml={2}
+                sx={{
+                  display: 'flex',
+                  alignItems: 'flex-start',
+                  flexDirection: 'column',
+                  justifyContent: 'flex-start',
+                  ml: 2
+                }}
               >
                 <CardWrapperSecondary>Hey there!</CardWrapperSecondary>
                 <CardWrapperSecondary
@@ -292,17 +314,21 @@ function Block5() {
               </Box>
             </Box>
             <Box
-              display="flex"
-              alignItems="flex-start"
-              justifyContent="flex-end"
-              py={3}
+              sx={{
+                display: 'flex',
+                alignItems: 'flex-start',
+                justifyContent: 'flex-end',
+                py: 3
+              }}
             >
               <Box
-                display="flex"
-                alignItems="flex-end"
-                flexDirection="column"
-                justifyContent="flex-end"
-                mr={2}
+                sx={{
+                  display: 'flex',
+                  alignItems: 'flex-end',
+                  flexDirection: 'column',
+                  justifyContent: 'flex-end',
+                  mr: 2
+                }}
               >
                 <CardWrapperPrimary>
                   Hello, I just got my Amazon order shipped and I’m very happy
@@ -373,13 +399,24 @@ function Block5() {
         </Box>
         <Typography variant="subtitle2">
           {t('Posting as')}{' '}
-          <Typography component="span" color="text.primary">
+          <Typography
+            component="span"
+            sx={{
+              color: 'text.primary'
+            }}
+          >
             <b>Emma Taylor</b>
           </Typography>
         </Typography>
       </CardWrapper>
       <Divider />
-      <Box p={2} display="flex" alignItems="center">
+      <Box
+        sx={{
+          p: 2,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Avatar alt={user.name} src={user.avatar} />
         <DividerWrapper orientation="vertical" flexItem />
         <Box

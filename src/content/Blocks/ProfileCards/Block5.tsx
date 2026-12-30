@@ -48,7 +48,12 @@ function Block5() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 3,
@@ -75,7 +80,12 @@ function Block5() {
               my: 2
             }}
           />
-          <Box display="flex" justifyContent="center">
+          <Box
+            sx={{
+              display: 'flex',
+              justifyContent: 'center'
+            }}
+          >
             <Tooltip arrow placement="top" title={t('View details')}>
               <IconButton
                 sx={{
@@ -122,7 +132,12 @@ function Block5() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <CardBorderTop
           sx={{
             p: 3,
@@ -150,7 +165,12 @@ function Block5() {
               my: 2
             }}
           />
-          <Box display="flex" justifyContent="center">
+          <Box
+            sx={{
+              display: 'flex',
+              justifyContent: 'center'
+            }}
+          >
             <Tooltip arrow placement="top" title={t('View details')}>
               <IconButtonWrapper
                 sx={{
@@ -233,7 +253,12 @@ function Block5() {
           </Box>
         </CardBorderTop>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             background: `${theme.colors.gradients.blue1}`,
@@ -275,7 +300,12 @@ function Block5() {
               my: 2
             }}
           />
-          <Box display="flex" justifyContent="center">
+          <Box
+            sx={{
+              display: 'flex',
+              justifyContent: 'center'
+            }}
+          >
             <Tooltip arrow placement="top" title={t('View details')}>
               <IconButton
                 sx={{

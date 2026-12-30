@@ -69,7 +69,13 @@ function Block3() {
       <CardActions>
         <Checkbox />
       </CardActions>
-      <Box p={3} display="flex" alignItems="center">
+      <Box
+        sx={{
+          p: 3,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Badge
           anchorOrigin={{
             vertical: 'top',
@@ -105,7 +111,11 @@ function Block3() {
             KA
           </Avatar>
         </Badge>
-        <Box ml={2.5}>
+        <Box
+          sx={{
+            ml: 2.5
+          }}
+        >
           <Link href="#" gutterBottom variant="h4">
             Kris Alexander
           </Link>

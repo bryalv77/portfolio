@@ -15,7 +15,13 @@ function PageHeader() {
       >
         {t('Welcome')}, Dr. Simons!
       </Typography>
-      <Typography variant="h4" color="text.secondary" fontWeight="normal">
+      <Typography
+        variant="h4"
+        sx={{
+          color: 'text.secondary',
+          fontWeight: 'normal'
+        }}
+      >
         {t('Since your last login there were')} <b>3</b>{' '}
         {t('new patients appointments and ')} <b>10</b>{' '}
         {t('new prescription requests.')}

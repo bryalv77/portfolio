@@ -122,15 +122,6 @@ function AssignedTasks() {
       min: 0
     },
     fill: {
-      gradient: {
-        shade: 'light',
-        type: 'vertical',
-        shadeIntensity: 0.3,
-        inverseColors: false,
-        opacityFrom: 0.6,
-        opacityTo: 0,
-        stops: [0, 100]
-      }
     },
     grid: {
       padding: {
@@ -139,7 +130,7 @@ function AssignedTasks() {
       }
     },
     markers: {
-      size: 0,
+      size: 4,
       hover: {
         size: 0
       }
@@ -178,10 +169,10 @@ function AssignedTasks() {
         }}
       >
         <Box
-          display="flex"
-          alignItems="center"
-          justifyContent="space-between"
           sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
             pb: 2
           }}
         >
@@ -203,10 +194,10 @@ function AssignedTasks() {
         </Button>
       </CardContent>
       <BottomWrapper
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
           pt: 2
         }}
       >

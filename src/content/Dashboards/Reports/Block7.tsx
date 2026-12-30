@@ -39,7 +39,6 @@ const LabelInfo = styled(Box)(
     display: inline-block;
     background: ${theme.palette.info.main};
     color: ${theme.palette.info.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -122,7 +121,11 @@ function Block7() {
           </LabelInfo>
         </CardActions>
       </Box>
-      <Box p={2}>
+      <Box
+        sx={{
+          p: 2
+        }}
+      >
         <TableContainer>
           <TableWrapper>
             <TableHeadWrapper>
@@ -135,7 +138,12 @@ function Block7() {
             <TableBody>
               <TableRow hover>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       sx={{
                         background: `${lighten(theme.colors.error.main, 0.8)}`,
@@ -146,8 +154,18 @@ function Block7() {
                     >
                       <TrendingUpTwoToneIcon fontSize="small" />
                     </Avatar>
-                    <Box ml={1.5}>
-                      <Typography color="text.primary" variant="h5" noWrap>
+                    <Box
+                      sx={{
+                        ml: 1.5
+                      }}
+                    >
+                      <Typography
+                        variant="h5"
+                        noWrap
+                        sx={{
+                          color: 'text.primary'
+                        }}
+                      >
                         Paypal Withdraw
                       </Typography>
                       <Typography variant="subtitle1" noWrap>
@@ -159,10 +177,12 @@ function Block7() {
                 <TableCell align="right">
                   <Typography variant="h5">39FJDSHE84H</Typography>
                   <Box
-                    mt={0.5}
-                    display="flex"
-                    justifyContent="flex-end"
-                    alignItems="flex-start"
+                    sx={{
+                      mt: 0.5,
+                      display: 'flex',
+                      justifyContent: 'flex-end',
+                      alignItems: 'flex-start'
+                    }}
                   >
                     <DotLegend
                       style={{
@@ -194,7 +214,12 @@ function Block7() {
               </TableRow>
               <TableRow hover>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       sx={{
                         background: `${lighten(theme.colors.info.main, 0.8)}`,
@@ -205,8 +230,18 @@ function Block7() {
                     >
                       <TrendingDownTwoToneIcon fontSize="small" />
                     </Avatar>
-                    <Box ml={1.5}>
-                      <Typography color="text.primary" variant="h5" noWrap>
+                    <Box
+                      sx={{
+                        ml: 1.5
+                      }}
+                    >
+                      <Typography
+                        variant="h5"
+                        noWrap
+                        sx={{
+                          color: 'text.primary'
+                        }}
+                      >
                         Incoming funds
                       </Typography>
                       <Typography variant="subtitle1" noWrap>
@@ -218,10 +253,12 @@ function Block7() {
                 <TableCell align="right">
                   <Typography variant="h5">76GHJD54HB</Typography>
                   <Box
-                    mt={0.5}
-                    display="flex"
-                    justifyContent="flex-end"
-                    alignItems="flex-start"
+                    sx={{
+                      mt: 0.5,
+                      display: 'flex',
+                      justifyContent: 'flex-end',
+                      alignItems: 'flex-start'
+                    }}
                   >
                     <DotLegend
                       style={{
@@ -253,7 +290,12 @@ function Block7() {
               </TableRow>
               <TableRow hover>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       sx={{
                         background: `${lighten(
@@ -267,8 +309,18 @@ function Block7() {
                     >
                       <TrendingFlatTwoToneIcon fontSize="small" />
                     </Avatar>
-                    <Box ml={1.5}>
-                      <Typography color="text.primary" variant="h5" noWrap>
+                    <Box
+                      sx={{
+                        ml: 1.5
+                      }}
+                    >
+                      <Typography
+                        variant="h5"
+                        noWrap
+                        sx={{
+                          color: 'text.primary'
+                        }}
+                      >
                         Held funds
                       </Typography>
                       <Typography variant="subtitle1" noWrap>
@@ -280,10 +332,12 @@ function Block7() {
                 <TableCell align="right">
                   <Typography variant="h5">54GDSA98HT</Typography>
                   <Box
-                    mt={0.5}
-                    display="flex"
-                    justifyContent="flex-end"
-                    alignItems="flex-start"
+                    sx={{
+                      mt: 0.5,
+                      display: 'flex',
+                      justifyContent: 'flex-end',
+                      alignItems: 'flex-start'
+                    }}
                   >
                     <DotLegend
                       style={{
@@ -315,7 +369,12 @@ function Block7() {
               </TableRow>
               <TableRow hover>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       sx={{
                         background: `${lighten(
@@ -329,8 +388,18 @@ function Block7() {
                     >
                       <TrendingUpTwoToneIcon fontSize="small" />
                     </Avatar>
-                    <Box ml={1.5}>
-                      <Typography color="text.primary" variant="h5" noWrap>
+                    <Box
+                      sx={{
+                        ml: 1.5
+                      }}
+                    >
+                      <Typography
+                        variant="h5"
+                        noWrap
+                        sx={{
+                          color: 'text.primary'
+                        }}
+                      >
                         Fiat deposit
                       </Typography>
                       <Typography variant="subtitle1" noWrap>
@@ -342,10 +411,12 @@ function Block7() {
                 <TableCell align="right">
                   <Typography variant="h5">54XHGSA34GJ</Typography>
                   <Box
-                    mt={0.5}
-                    display="flex"
-                    justifyContent="flex-end"
-                    alignItems="flex-start"
+                    sx={{
+                      mt: 0.5,
+                      display: 'flex',
+                      justifyContent: 'flex-end',
+                      alignItems: 'flex-start'
+                    }}
                   >
                     <DotLegend
                       style={{

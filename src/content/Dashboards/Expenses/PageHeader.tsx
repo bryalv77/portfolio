@@ -41,17 +41,25 @@ function PageHeader() {
 
   return (
     <>
-      <Box display="flex" alignItems="center" justifyContent="space-between">
-        <Box display="flex" alignItems="center">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
+      >
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <AvatarPageTitle variant="rounded">
             <AccountBalanceTwoToneIcon fontSize="large" />
           </AvatarPageTitle>
           <Box>
             <Typography variant="h3" component="h3" gutterBottom>
               {t('Expenses')}
-            </Typography>
-            <Typography variant="subtitle2">
-              {t('Dashboard to show the company expenses statistics')}
             </Typography>
           </Box>
         </Box>

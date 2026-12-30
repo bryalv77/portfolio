@@ -10,15 +10,7 @@ import PageHeader from 'src/content/Management/Commerce/shop/PageHeader';
 import Sidebar from 'src/content/Management/Commerce/shop/Sidebar';
 import Results from 'src/content/Management/Commerce/shop/Results';
 
-import {
-  Hidden,
-  Box,
-  Grid,
-  IconButton,
-  Drawer,
-  useTheme,
-  styled
-} from '@mui/material';
+import { Box, Grid, IconButton, Drawer, useTheme, styled } from '@mui/material';
 
 import MenuTwoToneIcon from '@mui/icons-material/MenuTwoTone';
 
@@ -88,47 +80,71 @@ function ManagementProductsShop() {
       </Head>
 
       <Grid
-        sx={{ px: 4 }}
         container
         direction="row"
-        justifyContent="center"
-        alignItems="stretch"
         spacing={3}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch',
+          px: 4
+        }}
       >
-        <Grid display="flex" alignItems="center" item xs={12}>
-          <Hidden mdUp>
-            <IconButtonToggle
-              sx={{ mr: 1 }}
-              color="primary"
-              onClick={handleDrawerToggle}
-              size="small"
-            >
-              <MenuTwoToneIcon />
-            </IconButtonToggle>
-          </Hidden>
-          <Box flex={1} mt={3}>
+        <Grid
+          size={12}
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
+          <IconButtonToggle
+            sx={{ display: { md: 'none' }, mr: 1 }}
+            color="primary"
+            onClick={handleDrawerToggle}
+            size="small"
+          >
+            <MenuTwoToneIcon />
+          </IconButtonToggle>
+
+          <Box
+            sx={{
+              flex: 1,
+              mt: 3
+            }}
+          >
             <PageHeader />
           </Box>
         </Grid>
-        <Hidden mdDown>
-          <Grid item xs={12} md={3}>
-            <Sidebar />
-          </Grid>
-        </Hidden>
-        <Grid item xs={12} md={9}>
+
+        <Grid
+          sx={{ display: { xs: 'none', md: 'block' } }}
+          size={{
+            xs: 12,
+            md: 3
+          }}
+        >
+          <Sidebar />
+        </Grid>
+
+        <Grid
+          size={{
+            xs: 12,
+            md: 9
+          }}
+        >
           {products && <Results products={products} />}
         </Grid>
       </Grid>
-      <Hidden mdUp>
-        <DrawerWrapperMobile
-          variant="temporary"
-          anchor={theme.direction === 'rtl' ? 'right' : 'left'}
-          open={mobileOpen}
-          onClose={handleDrawerToggle}
-        >
-          {sidebarContent}
-        </DrawerWrapperMobile>
-      </Hidden>
+
+      <DrawerWrapperMobile
+        sx={{ display: { md: 'none' } }}
+        variant="temporary"
+        anchor={theme.direction === 'rtl' ? 'right' : 'left'}
+        open={mobileOpen}
+        onClose={handleDrawerToggle}
+      >
+        {sidebarContent}
+      </DrawerWrapperMobile>
+
       <Footer />
     </>
   );

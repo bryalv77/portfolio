@@ -113,7 +113,11 @@ export const MailboxSidebar: FC<MailboxSidebarProps> = (props) => {
   };
 
   const sidebarContent = (
-    <Box p={3}>
+    <Box
+      sx={{
+        p: 3
+      }}
+    >
       <Button sx={{ mb: 3 }} fullWidth variant="contained">
         {t('Compose message')}
       </Button>
@@ -125,7 +129,6 @@ export const MailboxSidebar: FC<MailboxSidebarProps> = (props) => {
               disableGutters
               sx={{
                 fontWeight: 'bold',
-                textTransform: 'uppercase'
               }}
               disableSticky={true}
             >

@@ -1,3 +1,5 @@
+import { useUrlParam } from 'src/hooks/useUrlParam';
+import type { JSX } from 'react';
 import {
   FC,
   ChangeEvent,
@@ -209,7 +211,7 @@ const applyPagination = (
   return users.slice(page * limit, page * limit + limit);
 };
 
-const Results: FC<ResultsProps> = ({ users }) => {
+const Results: FC<ResultsProps> = ({ users = [] }) => {
   const [selectedItems, setSelectedUsers] = useState<string[]>([]);
   const { t }: { t: any } = useTranslation();
   const { enqueueSnackbar } = useSnackbar();
@@ -235,22 +237,10 @@ const Results: FC<ResultsProps> = ({ users }) => {
 
   const [page, setPage] = useState<number>(0);
   const [limit, setLimit] = useState<number>(10);
-  const [query, setQuery] = useState<string>('');
-  const [filters, setFilters] = useState<Filters>({
-    role: null
-  });
+  const [query, setQuery] = useUrlParam('q', '');
+  const [role, setRole] = useUrlParam('role', 'all');
   const handleTabsChange = (_event: SyntheticEvent, tabsValue: unknown) => {
-    let value = null;
-
-    if (tabsValue !== 'all') {
-      value = tabsValue;
-    }
-
-    setFilters((prevFilters) => ({
-      ...prevFilters,
-      role: value
-    }));
-
+    setRole(String(tabsValue));
     setSelectedUsers([]);
   };
 
@@ -284,20 +274,25 @@ const Results: FC<ResultsProps> = ({ users }) => {
     setLimit(parseInt(event.target.value));
   };
 
-  const filteredUsers = applyFilters(users, query, filters);
+  const filteredUsers = applyFilters(users, query, {
+    role: role === 'all' ? null : role
+  });
   const paginatedUsers = applyPagination(filteredUsers, page, limit);
   const selectedBulkActions = selectedItems.length > 0;
   const selectedSomeUsers =
     selectedItems.length > 0 && selectedItems.length < users.length;
   const selectedAllUsers = selectedItems.length === users.length;
 
-  const [toggleView, setToggleView] = useState<string | null>('table_view');
+  const [view, setView] = useUrlParam('view', 'table_view');
+  const toggleView = view;
 
   const handleViewOrientation = (
     _event: MouseEvent<HTMLElement>,
     newValue: string | null
   ) => {
-    setToggleView(newValue);
+    if (newValue) {
+      setView(newValue);
+    }
   };
 
   const [openConfirmDelete, setOpenConfirmDelete] = useState(false);
@@ -326,17 +321,19 @@ const Results: FC<ResultsProps> = ({ users }) => {
   return (
     <>
       <Box
-        display="flex"
-        alignItems="center"
-        flexDirection={{ xs: 'column', sm: 'row' }}
-        justifyContent={{ xs: 'center', sm: 'space-between' }}
-        pb={3}
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          flexDirection: { xs: 'column', sm: 'row' },
+          justifyContent: { xs: 'center', sm: 'space-between' },
+          pb: 3
+        }}
       >
         <TabsWrapper
           onChange={handleTabsChange}
           scrollButtons="auto"
           textColor="secondary"
-          value={filters.role || 'all'}
+          value={role}
           variant="scrollable"
         >
           {tabs.map((tab) => (
@@ -361,18 +358,15 @@ const Results: FC<ResultsProps> = ({ users }) => {
       </Box>
       {toggleView === 'table_view' && (
         <Card>
-          <Box p={2}>
+          <Box
+            sx={{
+              p: 2
+            }}
+          >
             {!selectedBulkActions && (
               <TextField
                 sx={{
                   m: 0
-                }}
-                InputProps={{
-                  startAdornment: (
-                    <InputAdornment position="start">
-                      <SearchTwoToneIcon />
-                    </InputAdornment>
-                  )
                 }}
                 onChange={handleQueryChange}
                 placeholder={t('Search by name, email or username...')}
@@ -381,6 +375,15 @@ const Results: FC<ResultsProps> = ({ users }) => {
                 fullWidth
                 margin="normal"
                 variant="outlined"
+                slotProps={{
+                  input: {
+                    startAdornment: (
+                      <InputAdornment position="start">
+                        <SearchTwoToneIcon />
+                      </InputAdornment>
+                    )
+                  }
+                }}
               />
             )}
             {selectedBulkActions && <BulkActions />}
@@ -391,13 +394,13 @@ const Results: FC<ResultsProps> = ({ users }) => {
           {paginatedUsers.length === 0 ? (
             <>
               <Typography
+                variant="h3"
+                align="center"
                 sx={{
+                  fontWeight: 'normal',
+                  color: 'text.secondary',
                   py: 10
                 }}
-                variant="h3"
-                fontWeight="normal"
-                color="text.secondary"
-                align="center"
               >
                 {t("We couldn't find any users matching your search criteria")}
               </Typography>
@@ -444,7 +447,12 @@ const Results: FC<ResultsProps> = ({ users }) => {
                             </Typography>
                           </TableCell>
                           <TableCell>
-                            <Box display="flex" alignItems="center">
+                            <Box
+                              sx={{
+                                display: 'flex',
+                                alignItems: 'center'
+                              }}
+                            >
                               <Avatar
                                 sx={{
                                   mr: 1
@@ -468,7 +476,11 @@ const Results: FC<ResultsProps> = ({ users }) => {
                             <Typography>{user.email}</Typography>
                           </TableCell>
                           <TableCell align="center">
-                            <Typography fontWeight="bold">
+                            <Typography
+                              sx={{
+                                fontWeight: 'bold'
+                              }}
+                            >
                               {user.posts}
                             </Typography>
                           </TableCell>
@@ -502,7 +514,11 @@ const Results: FC<ResultsProps> = ({ users }) => {
                   </TableBody>
                 </Table>
               </TableContainer>
-              <Box p={2}>
+              <Box
+                sx={{
+                  p: 2
+                }}
+              >
                 <TablePagination
                   component="div"
                   count={filteredUsers.length}
@@ -526,13 +542,20 @@ const Results: FC<ResultsProps> = ({ users }) => {
             }}
           >
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
               {paginatedUsers.length !== 0 && (
                 <>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Tooltip
                       arrow
                       placement="top"
@@ -546,7 +569,12 @@ const Results: FC<ResultsProps> = ({ users }) => {
                     </Tooltip>
                   </Box>
                   {selectedBulkActions && (
-                    <Box flex={1} pl={2}>
+                    <Box
+                      sx={{
+                        flex: 1,
+                        pl: 2
+                      }}
+                    >
                       <BulkActions />
                     </Box>
                   )}
@@ -559,32 +587,34 @@ const Results: FC<ResultsProps> = ({ users }) => {
                     ml: paginatedUsers.length !== 0 ? 2 : 0
                   }}
                   fullWidth
-                  InputProps={{
-                    startAdornment: (
-                      <InputAdornment position="start">
-                        <SearchTwoToneIcon />
-                      </InputAdornment>
-                    )
-                  }}
                   onChange={handleQueryChange}
                   placeholder={t('Search by name, email or username...')}
                   value={query}
                   size="small"
                   margin="normal"
                   variant="outlined"
+                  slotProps={{
+                    input: {
+                      startAdornment: (
+                        <InputAdornment position="start">
+                          <SearchTwoToneIcon />
+                        </InputAdornment>
+                      )
+                    }
+                  }}
                 />
               )}
             </Box>
           </Card>
           {paginatedUsers.length === 0 ? (
             <Typography
+              variant="h3"
+              align="center"
               sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary',
                 py: 10
               }}
-              variant="h3"
-              fontWeight="normal"
-              color="text.secondary"
-              align="center"
             >
               {t("We couldn't find any users matching your search criteria")}
             </Typography>
@@ -595,7 +625,14 @@ const Results: FC<ResultsProps> = ({ users }) => {
                   const isUserSelected = selectedItems.includes(user.id);
 
                   return (
-                    <Grid item xs={12} sm={6} md={4} key={user.id}>
+                    <Grid
+                      key={user.id}
+                      size={{
+                        xs: 12,
+                        sm: 6,
+                        md: 4
+                      }}
+                    >
                       <CardWrapper
                         className={clsx({
                           'Mui-selected': isUserSelected
@@ -608,11 +645,13 @@ const Results: FC<ResultsProps> = ({ users }) => {
                           }}
                         >
                           <Box
-                            px={2}
-                            pt={2}
-                            display="flex"
-                            alignItems="flex-start"
-                            justifyContent="space-between"
+                            sx={{
+                              px: 2,
+                              pt: 2,
+                              display: 'flex',
+                              alignItems: 'flex-start',
+                              justifyContent: 'space-between'
+                            }}
                           >
                             {getUserRoleLabel(user.role)}
                             <IconButton
@@ -624,7 +663,13 @@ const Results: FC<ResultsProps> = ({ users }) => {
                               <MoreVertTwoToneIcon />
                             </IconButton>
                           </Box>
-                          <Box p={2} display="flex" alignItems="flex-start">
+                          <Box
+                            sx={{
+                              p: 2,
+                              display: 'flex',
+                              alignItems: 'flex-start'
+                            }}
+                          >
                             <Avatar
                               sx={{
                                 width: 50,
@@ -644,7 +689,9 @@ const Results: FC<ResultsProps> = ({ users }) => {
                                 <Typography
                                   component="span"
                                   variant="body2"
-                                  color="text.secondary"
+                                  sx={{
+                                    color: 'text.secondary'
+                                  }}
                                 >
                                   ({user.username})
                                 </Typography>
@@ -669,12 +716,14 @@ const Results: FC<ResultsProps> = ({ users }) => {
                           </Box>
                           <Divider />
                           <Box
-                            pl={2}
-                            py={1}
-                            pr={1}
-                            display="flex"
-                            alignItems="center"
-                            justifyContent="space-between"
+                            sx={{
+                              pl: 2,
+                              py: 1,
+                              pr: 1,
+                              display: 'flex',
+                              alignItems: 'center',
+                              justifyContent: 'space-between'
+                            }}
                           >
                             <Typography>
                               <b>{user.posts}</b> {t('posts')}
@@ -734,12 +783,12 @@ const Results: FC<ResultsProps> = ({ users }) => {
           <Typography
             align="center"
             variant="h4"
-            fontWeight="normal"
-            color="text.secondary"
+            gutterBottom
             sx={{
+              fontWeight: 'normal',
+              color: 'text.secondary',
               my: 5
             }}
-            gutterBottom
           >
             {t(
               'Choose between table or grid views for displaying the users list.'
@@ -752,16 +801,18 @@ const Results: FC<ResultsProps> = ({ users }) => {
         open={openConfirmDelete}
         maxWidth="sm"
         fullWidth
-        TransitionComponent={Transition}
         keepMounted
         onClose={closeConfirmDelete}
+        slots={{ transition: Transition }}
       >
         <Box
-          display="flex"
-          alignItems="center"
-          justifyContent="center"
-          flexDirection="column"
-          p={5}
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            flexDirection: 'column',
+            p: 5
+          }}
         >
           <AvatarError>
             <CloseIcon />
@@ -810,10 +861,6 @@ const Results: FC<ResultsProps> = ({ users }) => {
 
 Results.propTypes = {
   users: PropTypes.array.isRequired
-};
-
-Results.defaultProps = {
-  users: []
 };
 
 export default Results;

@@ -107,15 +107,6 @@ function Block1() {
       show: false
     },
     fill: {
-      gradient: {
-        shade: 'light',
-        type: 'vertical',
-        shadeIntensity: 0.4,
-        inverseColors: false,
-        opacityFrom: 0.9,
-        opacityTo: 0,
-        stops: [0, 100]
-      }
     },
     labels: [
       'Monday',
@@ -166,7 +157,12 @@ function Block1() {
           <MoreVertTwoToneIcon />
         </IconButton>
       </CardActions>
-      <Box pt={3} px={3}>
+      <Box
+        sx={{
+          pt: 3,
+          px: 3
+        }}
+      >
         <Typography variant="h3">{t('Weekly Sales')}</Typography>
         <Typography variant="subtitle2">
           {t('Reports for what we sold this week')}.
@@ -198,14 +194,17 @@ function Block1() {
                   </ListItemAvatar>
                   <ListItemText
                     primary={<Text color="black">{item.username}</Text>}
-                    primaryTypographyProps={{
-                      variant: 'h5',
-                      noWrap: true
-                    }}
                     secondary={item.jobtitle}
-                    secondaryTypographyProps={{
-                      variant: 'subtitle2',
-                      noWrap: true
+                    slotProps={{
+                      primary: {
+                        variant: 'h5',
+                        noWrap: true
+                      },
+
+                      secondary: {
+                        variant: 'subtitle2',
+                        noWrap: true
+                      }
                     }}
                   />
                   <Button
@@ -231,8 +230,8 @@ function Block1() {
       </Box>
       <Divider />
       <Box
-        p={3}
         sx={{
+          p: 3,
           textAlign: 'center'
         }}
       >

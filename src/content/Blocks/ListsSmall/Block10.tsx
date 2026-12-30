@@ -29,7 +29,11 @@ function Block10() {
 
   return (
     <Card>
-      <Box p={2.5}>
+      <Box
+        sx={{
+          p: 2.5
+        }}
+      >
         <Typography variant="h4">{t('All transactions')}</Typography>
       </Box>
       <Divider />
@@ -92,7 +96,12 @@ function Block10() {
                 }}
               >
                 <Typography variant="h4">0.234894 BTC</Typography>
-                <Typography fontWeight="bold" variant="subtitle2">
+                <Typography
+                  variant="subtitle2"
+                  sx={{
+                    fontWeight: 'bold'
+                  }}
+                >
                   $438 USD
                 </Typography>
               </Box>
@@ -142,7 +151,12 @@ function Block10() {
                 }}
               >
                 <Typography variant="h4">1.398456 ETH</Typography>
-                <Typography fontWeight="bold" variant="subtitle2">
+                <Typography
+                  variant="subtitle2"
+                  sx={{
+                    fontWeight: 'bold'
+                  }}
+                >
                   $5,495 USD
                 </Typography>
               </Box>
@@ -251,7 +265,12 @@ function Block10() {
                 <Typography variant="h4">
                   <Text color="success">+5.473 XRP</Text>
                 </Typography>
-                <Typography fontWeight="bold" variant="subtitle2">
+                <Typography
+                  variant="subtitle2"
+                  sx={{
+                    fontWeight: 'bold'
+                  }}
+                >
                   $1,564 USD
                 </Typography>
               </Box>
@@ -309,7 +328,12 @@ function Block10() {
                 }}
               >
                 <Typography variant="h4">0.234894 BTC</Typography>
-                <Typography fontWeight="bold" variant="subtitle2">
+                <Typography
+                  variant="subtitle2"
+                  sx={{
+                    fontWeight: 'bold'
+                  }}
+                >
                   $438 USD
                 </Typography>
               </Box>
@@ -319,14 +343,13 @@ function Block10() {
       </Box>
       <Divider />
       <Box
-        p={2}
         sx={{
+          p: 2,
           textAlign: 'center'
         }}
       >
         <Button
           sx={{
-            textTransform: 'uppercase',
             fontSize: `${theme.typography.pxToRem(12)}`
           }}
           variant="contained"

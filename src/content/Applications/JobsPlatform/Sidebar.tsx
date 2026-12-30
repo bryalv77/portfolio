@@ -220,7 +220,9 @@ function Sidebar() {
                   </ListItemIcon>
                   <ListItemText
                     primary={value.text}
-                    primaryTypographyProps={{ variant: 'body1' }}
+                    slotProps={{
+                      primary: { variant: 'body1' }
+                    }}
                   />
                   <Label color="primary">{value.amount}</Label>
                 </ListItemWrapper>
@@ -269,7 +271,9 @@ function Sidebar() {
                   </ListItemIcon>
                   <ListItemText
                     primary={value.text}
-                    primaryTypographyProps={{ variant: 'body1' }}
+                    slotProps={{
+                      primary: { variant: 'body1' }
+                    }}
                   />
                   <Label color="primary">{value.amount}</Label>
                 </ListItemWrapper>
@@ -318,7 +322,9 @@ function Sidebar() {
                   </ListItemIcon>
                   <ListItemText
                     primary={value.text}
-                    primaryTypographyProps={{ variant: 'body1' }}
+                    slotProps={{
+                      primary: { variant: 'body1' }
+                    }}
                   />
                   <Label color="primary">{value.amount}</Label>
                 </ListItemWrapper>

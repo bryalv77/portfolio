@@ -113,7 +113,7 @@ function Block6() {
     },
     stroke: {
       colors: [theme.colors.alpha.trueWhite[100]],
-      curve: 'smooth',
+      curve: 'straight',
       width: 4
     },
     grid: {
@@ -156,10 +156,12 @@ function Block6() {
       }}
     >
       <Box
-        p={3}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          p: 3,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography
@@ -190,8 +192,8 @@ function Block6() {
         }}
       />
       <Box
-        p={3}
         sx={{
+          p: 3,
           background: `${theme.colors.alpha.black[5]}`
         }}
       >
@@ -207,18 +209,27 @@ function Block6() {
           background: `${theme.colors.alpha.trueWhite[10]}`
         }}
       />
-      <Box py={2}>
+      <Box
+        sx={{
+          py: 2
+        }}
+      >
         <Stack
-          sx={{
-            textAlign: 'center'
-          }}
           direction="row"
           divider={<Divider orientation="vertical" flexItem />}
-          justifyContent="space-evenly"
-          alignItems="center"
           spacing={0}
+          sx={{
+            justifyContent: 'space-evenly',
+            alignItems: 'center',
+            textAlign: 'center'
+          }}
         >
-          <Box p={3} flexGrow={1}>
+          <Box
+            sx={{
+              p: 3,
+              flexGrow: 1
+            }}
+          >
             <Typography
               variant="h3"
               sx={{
@@ -244,7 +255,12 @@ function Block6() {
               {t('Sales')}
             </Typography>
           </Box>
-          <Box p={3} flexGrow={1}>
+          <Box
+            sx={{
+              p: 3,
+              flexGrow: 1
+            }}
+          >
             <Typography
               sx={{
                 color: `${theme.colors.success.main}`
@@ -270,7 +286,12 @@ function Block6() {
               {t('Profiles')}
             </Typography>
           </Box>
-          <Box p={3} flexGrow={1}>
+          <Box
+            sx={{
+              p: 3,
+              flexGrow: 1
+            }}
+          >
             <Typography
               variant="h3"
               sx={{

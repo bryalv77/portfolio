@@ -67,36 +67,7 @@ function Parameters() {
       'Saturday',
       'Sunday'
     ],
-    fill: {
-      type: 'gradient',
-      gradient: {
-        shadeIntensity: 1,
-        opacityFrom: 0.7,
-        opacityTo: 0.9,
-        colorStops: [
-          {
-            offset: 0,
-            color: theme.colors.error.main,
-            opacity: 1
-          },
-          {
-            offset: 35,
-            color: theme.colors.warning.main,
-            opacity: 1
-          },
-          {
-            offset: 70,
-            color: theme.colors.info.main,
-            opacity: 1
-          },
-          {
-            offset: 100,
-            color: theme.colors.success.main,
-            opacity: 1
-          }
-        ]
-      }
-    },
+    fill: { opacity: 0.15 },
     stroke: {
       curve: 'stepline',
       colors: [theme.colors.primary.main],
@@ -150,7 +121,13 @@ function Parameters() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item sm={6} md={4} xs={12}>
+      <Grid
+        size={{
+          sm: 6,
+          md: 4,
+          xs: 12
+        }}
+      >
         <Card
           sx={{
             p: 2,
@@ -158,11 +135,18 @@ function Parameters() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarSuccess
                 sx={{
                   mr: 1
@@ -173,13 +157,21 @@ function Parameters() {
               <Typography variant="h4">{t('Heart Rate')}</Typography>
             </Box>
             <Box>
-              <Typography align="right" lineHeight={1} variant="h3">
+              <Typography
+                align="right"
+                variant="h3"
+                sx={{
+                  lineHeight: 1
+                }}
+              >
                 65
               </Typography>
               <Typography
                 align="right"
                 variant="subtitle1"
-                color="text.secondary"
+                sx={{
+                  color: 'text.secondary'
+                }}
               >
                 {t('bpm')}
               </Typography>
@@ -193,7 +185,13 @@ function Parameters() {
           />
         </Card>
       </Grid>
-      <Grid item sm={6} md={4} xs={12}>
+      <Grid
+        size={{
+          sm: 6,
+          md: 4,
+          xs: 12
+        }}
+      >
         <Card
           sx={{
             p: 2,
@@ -201,11 +199,18 @@ function Parameters() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarError
                 sx={{
                   mr: 1
@@ -216,13 +221,21 @@ function Parameters() {
               <Typography variant="h4">{t('Running')}</Typography>
             </Box>
             <Box>
-              <Typography align="right" lineHeight={1} variant="h3">
+              <Typography
+                align="right"
+                variant="h3"
+                sx={{
+                  lineHeight: 1
+                }}
+              >
                 15
               </Typography>
               <Typography
                 align="right"
                 variant="subtitle1"
-                color="text.secondary"
+                sx={{
+                  color: 'text.secondary'
+                }}
               >
                 {t('km/h')}
               </Typography>
@@ -236,7 +249,12 @@ function Parameters() {
           />
         </Card>
       </Grid>
-      <Grid item md={4} xs={12}>
+      <Grid
+        size={{
+          md: 4,
+          xs: 12
+        }}
+      >
         <Card
           sx={{
             p: 2,
@@ -244,11 +262,18 @@ function Parameters() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarInfo
                 sx={{
                   mr: 1
@@ -259,13 +284,21 @@ function Parameters() {
               <Typography variant="h4">{t('Swimming')}</Typography>
             </Box>
             <Box>
-              <Typography align="right" lineHeight={1} variant="h3">
+              <Typography
+                align="right"
+                variant="h3"
+                sx={{
+                  lineHeight: 1
+                }}
+              >
                 12
               </Typography>
               <Typography
                 align="right"
                 variant="subtitle1"
-                color="text.secondary"
+                sx={{
+                  color: 'text.secondary'
+                }}
               >
                 {t('miles')}
               </Typography>

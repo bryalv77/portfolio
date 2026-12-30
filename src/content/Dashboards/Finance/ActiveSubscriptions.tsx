@@ -8,10 +8,10 @@ function ActiveSubscriptions() {
   return (
     <>
       <Box
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
         sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
           pb: 3
         }}
       >
@@ -19,18 +19,31 @@ function ActiveSubscriptions() {
         <Button size="small">{t('View all subscriptions')}</Button>
       </Box>
       <Grid container spacing={3}>
-        <Grid item md={3} sm={6} xs={12}>
+        <Grid
+          size={{
+            md: 3,
+            sm: 6,
+            xs: 12
+          }}
+        >
           <Card
             sx={{
               p: 2
             }}
           >
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <img
                   alt="Spotify"
                   src="/static/images/placeholders/logo/spotify.svg"
@@ -57,11 +70,11 @@ function ActiveSubscriptions() {
             </Box>
             <Box
               sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'flex-end',
                 pt: 4
               }}
-              display="flex"
-              alignItems="center"
-              justifyContent="flex-end"
             >
               <Typography
                 sx={{
@@ -77,18 +90,31 @@ function ActiveSubscriptions() {
             </Box>
           </Card>
         </Grid>
-        <Grid item md={3} sm={6} xs={12}>
+        <Grid
+          size={{
+            md: 3,
+            sm: 6,
+            xs: 12
+          }}
+        >
           <Card
             sx={{
               p: 2
             }}
           >
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <img
                   alt="Slack"
                   src="/static/images/placeholders/logo/slack.svg"
@@ -113,11 +139,11 @@ function ActiveSubscriptions() {
             </Box>
             <Box
               sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'flex-end',
                 pt: 4
               }}
-              display="flex"
-              alignItems="center"
-              justifyContent="flex-end"
             >
               <Typography
                 sx={{
@@ -133,18 +159,31 @@ function ActiveSubscriptions() {
             </Box>
           </Card>
         </Grid>
-        <Grid item md={3} sm={6} xs={12}>
+        <Grid
+          size={{
+            md: 3,
+            sm: 6,
+            xs: 12
+          }}
+        >
           <Card
             sx={{
               p: 2
             }}
           >
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <img
                   height={28}
                   alt="Google"
@@ -172,11 +211,11 @@ function ActiveSubscriptions() {
             </Box>
             <Box
               sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'flex-end',
                 pt: 4
               }}
-              display="flex"
-              alignItems="center"
-              justifyContent="flex-end"
             >
               <Typography
                 sx={{
@@ -192,18 +231,31 @@ function ActiveSubscriptions() {
             </Box>
           </Card>
         </Grid>
-        <Grid item md={3} sm={6} xs={12}>
+        <Grid
+          size={{
+            md: 3,
+            sm: 6,
+            xs: 12
+          }}
+        >
           <Card
             sx={{
               p: 2
             }}
           >
             <Box
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <img
                   height={28}
                   alt="Airbnb"
@@ -231,11 +283,11 @@ function ActiveSubscriptions() {
             </Box>
             <Box
               sx={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'flex-end',
                 pt: 4
               }}
-              display="flex"
-              alignItems="center"
-              justifyContent="flex-end"
             >
               <Typography
                 sx={{

@@ -40,7 +40,13 @@ function Profile() {
         {t('Senior Web Developer')}
       </Typography>
 
-      <Box display="flex" alignItems="center" justifyContent="center">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center'
+        }}
+      >
         <Rating value={4} defaultValue={5} precision={1} readOnly />
         <Typography
           variant="h5"
@@ -52,7 +58,14 @@ function Profile() {
         </Typography>
       </Box>
 
-      <Box py={2} display="flex" alignItems="center" justifyContent="center">
+      <Box
+        sx={{
+          py: 2,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center'
+        }}
+      >
         <Tooltip arrow placement="top" title={t('Call')}>
           <IconButton
             color="primary"
@@ -97,9 +110,16 @@ function Profile() {
         >
           <ListItemText
             primary={t('Join Date')}
-            primaryTypographyProps={{ variant: 'subtitle2' }}
+            slotProps={{
+              primary: { variant: 'subtitle2' }
+            }}
           />
-          <Typography variant="subtitle2" color="text.primary">
+          <Typography
+            variant="subtitle2"
+            sx={{
+              color: 'text.primary'
+            }}
+          >
             22 January 2021
           </Typography>
         </ListItem>
@@ -111,9 +131,16 @@ function Profile() {
         >
           <ListItemText
             primary={t('Company')}
-            primaryTypographyProps={{ variant: 'subtitle2' }}
+            slotProps={{
+              primary: { variant: 'subtitle2' }
+            }}
           />
-          <Typography variant="subtitle2" color="text.primary">
+          <Typography
+            variant="subtitle2"
+            sx={{
+              color: 'text.primary'
+            }}
+          >
             Google Inc.
           </Typography>
         </ListItem>
@@ -125,12 +152,16 @@ function Profile() {
         >
           <ListItemText
             primary={t('Tasks')}
-            primaryTypographyProps={{ variant: 'subtitle2' }}
+            slotProps={{
+              primary: { variant: 'subtitle2' }
+            }}
           />
           <Typography
             variant="subtitle2"
-            color="text.primary"
-            fontWeight="bold"
+            sx={{
+              color: 'text.primary',
+              fontWeight: 'bold'
+            }}
           >
             67 active
           </Typography>

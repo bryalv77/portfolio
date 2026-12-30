@@ -31,7 +31,7 @@ const applyPagination = (jobs: Job[], page: number, limit: number): Job[] => {
   return jobs.slice(page * limit, page * limit + limit);
 };
 
-const Results: FC<ResultsProps> = ({ jobs }) => {
+const Results: FC<ResultsProps> = ({ jobs = [] }) => {
   const theme = useTheme();
   const [page, setPage] = useState<number>(0);
   const [limit, setLimit] = useState<number>(5);
@@ -119,10 +119,12 @@ const Results: FC<ResultsProps> = ({ jobs }) => {
   return (
     <>
       <Box
-        mb={3}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          mb: 3,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography component="span" variant="subtitle1">
@@ -168,7 +170,12 @@ const Results: FC<ResultsProps> = ({ jobs }) => {
         </Menu>
       </Box>
       <Grid container spacing={4}>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <Card
             sx={{
               textAlign: 'center',
@@ -188,7 +195,11 @@ const Results: FC<ResultsProps> = ({ jobs }) => {
             >
               {t('Are these jobs right for you?')}
             </Typography>
-            <Box py={2}>
+            <Box
+              sx={{
+                py: 2
+              }}
+            >
               <IconButtonSuccess>
                 <ThumbUpTwoToneIcon fontSize="large" />
               </IconButtonSuccess>
@@ -198,9 +209,9 @@ const Results: FC<ResultsProps> = ({ jobs }) => {
             </Box>
             <Typography
               variant="h4"
-              fontWeight="normal"
-              color="text.secondary"
               sx={{
+                fontWeight: 'normal',
+                color: 'text.secondary',
                 px: 2,
                 lineHeight: 1.5
               }}
@@ -211,20 +222,32 @@ const Results: FC<ResultsProps> = ({ jobs }) => {
         </Grid>
         {paginatedJobs.map((job) => {
           return (
-            <Grid key={job.id} item xs={12} md={6}>
+            <Grid
+              key={job.id}
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <Card>
                 <Box
-                  p={3}
-                  display="flex"
-                  alignItems="flex-start"
-                  justifyContent="space-between"
+                  sx={{
+                    p: 3,
+                    display: 'flex',
+                    alignItems: 'flex-start',
+                    justifyContent: 'space-between'
+                  }}
                 >
                   <AvatarWrapper src={job.company_logo} variant="rounded" />
                   <IconButton color="primary">
                     <MoreVertTwoToneIcon />
                   </IconButton>
                 </Box>
-                <Box px={3}>
+                <Box
+                  sx={{
+                    px: 3
+                  }}
+                >
                   <Typography
                     variant="h4"
                     sx={{
@@ -233,12 +256,22 @@ const Results: FC<ResultsProps> = ({ jobs }) => {
                   >
                     {job.title}
                   </Typography>
-                  <Typography variant="h6" color="text.secondary">
+                  <Typography
+                    variant="h6"
+                    sx={{
+                      color: 'text.secondary'
+                    }}
+                  >
                     {job.company_name}
                   </Typography>
                   <Typography variant="subtitle1">{job.location}</Typography>
                 </Box>
-                <Box px={2} py={1}>
+                <Box
+                  sx={{
+                    px: 2,
+                    py: 1
+                  }}
+                >
                   {job.tags.map((value) => {
                     return (
                       <ChipWrapper
@@ -251,14 +284,27 @@ const Results: FC<ResultsProps> = ({ jobs }) => {
                 </Box>
 
                 <Divider />
-                <Box px={3} py={2}>
+                <Box
+                  sx={{
+                    px: 3,
+                    py: 2
+                  }}
+                >
                   <Grid container spacing={3}>
-                    <Grid item md={6}>
+                    <Grid
+                      size={{
+                        md: 6
+                      }}
+                    >
                       <Button size="small" fullWidth variant="contained">
                         {t('Apply Now')}
                       </Button>
                     </Grid>
-                    <Grid item md={6}>
+                    <Grid
+                      size={{
+                        md: 6
+                      }}
+                    >
                       <Button size="small" fullWidth variant="outlined">
                         {t('View details')}
                       </Button>
@@ -269,7 +315,7 @@ const Results: FC<ResultsProps> = ({ jobs }) => {
             </Grid>
           );
         })}
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Card
             sx={{
               p: 2
@@ -293,10 +339,6 @@ const Results: FC<ResultsProps> = ({ jobs }) => {
 
 Results.propTypes = {
   jobs: PropTypes.array.isRequired
-};
-
-Results.defaultProps = {
-  jobs: []
 };
 
 export default Results;

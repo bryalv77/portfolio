@@ -1,4 +1,5 @@
-import { useState, ChangeEvent } from 'react';
+import { useUrlTab } from 'src/hooks/useUrlTab';
+import { ChangeEvent } from 'react';
 
 import {
   TextField,
@@ -33,7 +34,7 @@ const TabsContainerWrapper = styled(Box)(
 function AdditionalInfo() {
   const { t }: { t: any } = useTranslation();
 
-  const [currentTab, setCurrentTab] = useState<string>('general');
+  const [currentTab, setCurrentTab] = useUrlTab('general');
 
   const tabs = [
     { value: 'general', label: t('General') },
@@ -64,10 +65,19 @@ function AdditionalInfo() {
         </Tabs>
       </TabsContainerWrapper>
       <Divider />
-      <Box p={3}>
+      <Box
+        sx={{
+          p: 3
+        }}
+      >
         {currentTab === 'general' && (
           <Grid container spacing={3}>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <TextField
                 fullWidth
                 name="regular_price"
@@ -76,7 +86,12 @@ function AdditionalInfo() {
                 placeholder={t('Regular price here ...')}
               />
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <TextField
                 fullWidth
                 name="sale_price"
@@ -85,7 +100,12 @@ function AdditionalInfo() {
                 placeholder={t('Sale price here ...')}
               />
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <FormControl fullWidth variant="outlined">
                 <InputLabel htmlFor="tax_status">{t('Tax Status')}</InputLabel>
                 <Select
@@ -100,7 +120,12 @@ function AdditionalInfo() {
                 </Select>
               </FormControl>
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <FormControl fullWidth variant="outlined">
                 <InputLabel htmlFor="tax_class">{t('Tax Class')}</InputLabel>
                 <Select
@@ -119,8 +144,18 @@ function AdditionalInfo() {
         )}
         {currentTab === 'inventory' && (
           <Grid container spacing={3}>
-            <Grid item xs={12} md={6}>
-              <Box display="flex" alignItems="center">
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <TextField
                   fullWidth
                   name="sku"
@@ -147,7 +182,12 @@ function AdditionalInfo() {
                 </Tooltip>
               </Box>
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <FormControl fullWidth variant="outlined">
                 <InputLabel htmlFor="stock_status">
                   {t('Stock Status')}
@@ -166,12 +206,17 @@ function AdditionalInfo() {
                 </Select>
               </FormControl>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <FormControlLabel
                 control={<Checkbox defaultChecked />}
                 label={t('Sold individually')}
               />
-              <Typography variant="h6" color="text.secondary">
+              <Typography
+                variant="h6"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 {t(
                   'Enable this to only allow one of this item to be bought in a single order'
                 )}
@@ -181,20 +226,27 @@ function AdditionalInfo() {
         )}
         {currentTab === 'shipping' && (
           <Grid container spacing={3}>
-            <Grid item xs={12}>
-              <Box display="flex" alignItems="center">
+            <Grid size={12}>
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <TextField
-                  InputProps={{
-                    endAdornment: (
-                      <InputAdornment position="end">Kg</InputAdornment>
-                    )
-                  }}
                   fullWidth
                   name="weight"
                   value={12}
                   variant="outlined"
                   label={t('Weight')}
                   placeholder={t('Write weight ...')}
+                  slotProps={{
+                    input: {
+                      endAdornment: (
+                        <InputAdornment position="end">Kg</InputAdornment>
+                      )
+                    }
+                  }}
                 />
                 <Tooltip
                   arrow
@@ -215,35 +267,49 @@ function AdditionalInfo() {
                 </Tooltip>
               </Box>
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <TextField
-                InputProps={{
-                  endAdornment: (
-                    <InputAdornment position="end">CM</InputAdornment>
-                  )
-                }}
                 fullWidth
                 name="length"
                 variant="outlined"
                 label={t('Length')}
                 placeholder={t('Write length ...')}
+                slotProps={{
+                  input: {
+                    endAdornment: (
+                      <InputAdornment position="end">CM</InputAdornment>
+                    )
+                  }
+                }}
               />
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <TextField
-                InputProps={{
-                  endAdornment: (
-                    <InputAdornment position="end">CM</InputAdornment>
-                  )
-                }}
                 fullWidth
                 name="width"
                 variant="outlined"
                 label={t('Width')}
                 placeholder={t('Write width ...')}
+                slotProps={{
+                  input: {
+                    endAdornment: (
+                      <InputAdornment position="end">CM</InputAdornment>
+                    )
+                  }
+                }}
               />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <FormControl fullWidth variant="outlined">
                 <InputLabel htmlFor="shipping_class">
                   {t('Shipping class')}

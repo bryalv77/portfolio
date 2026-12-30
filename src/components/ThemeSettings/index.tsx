@@ -25,22 +25,8 @@ const ThemeSettingsButton = styled(Box)(
           z-index: 9999;
           right: ${theme.spacing(4)};
           bottom: ${theme.spacing(4)};
-          
-          &::before {
-              width: 30px;
-              height: 30px;
-              content: ' ';
-              position: absolute;
-              border-radius: 100px;
-              left: 13px;
-              top: 13px;
-              background: ${theme.colors.primary.main};
-              animation: ripple 1s infinite;
-              transition: ${theme.transitions.create(['all'])};
-          }
 
           .MuiSvgIcon-root {
-            animation: pulse 1s infinite;
             transition: ${theme.transitions.create(['all'])};
           }
   `
@@ -225,13 +211,16 @@ const ThemeSettings: FC = () => {
             horizontal: 'right'
           }}
         >
-          <Box p={2}>
+          <Box
+            sx={{
+              p: 2
+            }}
+          >
             <Typography
               sx={{
                 mb: 2,
                 textAlign: 'center',
                 fontWeight: 'bold',
-                textTransform: 'uppercase'
               }}
               variant="body1"
             >
@@ -322,13 +311,17 @@ const ThemeSettings: FC = () => {
                 mb: 3,
                 textAlign: 'center',
                 fontWeight: 'bold',
-                textTransform: 'uppercase'
               }}
               variant="body1"
             >
               Light color schemes
             </Typography>
-            <Stack alignItems="center" spacing={2}>
+            <Stack
+              spacing={2}
+              sx={{
+                alignItems: 'center'
+              }}
+            >
               <Tooltip placement="left" title="Pure Light" arrow>
                 <ButtonWrapper
                   className={theme === 'PureLightTheme' ? 'active' : ''}

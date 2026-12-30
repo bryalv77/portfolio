@@ -1,3 +1,4 @@
+import TextField from '@mui/material/TextField';
 import { useState, useEffect, useCallback } from 'react';
 import ExtendedSidebarLayout from 'src/layouts/ExtendedSidebarLayout';
 import { Authenticated } from 'src/components/Authenticated';
@@ -8,10 +9,8 @@ import Footer from 'src/components/Footer';
 import Sidebar from 'src/content/Applications/JobsPlatform/Sidebar';
 
 import {
-  TextField,
   Divider,
   Card,
-  Hidden,
   Box,
   Autocomplete,
   Grid,
@@ -119,28 +118,34 @@ function ApplicationsJobsPlatform() {
       </Head>
 
       <Grid
-        sx={{ px: 4 }}
         container
         direction="row"
-        justifyContent="center"
-        alignItems="stretch"
         spacing={3}
+        sx={{
+          justifyContent: 'center',
+          alignItems: 'stretch',
+          px: 4
+        }}
       >
-        <Grid item xs={12}>
-          <Box mt={3}>
+        <Grid size={12}>
+          <Box
+            sx={{
+              mt: 3
+            }}
+          >
             <PageHeader />
           </Box>
-          <Hidden mdUp>
-            <IconButtonToggle
-              color="primary"
-              onClick={handleDrawerToggle}
-              size="small"
-            >
-              <MenuTwoToneIcon />
-            </IconButtonToggle>
-          </Hidden>
+
+          <IconButtonToggle
+            sx={{ display: { md: 'none' } }}
+            color="primary"
+            onClick={handleDrawerToggle}
+            size="small"
+          >
+            <MenuTwoToneIcon />
+          </IconButtonToggle>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Card
             sx={{
               pl: { xs: 1, lg: 3 },
@@ -149,19 +154,28 @@ function ApplicationsJobsPlatform() {
               alignItems: 'center'
             }}
           >
-            <Hidden lgDown>
-              <SearchIconWrapper />
-            </Hidden>
+            <SearchIconWrapper sx={{ display: { xs: 'none', lg: 'block' } }} />
+
             <Grid
-              alignItems="center"
-              justifyContent="space-around"
               container
               spacing={0}
+              sx={{
+                alignItems: 'center',
+                justifyContent: 'space-around'
+              }}
             >
-              <Hidden lgDown>
-                <Divider orientation="vertical" sx={{ height: 48, mx: 2 }} />
-              </Hidden>
-              <Grid item xs={12} lg={6} md={6}>
+              <Divider
+                orientation="vertical"
+                sx={{ display: { xs: 'none', lg: 'block' }, height: 48, mx: 2 }}
+              />
+
+              <Grid
+                size={{
+                  xs: 12,
+                  lg: 6,
+                  md: 6
+                }}
+              >
                 <Autocomplete
                   multiple
                   sx={{ m: 2 }}
@@ -181,10 +195,19 @@ function ApplicationsJobsPlatform() {
                   )}
                 />
               </Grid>
-              <Hidden lgDown>
-                <Divider orientation="vertical" sx={{ height: 48, mx: 2 }} />
-              </Hidden>
-              <Grid item xs={12} lg={5} md={6}>
+
+              <Divider
+                orientation="vertical"
+                sx={{ display: { xs: 'none', lg: 'block' }, height: 48, mx: 2 }}
+              />
+
+              <Grid
+                size={{
+                  xs: 12,
+                  lg: 5,
+                  md: 6
+                }}
+              >
                 <Autocomplete
                   sx={{ m: 2 }}
                   multiple
@@ -207,25 +230,37 @@ function ApplicationsJobsPlatform() {
             </Grid>
           </Card>
         </Grid>
-        <Hidden mdDown>
-          <Grid item xs={12} md={3}>
-            <Sidebar />
-          </Grid>
-        </Hidden>
-        <Grid item xs={12} md={9}>
+
+        <Grid
+          sx={{ display: { xs: 'none', md: 'block' } }}
+          size={{
+            xs: 12,
+            md: 3
+          }}
+        >
+          <Sidebar />
+        </Grid>
+
+        <Grid
+          size={{
+            xs: 12,
+            md: 9
+          }}
+        >
           {jobs && <Results jobs={jobs} />}
         </Grid>
       </Grid>
-      <Hidden mdUp>
-        <DrawerWrapperMobile
-          variant="temporary"
-          anchor={theme.direction === 'rtl' ? 'right' : 'left'}
-          open={mobileOpen}
-          onClose={handleDrawerToggle}
-        >
-          {sidebarContent}
-        </DrawerWrapperMobile>
-      </Hidden>
+
+      <DrawerWrapperMobile
+        sx={{ display: { md: 'none' } }}
+        variant="temporary"
+        anchor={theme.direction === 'rtl' ? 'right' : 'left'}
+        open={mobileOpen}
+        onClose={handleDrawerToggle}
+      >
+        {sidebarContent}
+      </DrawerWrapperMobile>
+
       <Footer />
     </>
   );

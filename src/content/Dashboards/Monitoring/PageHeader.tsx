@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Typography, Box } from '@mui/material';
 import { useTranslation } from 'react-i18next';
-import LoadingButton from '@mui/lab/LoadingButton';
+import LoadingButton from '@mui/material/Button';
 
 function PageHeader() {
   const { t }: { t: any } = useTranslation();
@@ -13,10 +13,12 @@ function PageHeader() {
 
   return (
     <Box
-      display="flex"
-      alignItems={{ xs: 'stretch', md: 'center' }}
-      flexDirection={{ xs: 'column', md: 'row' }}
-      justifyContent="space-between"
+      sx={{
+        display: 'flex',
+        alignItems: { xs: 'stretch', md: 'center' },
+        flexDirection: { xs: 'column', md: 'row' },
+        justifyContent: 'space-between'
+      }}
     >
       <Box>
         <Typography
@@ -28,13 +30,23 @@ function PageHeader() {
         >
           {t('Monitoring')}
         </Typography>
-        <Typography variant="h4" color="text.secondary" fontWeight="normal">
+        <Typography
+          variant="h4"
+          sx={{
+            color: 'text.secondary',
+            fontWeight: 'normal'
+          }}
+        >
           {t(
             'This dashboard shows a live status for all your servers and database clusters!'
           )}
         </Typography>
       </Box>
-      <Box mt={{ xs: 3, md: 0 }}>
+      <Box
+        sx={{
+          mt: { xs: 3, md: 0 }
+        }}
+      >
         <LoadingButton
           sx={{
             mt: { xs: 2, md: 0 }

@@ -13,27 +13,51 @@ function Block2() {
     <Card>
       <Stack
         direction="row"
-        justifyContent="space-evenly"
-        alignItems="stretch"
         divider={<Divider orientation="vertical" flexItem />}
         spacing={0}
+        sx={{
+          justifyContent: 'space-evenly',
+          alignItems: 'stretch'
+        }}
       >
-        <Box py={4} px={2} display="flex" alignItems="flex-start">
+        <Box
+          sx={{
+            py: 4,
+            px: 2,
+            display: 'flex',
+            alignItems: 'flex-start'
+          }}
+        >
           <Text color="primary">
             <MonetizationOnTwoToneIcon fontSize="large" />
           </Text>
-          <Box ml={1}>
+          <Box
+            sx={{
+              ml: 1
+            }}
+          >
             <Typography variant="h3">$14,264</Typography>
             <Typography noWrap variant="subtitle2">
               {t('total value')}
             </Typography>
           </Box>
         </Box>
-        <Box py={4} px={2} display="flex" alignItems="flex-start">
+        <Box
+          sx={{
+            py: 4,
+            px: 2,
+            display: 'flex',
+            alignItems: 'flex-start'
+          }}
+        >
           <Text color="error">
             <PersonTwoToneIcon fontSize="large" />
           </Text>
-          <Box ml={1}>
+          <Box
+            sx={{
+              ml: 1
+            }}
+          >
             <Typography variant="h3">6,598</Typography>
             <Typography noWrap variant="subtitle2">
               {t('new members')}

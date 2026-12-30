@@ -13,7 +13,7 @@ import {
 } from '@mui/material';
 
 import { useTranslation } from 'react-i18next';
-import AutoAwesomeMosaicTwoToneIcon from '@mui/icons-material/AutoAwesomeMosaicTwoTone';
+import ArticleTwoToneIcon from '@mui/icons-material/ArticleTwoTone';
 import ContactPhoneTwoToneIcon from '@mui/icons-material/ContactPhoneTwoTone';
 import EvStationTwoToneIcon from '@mui/icons-material/EvStationTwoTone';
 import ExpandMoreTwoToneIcon from '@mui/icons-material/ExpandMoreTwoTone';
@@ -157,7 +157,7 @@ function Block5() {
                 height: 64
               }}
             >
-              <AutoAwesomeMosaicTwoToneIcon />
+              <ArticleTwoToneIcon />
             </Avatar>
           </ListItemAvatar>
           <ListItemText

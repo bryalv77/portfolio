@@ -56,15 +56,6 @@ function TopLandingPages() {
 
             <ListItemText
               primary="/templates/react/react-free/"
-              primaryTypographyProps={{
-                variant: 'h6',
-                sx: {
-                  mt: 1
-                },
-                gutterBottom: true,
-                noWrap: true
-              }}
-              secondaryTypographyProps={{ variant: 'h3', noWrap: true }}
               secondary={
                 <Box
                   sx={{
@@ -82,11 +73,18 @@ function TopLandingPages() {
                       component="div"
                       variant="body2"
                       gutterBottom
-                      color="text.secondary"
+                      sx={{
+                        color: 'text.secondary'
+                      }}
                     >
                       {t('Impressions')}
                     </Typography>
-                    <Box display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Typography
                         component="div"
                         variant="h3"
@@ -104,11 +102,18 @@ function TopLandingPages() {
                       component="div"
                       variant="body2"
                       gutterBottom
-                      color="text.secondary"
+                      sx={{
+                        color: 'text.secondary'
+                      }}
                     >
                       {t('Clicks')}
                     </Typography>
-                    <Box display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Typography
                         component="div"
                         variant="h3"
@@ -123,12 +128,24 @@ function TopLandingPages() {
                   </Box>
                 </Box>
               }
+              slotProps={{
+                primary: {
+                  variant: 'h6',
+                  sx: {
+                    mt: 1
+                  },
+                  gutterBottom: true,
+                  noWrap: true
+                },
+
+                secondary: { variant: 'h3', noWrap: true }
+              }}
             />
             <Box
               sx={{
+                alignSelf: 'center',
                 mt: { xs: 2, sm: 0 }
               }}
-              alignSelf="center"
             >
               <Button size="small" href="#">
                 {t('Visit URL')}
@@ -154,15 +171,6 @@ function TopLandingPages() {
 
             <ListItemText
               primary="/templates/react/react-free/"
-              primaryTypographyProps={{
-                variant: 'h6',
-                sx: {
-                  mt: 1
-                },
-                gutterBottom: true,
-                noWrap: true
-              }}
-              secondaryTypographyProps={{ variant: 'h3', noWrap: true }}
               secondary={
                 <Box
                   sx={{
@@ -180,11 +188,18 @@ function TopLandingPages() {
                       component="div"
                       variant="body2"
                       gutterBottom
-                      color="text.secondary"
+                      sx={{
+                        color: 'text.secondary'
+                      }}
                     >
                       {t('Impressions')}
                     </Typography>
-                    <Box display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Typography
                         component="div"
                         variant="h3"
@@ -202,11 +217,18 @@ function TopLandingPages() {
                       component="div"
                       variant="body2"
                       gutterBottom
-                      color="text.secondary"
+                      sx={{
+                        color: 'text.secondary'
+                      }}
                     >
                       {t('Clicks')}
                     </Typography>
-                    <Box display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Typography
                         component="div"
                         variant="h3"
@@ -221,12 +243,24 @@ function TopLandingPages() {
                   </Box>
                 </Box>
               }
+              slotProps={{
+                primary: {
+                  variant: 'h6',
+                  sx: {
+                    mt: 1
+                  },
+                  gutterBottom: true,
+                  noWrap: true
+                },
+
+                secondary: { variant: 'h3', noWrap: true }
+              }}
             />
             <Box
               sx={{
+                alignSelf: 'center',
                 mt: { xs: 2, sm: 0 }
               }}
-              alignSelf="center"
             >
               <Button size="small" href="#">
                 {t('Visit URL')}
@@ -252,15 +286,6 @@ function TopLandingPages() {
 
             <ListItemText
               primary="/templates/react/react-free/"
-              primaryTypographyProps={{
-                variant: 'h6',
-                sx: {
-                  mt: 1
-                },
-                gutterBottom: true,
-                noWrap: true
-              }}
-              secondaryTypographyProps={{ variant: 'h3', noWrap: true }}
               secondary={
                 <Box
                   sx={{
@@ -278,11 +303,18 @@ function TopLandingPages() {
                       component="div"
                       variant="body2"
                       gutterBottom
-                      color="text.secondary"
+                      sx={{
+                        color: 'text.secondary'
+                      }}
                     >
                       {t('Impressions')}
                     </Typography>
-                    <Box display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Typography
                         component="div"
                         variant="h3"
@@ -300,11 +332,18 @@ function TopLandingPages() {
                       component="div"
                       variant="body2"
                       gutterBottom
-                      color="text.secondary"
+                      sx={{
+                        color: 'text.secondary'
+                      }}
                     >
                       {t('Clicks')}
                     </Typography>
-                    <Box display="flex" alignItems="center">
+                    <Box
+                      sx={{
+                        display: 'flex',
+                        alignItems: 'center'
+                      }}
+                    >
                       <Typography
                         component="div"
                         variant="h3"
@@ -319,12 +358,24 @@ function TopLandingPages() {
                   </Box>
                 </Box>
               }
+              slotProps={{
+                primary: {
+                  variant: 'h6',
+                  sx: {
+                    mt: 1
+                  },
+                  gutterBottom: true,
+                  noWrap: true
+                },
+
+                secondary: { variant: 'h3', noWrap: true }
+              }}
             />
             <Box
               sx={{
+                alignSelf: 'center',
                 mt: { xs: 2, sm: 0 }
               }}
-              alignSelf="center"
             >
               <Button size="small" href="#">
                 {t('Visit URL')}

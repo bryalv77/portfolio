@@ -131,7 +131,6 @@ const LabelWrapper = styled(Box)(
   ({ theme }) => `
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
-    text-transform: uppercase;
     border-radius: ${theme.general.borderRadiusSm};
     padding: ${theme.spacing(0.5, 1)};
   `
@@ -145,22 +144,30 @@ function Block2() {
     <Card>
       <Grid container spacing={0}>
         <Grid
-          item
-          xs={12}
-          lg={4}
           sx={{
             display: 'flex',
             flexDirection: 'column'
           }}
+          size={{
+            xs: 12,
+            lg: 4
+          }}
         >
           <Box
-            display="flex"
-            justifyContent="center"
-            alignItems="center"
-            flexGrow={1}
+            sx={{
+              display: 'flex',
+              justifyContent: 'center',
+              alignItems: 'center',
+              flexGrow: 1
+            }}
           >
             <Box>
-              <Box py={5} px={2}>
+              <Box
+                sx={{
+                  py: 5,
+                  px: 2
+                }}
+              >
                 <Avatar
                   variant="square"
                   sx={{
@@ -174,9 +181,14 @@ function Block2() {
                   }}
                   src="/static/images/placeholders/logo/stripe.svg"
                 />
-                <Typography variant="subtitle2" textAlign="center">
+                <Typography
+                  variant="subtitle2"
+                  sx={{
+                    textAlign: 'center'
+                  }}
+                >
                   {t(
-                    'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+                    'Sample card content.'
                   )}
                   .
                 </Typography>
@@ -190,10 +202,12 @@ function Block2() {
               >
                 <MenuItem selected>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Analytics')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
                   <ChevronRightTwoToneIcon
                     sx={{
@@ -204,10 +218,12 @@ function Block2() {
                 </MenuItem>
                 <MenuItem>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Reports Management')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
                   <ChevronRightTwoToneIcon
                     sx={{
@@ -218,10 +234,12 @@ function Block2() {
                 </MenuItem>
                 <MenuItem>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Real Estate')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
                   <ChevronRightTwoToneIcon
                     sx={{
@@ -232,14 +250,21 @@ function Block2() {
                 </MenuItem>
                 <MenuItem>
                   <ListItemText
-                    primaryTypographyProps={{
-                      variant: 'h5'
-                    }}
                     primary={t('Server Status')}
+                    slotProps={{
+                      primary: {
+                        variant: 'h5'
+                      }
+                    }}
                   />
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <LabelWrapper
-                      component="span"
+                      as="span"
                       sx={{
                         background: `${theme.colors.success.main}`,
                         color: `${theme.palette.getContrastText(
@@ -263,24 +288,25 @@ function Block2() {
           </Box>
         </Grid>
         <Grid
-          item
-          xs={12}
-          lg={8}
           sx={{
             display: 'flex'
           }}
+          size={{
+            xs: 12,
+            lg: 8
+          }}
         >
           <BoxComposed
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               width: '100%',
               position: 'relative',
               minHeight: '100%',
               background: `${theme.colors.gradients.black1}`
             }}
           >
-            <CardActions display="flex" alignItems="center">
+            <CardActions sx={{ display: 'flex', alignItems: 'center' }}>
               <Tooltip
                 arrow
                 title={t('This is a helper placeholder')}
@@ -309,17 +335,29 @@ function Block2() {
               }}
             />
             <BoxComposedContent
-              display="flex"
-              flexGrow={1}
-              alignItems="center"
-              flexDirection="column"
-              p={{ xs: 4, xl: 8 }}
+              sx={{
+                display: 'flex',
+                flexGrow: 1,
+                alignItems: 'center',
+                flexDirection: 'column',
+                p: { xs: 4, xl: 8 }
+              }}
             >
               <Grid container spacing={4}>
-                <Grid item xs={12} md={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    md: 6
+                  }}
+                >
                   <ConversionsAlt />
                 </Grid>
-                <Grid item xs={12} md={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    md: 6
+                  }}
+                >
                   <BounceRate />
                 </Grid>
               </Grid>

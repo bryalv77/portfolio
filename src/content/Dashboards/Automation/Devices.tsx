@@ -168,12 +168,19 @@ function Devices() {
   return (
     <Box>
       <Box
-        mb={2}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          mb: 2,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
-        <Box display="flex" alignItems="center">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center'
+          }}
+        >
           <Typography variant="h3">{location}</Typography>
           <IconButton
             sx={{
@@ -217,11 +224,24 @@ function Devices() {
         </Button>
       </Box>
       <Grid container spacing={3}>
-        <Grid item xs={12} xl={3} md={4} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            xl: 3,
+            md: 4,
+            sm: 6
+          }}
+        >
           <CardDevice>
             <CardActionArea>
               <Switch edge="end" color="primary" />
-              <Typography fontWeight="bold" variant="caption" color="primary">
+              <Typography
+                variant="caption"
+                color="primary"
+                sx={{
+                  fontWeight: 'bold'
+                }}
+              >
                 {t('off')}
               </Typography>
               <IconWrapper>
@@ -233,11 +253,24 @@ function Devices() {
             </CardActionArea>
           </CardDevice>
         </Grid>
-        <Grid item xs={12} xl={3} md={4} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            xl: 3,
+            md: 4,
+            sm: 6
+          }}
+        >
           <CardDevice className="active">
             <CardActionArea>
               <Switch edge="end" defaultChecked color="primary" />
-              <Typography fontWeight="bold" variant="caption" color="primary">
+              <Typography
+                variant="caption"
+                color="primary"
+                sx={{
+                  fontWeight: 'bold'
+                }}
+              >
                 {t('on')}
               </Typography>
               <IconWrapper>
@@ -249,11 +282,24 @@ function Devices() {
             </CardActionArea>
           </CardDevice>
         </Grid>
-        <Grid item xs={12} xl={3} md={4} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            xl: 3,
+            md: 4,
+            sm: 6
+          }}
+        >
           <CardDevice>
             <CardActionArea>
               <Switch edge="end" color="primary" />
-              <Typography fontWeight="bold" variant="caption" color="primary">
+              <Typography
+                variant="caption"
+                color="primary"
+                sx={{
+                  fontWeight: 'bold'
+                }}
+              >
                 {t('off')}
               </Typography>
               <IconWrapper>
@@ -265,11 +311,24 @@ function Devices() {
             </CardActionArea>
           </CardDevice>
         </Grid>
-        <Grid item xs={12} xl={3} md={4} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            xl: 3,
+            md: 4,
+            sm: 6
+          }}
+        >
           <CardDevice>
             <CardActionArea>
               <Switch edge="end" color="primary" />
-              <Typography fontWeight="bold" variant="caption" color="primary">
+              <Typography
+                variant="caption"
+                color="primary"
+                sx={{
+                  fontWeight: 'bold'
+                }}
+              >
                 {t('off')}
               </Typography>
               <IconWrapper>
@@ -281,11 +340,24 @@ function Devices() {
             </CardActionArea>
           </CardDevice>
         </Grid>
-        <Grid item xs={12} xl={3} md={4} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            xl: 3,
+            md: 4,
+            sm: 6
+          }}
+        >
           <CardDevice>
             <CardActionArea>
               <Switch edge="end" color="primary" />
-              <Typography fontWeight="bold" variant="caption" color="primary">
+              <Typography
+                variant="caption"
+                color="primary"
+                sx={{
+                  fontWeight: 'bold'
+                }}
+              >
                 {t('off')}
               </Typography>
               <IconWrapper>
@@ -297,7 +369,14 @@ function Devices() {
             </CardActionArea>
           </CardDevice>
         </Grid>
-        <Grid item xs={12} xl={3} md={4} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            xl: 3,
+            md: 4,
+            sm: 6
+          }}
+        >
           <Tooltip placement="right" arrow title={t('Pair new device')}>
             <CardAddAction>
               <CardActionArea

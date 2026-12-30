@@ -14,24 +14,29 @@ function PageHeader() {
 
   return (
     <RootWrapper>
-      <Grid container justifyContent="space-between" alignItems="center">
-        <Grid item>
+      <Grid
+        container
+        sx={{
+          justifyContent: 'space-between',
+          alignItems: 'center'
+        }}
+      >
+        <Grid>
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography variant="h3" component="h3" gutterBottom>
                 {t('Add new product')}
               </Typography>
-              <Typography variant="subtitle2">
-                {t('Fill in the fields below to create a new product')}
-              </Typography>
             </Box>
           </Box>
         </Grid>
-        <Grid item>
+        <Grid>
           <Button
             sx={{
               mt: { xs: 2, sm: 0 }

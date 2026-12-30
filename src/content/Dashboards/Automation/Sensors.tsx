@@ -110,7 +110,7 @@ function Sensors() {
   return (
     <>
       <Grid container spacing={3}>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <WallPaper>
             <Widget>
               <Box
@@ -133,15 +133,22 @@ function Sensors() {
                 >
                   <Typography
                     variant="caption"
-                    color="text.secondary"
-                    fontWeight={500}
+                    sx={{
+                      color: 'text.secondary',
+                      fontWeight: 500
+                    }}
                   >
                     Joel Corry
                   </Typography>
                   <Typography noWrap>
                     <b>Head &amp; Heart (feat. MNEK)</b>
                   </Typography>
-                  <Typography noWrap letterSpacing={-0.25}>
+                  <Typography
+                    noWrap
+                    sx={{
+                      letterSpacing: -0.25
+                    }}
+                  >
                     Popular gym and workout songs 2021
                   </Typography>
                 </Box>
@@ -253,10 +260,10 @@ function Sensors() {
                 spacing={2}
                 direction="row"
                 sx={{
+                  alignItems: 'center',
                   mb: 1,
                   px: 1
                 }}
-                alignItems="center"
               >
                 <VolumeDownRounded htmlColor={lightIconColor} />
                 <Slider
@@ -289,28 +296,41 @@ function Sensors() {
             </Widget>
           </WallPaper>
         </Grid>
-        <Grid item xs={12} sm={6} md={12}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            md: 12
+          }}
+        >
           <CardWrapper
             sx={{
               pb: 3
             }}
           >
             <Box
-              display="flex"
-              justifyContent="space-between"
-              p={3}
-              alignItems="center"
+              sx={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                p: 3,
+                alignItems: 'center'
+              }}
             >
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <DeviceThermostatTwoToneIcon />
                 <Typography
+                  variant="h4"
+                  noWrap
                   sx={{
+                    color: 'text.secondary',
+                    fontWeight: 'bold',
                     pl: 1
                   }}
-                  variant="h4"
-                  color="text.secondary"
-                  noWrap
-                  fontWeight="bold"
                 >
                   {t('Master bedroom')}
                 </Typography>
@@ -320,10 +340,12 @@ function Sensors() {
               </AvatarWrapperSuccess>
             </Box>
             <Box
-              px={3}
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                px: 3,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
               <Typography
                 align="center"
@@ -347,28 +369,41 @@ function Sensors() {
             </Box>
           </CardWrapper>
         </Grid>
-        <Grid item xs={12} sm={6} md={12}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            md: 12
+          }}
+        >
           <CardWrapper
             sx={{
               pb: 3
             }}
           >
             <Box
-              display="flex"
-              justifyContent="space-between"
-              p={3}
-              alignItems="center"
+              sx={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                p: 3,
+                alignItems: 'center'
+              }}
             >
-              <Box display="flex" alignItems="center">
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'center'
+                }}
+              >
                 <OpacityTwoToneIcon />
                 <Typography
-                  sx={{
-                    pl: 1
-                  }}
                   variant="h4"
                   noWrap
-                  color="text.secondary"
-                  fontWeight="bold"
+                  sx={{
+                    color: 'text.secondary',
+                    fontWeight: 'bold',
+                    pl: 1
+                  }}
                 >
                   {t('Humidity')}
                 </Typography>
@@ -378,10 +413,12 @@ function Sensors() {
               </AvatarWrapperError>
             </Box>
             <Box
-              px={3}
-              display="flex"
-              alignItems="center"
-              justifyContent="space-between"
+              sx={{
+                px: 3,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between'
+              }}
             >
               <Typography align="center" variant="h1">
                 <Text color="black">59%</Text>

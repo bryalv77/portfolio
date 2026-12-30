@@ -1,46 +1,45 @@
-const calendarTranspile = require('next-transpile-modules')([
-  '@fullcalendar/common',
-  '@fullcalendar/react',
-  '@fullcalendar/daygrid',
-  '@fullcalendar/list',
-  '@fullcalendar/timegrid'
-]);
+const { withSentryConfig } = require('@sentry/nextjs/config');
 
-const withImages = require('next-images');
-
-const redirects = {
+const nextConfig = {
+  i18n: {
+    defaultLocale: 'en',
+    locales: ['en']
+  },
   async redirects() {
     return [
       {
         source: '/dashboards/healthcare',
-        destination: '/dashboards/healthcare/doctor'
+        destination: '/dashboards/healthcare/doctor',
+        permanent: false
       },
       {
         source: '/dashboards',
-        destination: '/dashboards/reports'
+        destination: '/dashboards/reports',
+        permanent: false
       },
       {
         source: '/applications',
-        destination: '/applications/file-manager'
+        destination: '/applications/file-manager',
+        permanent: false
       },
       {
         source: '/blocks',
-        destination: '/blocks/charts-large'
+        destination: '/blocks/charts-large',
+        permanent: false
       },
       {
         source: '/management',
-        destination: '/management/users'
+        destination: '/management/users',
+        permanent: false
       }
     ];
   }
 };
 
-module.exports = withImages(
-  calendarTranspile({
-    i18n: {
-      defaultLocale: 'en',
-      locales: ['en']
-    },
-    redirects
-  })
-);
+module.exports = withSentryConfig(nextConfig, {
+  authToken: process.env.SENTRY_AUTH_TOKEN,
+  sourcemaps: {
+    upload: Boolean(process.env.SENTRY_AUTH_TOKEN)
+  },
+  silent: true
+});

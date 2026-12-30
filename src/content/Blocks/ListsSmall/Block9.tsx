@@ -31,10 +31,12 @@ function Block9() {
   return (
     <Card>
       <Box
-        p={2.5}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          p: 2.5,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography gutterBottom variant="h4">
@@ -82,15 +84,15 @@ function Block9() {
       </Box>
       <Divider />
       <Box
-        px={2}
-        py={4}
         sx={{
+          px: 2,
+          py: 4,
           textAlign: 'center'
         }}
       >
         <Typography
-          fontWeight="bold"
           sx={{
+            fontWeight: 'bold',
             lineHeight: 1,
             fontSize: `${theme.typography.pxToRem(40)}`
           }}
@@ -119,9 +121,9 @@ function Block9() {
         <Typography
           variant="caption"
           sx={{
+            fontWeight: 'bold',
             fontSize: `${theme.typography.pxToRem(15)}`
           }}
-          fontWeight="bold"
         >
           {t('Total Balance')}
         </Typography>
@@ -165,15 +167,24 @@ function Block9() {
             }
           />
           <Box
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               textAlign: 'right'
             }}
           >
-            <Box mr={1}>
+            <Box
+              sx={{
+                mr: 1
+              }}
+            >
               <Typography variant="h4">2.4895 BTC</Typography>
-              <Typography variant="body1" color="text.secondary">
+              <Typography
+                variant="body1"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 98,584 USD
               </Typography>
             </Box>
@@ -220,15 +231,24 @@ function Block9() {
             }
           />
           <Box
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               textAlign: 'right'
             }}
           >
-            <Box mr={1}>
+            <Box
+              sx={{
+                mr: 1
+              }}
+            >
               <Typography variant="h4">14.122 ETH</Typography>
-              <Typography variant="body1" color="text.secondary">
+              <Typography
+                variant="body1"
+                sx={{
+                  color: 'text.secondary'
+                }}
+              >
                 56,584 USD
               </Typography>
             </Box>
@@ -273,13 +293,17 @@ function Block9() {
             }
           />
           <Box
-            display="flex"
-            alignItems="center"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
               textAlign: 'right'
             }}
           >
-            <Box mr={1}>
+            <Box
+              sx={{
+                mr: 1
+              }}
+            >
               <Typography variant="h4">37,238 USD</Typography>
             </Box>
             <Text color="warning">
@@ -290,14 +314,13 @@ function Block9() {
       </List>
       <Divider />
       <Box
-        p={2}
         sx={{
+          p: 2,
           textAlign: 'center'
         }}
       >
         <Button
           sx={{
-            textTransform: 'uppercase',
             fontSize: `${theme.typography.pxToRem(12)}`
           }}
           variant="contained"

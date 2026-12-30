@@ -33,15 +33,30 @@ function Block1() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card>
-          <Box display="flex" alignItems="center" p={2}>
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              p: 2
+            }}
+          >
             <img
               style={{ height: 130 }}
               src="/static/images/placeholders/illustrations/analysis.svg"
               alt="..."
             />
-            <Box pl={1}>
+            <Box
+              sx={{
+                pl: 1
+              }}
+            >
               <Typography
                 sx={{
                   pb: 1,
@@ -65,15 +80,30 @@ function Block1() {
           </ButtonWrapper>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card>
-          <Box display="flex" alignItems="center" p={2}>
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              p: 2
+            }}
+          >
             <img
               style={{ height: 130 }}
               src="/static/images/placeholders/illustrations/businessman.svg"
               alt="..."
             />
-            <Box pl={1}>
+            <Box
+              sx={{
+                pl: 1
+              }}
+            >
               <Typography
                 sx={{
                   pb: 1,
@@ -97,15 +127,30 @@ function Block1() {
           </ButtonWrapper>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card>
-          <Box display="flex" alignItems="center" p={2}>
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              p: 2
+            }}
+          >
             <img
               style={{ height: 130 }}
               src="/static/images/placeholders/illustrations/handshake.svg"
               alt="..."
             />
-            <Box pl={1}>
+            <Box
+              sx={{
+                pl: 1
+              }}
+            >
               <Typography
                 sx={{
                   pb: 1,
@@ -129,15 +174,30 @@ function Block1() {
           </ButtonWrapper>
         </Card>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card>
-          <Box display="flex" alignItems="center" p={2}>
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              p: 2
+            }}
+          >
             <img
               style={{ height: 130 }}
               src="/static/images/placeholders/illustrations/moving.svg"
               alt="..."
             />
-            <Box pl={1}>
+            <Box
+              sx={{
+                pl: 1
+              }}
+            >
               <Typography
                 sx={{
                   pb: 1,

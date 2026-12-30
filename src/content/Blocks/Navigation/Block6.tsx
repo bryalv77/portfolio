@@ -88,7 +88,13 @@ function Block6() {
       <CardActions>
         <Checkbox />
       </CardActions>
-      <Box p={3} display="flex" alignItems="center">
+      <Box
+        sx={{
+          p: 3,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Badge
           anchorOrigin={{
             vertical: 'bottom',
@@ -122,7 +128,11 @@ function Block6() {
             src="/static/images/avatars/4.jpg"
           />
         </Badge>
-        <Box ml={2.5}>
+        <Box
+          sx={{
+            ml: 2.5
+          }}
+        >
           <Link href="#" gutterBottom variant="h4">
             Kris Alexander
           </Link>
@@ -168,36 +178,51 @@ function Block6() {
         <List dense>
           <ListItem>
             <ListItemText
-              primaryTypographyProps={{
-                variant: 'h5'
-              }}
               primary={t('Email') + ':'}
+              slotProps={{
+                primary: {
+                  variant: 'h5'
+                }
+              }}
             />
             <Typography variant="subtitle1">russotry@russo.com</Typography>
           </ListItem>
           <ListItem>
             <ListItemText
-              primaryTypographyProps={{
-                variant: 'h5'
-              }}
               primary={t('Job Description') + ':'}
+              slotProps={{
+                primary: {
+                  variant: 'h5'
+                }
+              }}
             />
             <Typography variant="subtitle1">Project Manager</Typography>
           </ListItem>
           <ListItem>
             <ListItemText
-              primaryTypographyProps={{
-                variant: 'h5'
-              }}
               primary={t('Location') + ':'}
+              slotProps={{
+                primary: {
+                  variant: 'h5'
+                }
+              }}
             />
             <Typography variant="subtitle1">San Francisco, USA</Typography>
           </ListItem>
         </List>
       </Card>
-      <Box p={3}>
+      <Box
+        sx={{
+          p: 3
+        }}
+      >
         <Grid container spacing={3}>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Card
               variant="outlined"
               sx={{
@@ -232,7 +257,12 @@ function Block6() {
               </CardActionAreaWrapper>
             </Card>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Card
               variant="outlined"
               sx={{
@@ -267,7 +297,12 @@ function Block6() {
               </CardActionAreaWrapper>
             </Card>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Card
               variant="outlined"
               sx={{
@@ -300,7 +335,12 @@ function Block6() {
               </CardActionAreaWrapper>
             </Card>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Card
               variant="outlined"
               sx={{

@@ -72,9 +72,9 @@ const ApplicationsMailbox: NextPage = () => {
         ref={pageRef}
         className="Mui-FixedWrapper"
         sx={{
+          display: 'flex',
           minHeight: `calc(100vh - ${theme.header.height} )`
         }}
-        display="flex"
       >
         <MailboxSidebar
           tag={tag}
@@ -86,22 +86,25 @@ const ApplicationsMailbox: NextPage = () => {
           <Grid
             container
             direction="row"
-            justifyContent="center"
-            alignItems="stretch"
             spacing={4}
+            sx={{
+              justifyContent: 'center',
+              alignItems: 'stretch'
+            }}
           >
             <Grid
-              item
-              xs={12}
               sx={{
                 display: { lg: 'none', xs: 'inline-block' }
               }}
+              size={12}
             >
               <Box
-                display="flex"
-                p={1}
-                alignItems="center"
-                justifyContent="space-between"
+                sx={{
+                  display: 'flex',
+                  p: 1,
+                  alignItems: 'center',
+                  justifyContent: 'space-between'
+                }}
               >
                 <IconButtonToggle
                   color="primary"
@@ -113,7 +116,7 @@ const ApplicationsMailbox: NextPage = () => {
               </Box>
               <Divider />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Box className="Mui-FixedWrapperContent">
                 {mailId ? (
                   <MailboxSingle tag={tag} mailId={mailId} />

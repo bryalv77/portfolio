@@ -105,7 +105,7 @@ function Block2() {
     stroke: {
       show: true,
       colors: [theme.colors.warning.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 2
     },
     legend: {
@@ -285,7 +285,12 @@ function Block2() {
 
   return (
     <Grid container spacing={3}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <BoxAbsoluteOverlay>
           <CardContentOverlay
             sx={{
@@ -316,7 +321,12 @@ function Block2() {
             >
               {t('Laptops sales')}
             </Typography>
-            <Typography fontWeight="bold" variant="h4">
+            <Typography
+              variant="h4"
+              sx={{
+                fontWeight: 'bold'
+              }}
+            >
               <Text color="success">+145%</Text>
             </Typography>
           </CardContentOverlay>
@@ -330,7 +340,12 @@ function Block2() {
           </ChartOverlay>
         </BoxAbsoluteOverlay>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <BoxAbsoluteOverlay>
           <CardContentOverlay
             sx={{
@@ -361,7 +376,13 @@ function Block2() {
             >
               {t('Total sales')}
             </Typography>
-            <Typography noWrap fontWeight="bold" variant="h4">
+            <Typography
+              noWrap
+              variant="h4"
+              sx={{
+                fontWeight: 'bold'
+              }}
+            >
               Down by <Text color="error">23%</Text> last quarter
             </Typography>
           </CardContentOverlay>
@@ -375,7 +396,12 @@ function Block2() {
           </ChartOverlay>
         </BoxAbsoluteOverlay>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <BoxAbsoluteOverlay>
           <CardContentOverlay
             sx={{
@@ -406,7 +432,12 @@ function Block2() {
             >
               {t('New accounts')}
             </Typography>
-            <Typography fontWeight="bold" variant="h4">
+            <Typography
+              variant="h4"
+              sx={{
+                fontWeight: 'bold'
+              }}
+            >
               <Label color="error">24% down</Label>
             </Typography>
           </CardContentOverlay>

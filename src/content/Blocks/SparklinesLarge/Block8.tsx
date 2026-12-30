@@ -43,20 +43,11 @@ function Block8() {
       mode: theme.palette.mode
     },
     fill: {
-      gradient: {
-        shade: 'light',
-        type: 'vertical',
-        shadeIntensity: 0.4,
-        inverseColors: false,
-        opacityFrom: 0.9,
-        opacityTo: 0,
-        stops: [0, 100]
-      }
     },
     stroke: {
       show: true,
       colors: [theme.colors.warning.main],
-      curve: 'smooth',
+      curve: 'straight',
       width: 2
     },
     legend: {
@@ -101,15 +92,21 @@ function Block8() {
     <Card variant="outlined">
       <Box
         sx={{
+          p: 2,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
           background: `${theme.colors.alpha.black[5]}`
         }}
-        p={2}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
       >
         <Box>
-          <Typography gutterBottom variant="caption" fontWeight="bold">
+          <Typography
+            gutterBottom
+            variant="caption"
+            sx={{
+              fontWeight: 'bold'
+            }}
+          >
             {t('Statistics')}
           </Typography>
           <Typography variant="h4">{t('Last quarter report')}</Typography>
@@ -120,18 +117,18 @@ function Block8() {
       </Box>
       <Divider />
       <Stack
+        direction="row"
+        spacing={0}
         sx={{
+          justifyContent: 'space-evenly',
+          alignItems: 'stretch',
           mt: 3
         }}
-        direction="row"
-        justifyContent="space-evenly"
-        alignItems="stretch"
-        spacing={0}
       >
         <Box
-          py={1}
-          px={4}
           sx={{
+            py: 1,
+            px: 4,
             textAlign: 'center'
           }}
         >
@@ -142,9 +139,9 @@ function Block8() {
           <Typography variant="subtitle2">{t('revenue')}</Typography>
         </Box>
         <Box
-          py={1}
-          px={4}
           sx={{
+            py: 1,
+            px: 4,
             textAlign: 'center'
           }}
         >

@@ -95,7 +95,7 @@ function OverallStatus() {
       hover: {
         sizeOffset: 2
       },
-      shape: 'circle',
+      shape: 'square',
       size: 6,
       strokeWidth: 3,
       strokeOpacity: 1,
@@ -207,11 +207,17 @@ function OverallStatus() {
       />
       <Divider />
       <CardContent>
-        <Box display="flex" alignItems="center" justifyContent="flex-end">
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'flex-end'
+          }}
+        >
           <Typography
             variant="body2"
-            color="text.secondary"
             sx={{
+              color: 'text.secondary',
               display: 'flex',
               alignItems: 'center',
               mr: 2
@@ -222,8 +228,8 @@ function OverallStatus() {
           </Typography>
           <Typography
             variant="body2"
-            color="text.secondary"
             sx={{
+              color: 'text.secondary',
               display: 'flex',
               alignItems: 'center'
             }}

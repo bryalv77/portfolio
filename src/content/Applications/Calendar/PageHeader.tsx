@@ -8,20 +8,23 @@ interface PageHeaderProps {
   handleCreateEvent?: () => void;
 }
 
-const PageHeader: FC<PageHeaderProps> = ({ handleCreateEvent }) => {
+const PageHeader: FC<PageHeaderProps> = ({ handleCreateEvent = () => {} }) => {
   const { t }: { t: any } = useTranslation();
 
   return (
-    <Grid container justifyContent="space-between" alignItems="center">
-      <Grid item>
+    <Grid
+      container
+      sx={{
+        justifyContent: 'space-between',
+        alignItems: 'center'
+      }}
+    >
+      <Grid>
         <Typography variant="h3" component="h3" gutterBottom>
           {t('Events')}
         </Typography>
-        <Typography variant="subtitle2">
-          {t('Check out the latest events and meetings in your calendar')}
-        </Typography>
       </Grid>
-      <Grid item>
+      <Grid>
         <Button
           sx={{
             mt: { xs: 2, md: 0 }
@@ -40,10 +43,6 @@ const PageHeader: FC<PageHeaderProps> = ({ handleCreateEvent }) => {
 
 PageHeader.propTypes = {
   handleCreateEvent: PropTypes.func
-};
-
-PageHeader.defaultProps = {
-  handleCreateEvent: () => {}
 };
 
 export default PageHeader;

@@ -28,16 +28,28 @@ function RtlLayout() {
       </Head>
       <Container maxWidth={false}>
         <Grid container spacing={4}>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <PageHeader heading="Right-to-Left Layout" subheading="" />
           </Grid>
-          <Grid item xs={12}>
-            <Typography paragraph>
+          <Grid size={12}>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Tokyo White NextJS Typescript Admin Dashboard fully supports
               right-to-left layouts. By default, the RTL support is disabled,
               but it's easy to enable it.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Uncomment the lines in the below example, inside{' '}
               <code>src\createEmotionCache.ts</code>
             </Typography>
@@ -50,15 +62,27 @@ function RtlLayout() {
               {intDir}
             </Prism>
             <br />
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               When using a RTL layout, in <code>pages\_document.tsx</code> you
               will have to add <code>dir="rtl"</code> to the <code>body</code>{' '}
               or <code>html</code> tag.
             </Typography>
-            <Typography paragraph>
+            <Typography
+              sx={{
+                marginBottom: '16px',
+                fontSize: 17,
+                lineHeight: 1.7
+              }}
+            >
               Also, inside the used theme (eg.{' '}
-              <code>src\theme\schemes\PureLightTheme.ts</code>) you will
-              have to uncomment <code>direction: i18n.dir(),</code> and{' '}
+              <code>src\theme\schemes\PureLightTheme.ts</code>) you will have to
+              uncomment <code>direction: i18n.dir(),</code> and{' '}
               <code>import i18n from 'src/i18n/i18n';</code> or simply replace{' '}
               <code>i18n.dir()</code> with <code>'rtl'</code> if you don't want
               automatic RTL detection.

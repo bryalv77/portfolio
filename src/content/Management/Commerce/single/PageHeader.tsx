@@ -25,9 +25,21 @@ const PageHeader: FC<PageHeaderProps> = ({ product }) => {
   const { t }: { t: any } = useTranslation();
 
   return (
-    <Grid container justifyContent="space-between" alignItems="center">
-      <Grid item>
-        <Box display="flex" alignItems="center" justifyContent="space-between">
+    <Grid
+      container
+      sx={{
+        justifyContent: 'space-between',
+        alignItems: 'center'
+      }}
+    >
+      <Grid>
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between'
+          }}
+        >
           <Tooltip arrow placement="top" title={t('Go back')}>
             <IconButton
               href="/management/commerce/products"
@@ -57,12 +69,18 @@ const PageHeader: FC<PageHeaderProps> = ({ product }) => {
               <Link color="inherit" href="/management/commerce/products">
                 {t('Products')}
               </Link>
-              <Typography color="text.primary">{product.name}</Typography>
+              <Typography
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
+                {product.name}
+              </Typography>
             </Breadcrumbs>
           </Box>
         </Box>
       </Grid>
-      <Grid item>
+      <Grid>
         <Button
           sx={{
             mt: { xs: 2, sm: 0 }

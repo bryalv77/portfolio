@@ -54,11 +54,16 @@ function Block5() {
 
   return (
     <Grid container spacing={3}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
           <Box
-            pt={3}
             sx={{
+              pt: 3,
               display: 'flex',
               flexDirection: 'column',
               justifyContent: 'center',
@@ -150,10 +155,12 @@ function Block5() {
               flexItem
             />
             <Box
-              p={2}
-              display="flex"
-              alignItems="center"
-              justifyContent="space-evenly"
+              sx={{
+                p: 2,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-evenly'
+              }}
             >
               <Tooltip title={t('View profile')}>
                 <IconButton color="secondary">
@@ -179,11 +186,16 @@ function Block5() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
           <Box
-            pt={3}
             sx={{
+              pt: 3,
               display: 'flex',
               flexDirection: 'column',
               justifyContent: 'center',
@@ -263,10 +275,12 @@ function Block5() {
               flexItem
             />
             <Box
-              p={2}
-              display="flex"
-              alignItems="center"
-              justifyContent="space-evenly"
+              sx={{
+                p: 2,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-evenly'
+              }}
             >
               <Tooltip title={t('View profile')}>
                 <IconButton color="secondary">
@@ -292,11 +306,16 @@ function Block5() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card>
           <Box
-            pt={3}
             sx={{
+              pt: 3,
               display: 'flex',
               flexDirection: 'column',
               justifyContent: 'center',
@@ -388,10 +407,12 @@ function Block5() {
               flexItem
             />
             <Box
-              p={2}
-              display="flex"
-              alignItems="center"
-              justifyContent="space-evenly"
+              sx={{
+                p: 2,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-evenly'
+              }}
             >
               <Tooltip title={t('View profile')}>
                 <IconButton color="secondary">

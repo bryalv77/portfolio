@@ -1,3 +1,4 @@
+import ListItemButton from '@mui/material/ListItemButton';
 import { useRef, useState } from 'react';
 import { useAuth } from 'src/hooks/useAuth';
 import { useRouter } from 'next/router';
@@ -9,7 +10,6 @@ import {
   Button,
   Divider,
   List,
-  ListItem,
   ListItemText,
   Popover,
   Typography,
@@ -142,12 +142,7 @@ function Userbox() {
           horizontal: 'right'
         }}
       >
-        <MenuUserBox
-          sx={{
-            minWidth: 210
-          }}
-          display="flex"
-        >
+        <MenuUserBox sx={{ display: 'flex', minWidth: 210 }}>
           <Avatar variant="rounded" alt={user.name} src={user.avatar} />
           <UserBoxText>
             <UserBoxLabel variant="body1">{user.name}</UserBoxLabel>
@@ -167,36 +162,37 @@ function Userbox() {
           }}
           component="nav"
         >
-          <ListItem
-            button
+          <ListItemButton
             onClick={() => {
               handleClose();
             }}
           >
             <AccountBoxTwoToneIcon fontSize="small" />
             <ListItemText primary={t('Profile')} />
-          </ListItem>
-          <ListItem
-            button
+          </ListItemButton>
+          <ListItemButton
             onClick={() => {
               handleClose();
             }}
           >
             <InboxTwoToneIcon fontSize="small" />
             <ListItemText primary={t('Inbox')} />
-          </ListItem>
-          <ListItem
-            button
+          </ListItemButton>
+          <ListItemButton
             onClick={() => {
               handleClose();
             }}
           >
             <AccountTreeTwoToneIcon fontSize="small" />
             <ListItemText primary={t('Projects')} />
-          </ListItem>
+          </ListItemButton>
         </List>
         <Divider />
-        <Box m={1}>
+        <Box
+          sx={{
+            m: 1
+          }}
+        >
           <Button color="primary" fullWidth onClick={handleLogout}>
             <LockOpenTwoToneIcon
               sx={{

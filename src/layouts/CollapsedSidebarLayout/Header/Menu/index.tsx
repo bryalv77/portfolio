@@ -1,12 +1,5 @@
-import {
-  Box,
-  List,
-  ListItem,
-  ListItemText,
-  Menu,
-  MenuItem,
-  styled
-} from '@mui/material';
+import ListItemButton from '@mui/material/ListItemButton';
+import { Box, List, ListItemText, Menu, MenuItem, styled } from '@mui/material';
 import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -19,7 +12,7 @@ const ListWrapper = styled(Box)(
             display: none;
         }
         
-        .MuiListItem-root {
+        .MuiListItemButton-root {
             transition: ${theme.transitions.create(['color', 'fill'])};
             
             &.MuiListItem-indicators {
@@ -81,37 +74,53 @@ function HeaderMenu() {
   return (
     <>
       <ListWrapper>
-        <List disablePadding component={Box} display="flex">
-          <ListItem classes={{ root: 'MuiListItem-indicators' }} button>
+        <List disablePadding component={Box} sx={{ display: 'flex' }}>
+          <ListItemButton classes={{ root: 'MuiListItem-indicators' }}>
             <ListItemText
-              primaryTypographyProps={{ noWrap: true }}
               primary={t('Users')}
+              slotProps={{
+                primary: { noWrap: true }
+              }}
             />
-          </ListItem>
-          <ListItem classes={{ root: 'MuiListItem-indicators' }} button>
+          </ListItemButton>
+          <ListItemButton classes={{ root: 'MuiListItem-indicators' }}>
             <ListItemText
-              primaryTypographyProps={{ noWrap: true }}
               primary={t('Banking')}
+              slotProps={{
+                primary: { noWrap: true }
+              }}
             />
-          </ListItem>
-          <ListItem
+          </ListItemButton>
+          <ListItemButton
             classes={{ root: 'MuiListItem-indicators' }}
-            button
             ref={ref}
             onClick={handleOpen}
           >
             <ListItemText
-              primaryTypographyProps={{ noWrap: true }}
               primary={
-                <Box display="flex" alignItems="center">
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   {t('Help')}
-                  <Box display="flex" alignItems="center" pl={0.3}>
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      pl: 0.3
+                    }}
+                  >
                     <ExpandMoreTwoToneIcon fontSize="small" />
                   </Box>
                 </Box>
               }
+              slotProps={{
+                primary: { noWrap: true }
+              }}
             />
-          </ListItem>
+          </ListItemButton>
         </List>
       </ListWrapper>
       <Menu

@@ -30,19 +30,21 @@ function Search() {
 
   return (
     <SearchInputWrapper
-      InputProps={{
-        startAdornment: (
-          <InputAdornment position="start">
-            <SearchTwoToneIcon />
-          </InputAdornment>
-        ),
-        endAdornment: (
-          <InputAdornment position="end">
-            <IconButton>
-              <MicTwoToneIcon />
-            </IconButton>
-          </InputAdornment>
-        )
+      slotProps={{
+        input: {
+          startAdornment: (
+            <InputAdornment position="start">
+              <SearchTwoToneIcon />
+            </InputAdornment>
+          ),
+          endAdornment: (
+            <InputAdornment position="end">
+              <IconButton>
+                <MicTwoToneIcon />
+              </IconButton>
+            </InputAdornment>
+          )
+        }
       }}
       placeholder={t('Search...')}
       fullWidth

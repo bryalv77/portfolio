@@ -80,7 +80,6 @@ const LabelWarning = styled(Box)(
     display: inline-block;
     background: ${theme.palette.warning.main};
     color: ${theme.palette.warning.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -95,7 +94,6 @@ const LabelError = styled(Box)(
     display: inline-block;
     background: ${theme.palette.error.main};
     color: ${theme.palette.error.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -110,7 +108,6 @@ const LabelSuccess = styled(Box)(
     display: inline-block;
     background: ${theme.palette.success.main};
     color: ${theme.palette.success.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(10)};
     font-weight: bold;
     line-height: 23px;
@@ -181,12 +178,7 @@ function Block7() {
             backgroundImage: 'url("/static/images/placeholders/covers/1.jpg")'
           }}
         />
-        <BoxComposedContent
-          sx={{
-            textAlign: 'center'
-          }}
-          py={6}
-        >
+        <BoxComposedContent sx={{ py: 6, textAlign: 'center' }}>
           <Typography
             sx={{
               px: { xs: 4, md: 12 },
@@ -198,16 +190,16 @@ function Block7() {
             {t('The Ultimate UI Design System at your fingertips!')}
           </Typography>
           <Typography
+            variant="h4"
             sx={{
+              fontWeight: 'normal',
               mb: 2.5,
               px: { xs: 4, md: 8 },
               lineHeight: 1.6
             }}
-            fontWeight="normal"
-            variant="h4"
           >
             {t(
-              'High performance React template built with lots of powerful components across multiple product niches for fast & perfect apps development processes'
+              'Sample card content.'
             )}
             .
           </Typography>
@@ -217,7 +209,6 @@ function Block7() {
             color="error"
             sx={{
               fontSize: `${theme.typography.pxToRem(12)}`,
-              textTransform: 'uppercase',
               boxShadow: `${theme.colors.shadows.error}`
             }}
           >
@@ -225,7 +216,11 @@ function Block7() {
           </Button>
         </BoxComposedContent>
       </BoxComposed>
-      <Box p={2}>
+      <Box
+        sx={{
+          p: 2
+        }}
+      >
         <TableContainer>
           <TableWrapper>
             <TableHeadWrapper>
@@ -238,7 +233,12 @@ function Block7() {
             <TableBody>
               <TableRow hover>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       sx={{
                         width: 50,
@@ -247,7 +247,11 @@ function Block7() {
                       }}
                       src="/static/images/avatars/1.jpg"
                     />
-                    <Box ml={1.5}>
+                    <Box
+                      sx={{
+                        ml: 1.5
+                      }}
+                    >
                       <Link
                         href="#"
                         color="text.primary"
@@ -294,7 +298,12 @@ function Block7() {
               </TableRow>
               <TableRow hover>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       sx={{
                         width: 50,
@@ -303,7 +312,11 @@ function Block7() {
                       }}
                       src="/static/images/avatars/2.jpg"
                     />
-                    <Box ml={1.5}>
+                    <Box
+                      sx={{
+                        ml: 1.5
+                      }}
+                    >
                       <Link
                         href="#"
                         color="text.primary"
@@ -350,7 +363,12 @@ function Block7() {
               </TableRow>
               <TableRow hover>
                 <TableCell>
-                  <Box display="flex" alignItems="center">
+                  <Box
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center'
+                    }}
+                  >
                     <Avatar
                       sx={{
                         width: 50,
@@ -359,7 +377,11 @@ function Block7() {
                       }}
                       src="/static/images/avatars/2.jpg"
                     />
-                    <Box ml={1.5}>
+                    <Box
+                      sx={{
+                        ml: 1.5
+                      }}
+                    >
                       <Link
                         href="#"
                         color="text.primary"

@@ -130,7 +130,13 @@ function Block6() {
           </ListItemAvatar>
           <ListItemText
             primary={
-              <Typography lineHeight={1} gutterBottom variant="h4">
+              <Typography
+                gutterBottom
+                variant="h4"
+                sx={{
+                  lineHeight: 1
+                }}
+              >
                 {t('Basic')}
               </Typography>
             }
@@ -151,7 +157,12 @@ function Block6() {
                     fontSize="small"
                   />
                   <b>3487</b>
-                  <Box pl={0.5} component="span">
+                  <Box
+                    component="span"
+                    sx={{
+                      pl: 0.5
+                    }}
+                  >
                     {t('subscribers')}
                   </Box>
                 </Typography>
@@ -160,9 +171,9 @@ function Block6() {
           />
           <Box
             sx={{
+              alignSelf: 'center',
               textAlign: 'right'
             }}
-            alignSelf="center"
           >
             <Typography variant="h5">$176.45</Typography>
             <Typography variant="subtitle2">{t('per month')}</Typography>
@@ -204,7 +215,13 @@ function Block6() {
           </ListItemAvatar>
           <ListItemText
             primary={
-              <Typography lineHeight={1} gutterBottom variant="h4">
+              <Typography
+                gutterBottom
+                variant="h4"
+                sx={{
+                  lineHeight: 1
+                }}
+              >
                 {t('Premium')}
               </Typography>
             }
@@ -225,7 +242,12 @@ function Block6() {
                     fontSize="small"
                   />
                   <b>985</b>
-                  <Box pl={0.5} component="span">
+                  <Box
+                    component="span"
+                    sx={{
+                      pl: 0.5
+                    }}
+                  >
                     {t('subscribers')}
                   </Box>
                 </Typography>
@@ -234,9 +256,9 @@ function Block6() {
           />
           <Box
             sx={{
+              alignSelf: 'center',
               textAlign: 'right'
             }}
-            alignSelf="center"
           >
             <Typography variant="h5">$567.99</Typography>
             <Typography variant="subtitle2">{t('per month')}</Typography>
@@ -278,7 +300,13 @@ function Block6() {
           </ListItemAvatar>
           <ListItemText
             primary={
-              <Typography lineHeight={1} gutterBottom variant="h4">
+              <Typography
+                gutterBottom
+                variant="h4"
+                sx={{
+                  lineHeight: 1
+                }}
+              >
                 {t('Ultra')}
               </Typography>
             }
@@ -299,7 +327,12 @@ function Block6() {
                     fontSize="small"
                   />
                   <b>89</b>
-                  <Box pl={0.5} component="span">
+                  <Box
+                    component="span"
+                    sx={{
+                      pl: 0.5
+                    }}
+                  >
                     {t('subscribers')}
                   </Box>
                 </Typography>
@@ -308,9 +341,9 @@ function Block6() {
           />
           <Box
             sx={{
+              alignSelf: 'center',
               textAlign: 'right'
             }}
-            alignSelf="center"
           >
             <Typography variant="h5">$893.00</Typography>
             <Typography variant="subtitle2">{t('per month')}</Typography>

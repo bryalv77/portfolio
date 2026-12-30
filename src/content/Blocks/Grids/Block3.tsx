@@ -20,14 +20,21 @@ function Block3() {
         flexWrap: 'wrap'
       }}
     >
-      <Box py={3} px={5} display="flex" alignItems="center">
+      <Box
+        sx={{
+          py: 3,
+          px: 5,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Typography
           sx={{
+            color: 'text.secondary',
             display: 'flex',
             alignItems: 'center',
             opacity: 0.4
           }}
-          color="text.secondary"
         >
           <AccountBalanceWalletTwoToneIcon
             sx={{
@@ -35,7 +42,11 @@ function Block3() {
             }}
           />
         </Typography>
-        <Box ml={1}>
+        <Box
+          sx={{
+            ml: 1
+          }}
+        >
           <Typography noWrap gutterBottom variant="subtitle2">
             {t('Expenses')}
           </Typography>
@@ -44,14 +55,21 @@ function Block3() {
           </Typography>
         </Box>
       </Box>
-      <Box py={3} px={5} display="flex" alignItems="center">
+      <Box
+        sx={{
+          py: 3,
+          px: 5,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Typography
           sx={{
+            color: 'text.secondary',
             display: 'flex',
             alignItems: 'center',
             opacity: 0.4
           }}
-          color="text.secondary"
         >
           <MonetizationOnTwoToneIcon
             sx={{
@@ -59,7 +77,11 @@ function Block3() {
             }}
           />
         </Typography>
-        <Box ml={1}>
+        <Box
+          sx={{
+            ml: 1
+          }}
+        >
           <Typography noWrap gutterBottom variant="subtitle2">
             {t('Revenue')}
           </Typography>
@@ -68,14 +90,21 @@ function Block3() {
           </Typography>
         </Box>
       </Box>
-      <Box py={3} px={5} display="flex" alignItems="center">
+      <Box
+        sx={{
+          py: 3,
+          px: 5,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Typography
           sx={{
+            color: 'text.secondary',
             display: 'flex',
             alignItems: 'center',
             opacity: 0.4
           }}
-          color="text.secondary"
         >
           <PersonTwoToneIcon
             sx={{
@@ -83,7 +112,11 @@ function Block3() {
             }}
           />
         </Typography>
-        <Box ml={1}>
+        <Box
+          sx={{
+            ml: 1
+          }}
+        >
           <Typography noWrap gutterBottom variant="subtitle2">
             {t('Users')}
           </Typography>
@@ -92,14 +125,21 @@ function Block3() {
           </Typography>
         </Box>
       </Box>
-      <Box py={3} px={5} display="flex" alignItems="center">
+      <Box
+        sx={{
+          py: 3,
+          px: 5,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Typography
           sx={{
+            color: 'text.secondary',
             display: 'flex',
             alignItems: 'center',
             opacity: 0.4
           }}
-          color="text.secondary"
         >
           <StorefrontTwoToneIcon
             sx={{
@@ -107,21 +147,32 @@ function Block3() {
             }}
           />
         </Typography>
-        <Box ml={1}>
+        <Box
+          sx={{
+            ml: 1
+          }}
+        >
           <Typography noWrap gutterBottom variant="subtitle2">
             {t('Sales')}
           </Typography>
           <Typography variant="h4">$1.2M</Typography>
         </Box>
       </Box>
-      <Box py={3} px={5} display="flex" alignItems="center">
+      <Box
+        sx={{
+          py: 3,
+          px: 5,
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <Typography
           sx={{
+            color: 'text.secondary',
             display: 'flex',
             alignItems: 'center',
             opacity: 0.4
           }}
-          color="text.secondary"
         >
           <MoneyTwoToneIcon
             sx={{
@@ -129,7 +180,11 @@ function Block3() {
             }}
           />
         </Typography>
-        <Box ml={1}>
+        <Box
+          sx={{
+            ml: 1
+          }}
+        >
           <Typography noWrap gutterBottom variant="subtitle2">
             {t('Income')}
           </Typography>

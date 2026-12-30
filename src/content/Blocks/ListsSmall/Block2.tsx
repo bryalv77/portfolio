@@ -12,7 +12,7 @@ import {
 } from '@mui/material';
 
 import { useTranslation } from 'react-i18next';
-import AutoAwesomeMosaicTwoToneIcon from '@mui/icons-material/AutoAwesomeMosaicTwoTone';
+import ArticleTwoToneIcon from '@mui/icons-material/ArticleTwoTone';
 import CardTravelTwoToneIcon from '@mui/icons-material/CardTravelTwoTone';
 import ContactPhoneTwoToneIcon from '@mui/icons-material/ContactPhoneTwoTone';
 import EvStationTwoToneIcon from '@mui/icons-material/EvStationTwoTone';
@@ -179,7 +179,7 @@ function Block2() {
               opacity: 0.3
             }}
           >
-            <AutoAwesomeMosaicTwoToneIcon
+            <ArticleTwoToneIcon
               sx={{
                 fontSize: `${theme.typography.pxToRem(28)}`
               }}

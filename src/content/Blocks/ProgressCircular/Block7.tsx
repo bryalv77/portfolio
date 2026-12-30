@@ -25,7 +25,6 @@ const LabelError = styled(Box)(
     background: ${theme.colors.error.lighter};
     border: ${theme.colors.error.main} solid 2px;
     color: ${theme.colors.error.main};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(14)};
     font-weight: bold;
     padding: ${theme.spacing(0.5, 2, 0.5, 1)};
@@ -39,7 +38,6 @@ const LabelErrorAlt = styled(Box)(
     alignItems: center;
     background: ${theme.palette.error.main};
     color: ${theme.palette.error.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(11)};
     font-weight: bold;
     padding: ${theme.spacing(0.5, 1)};
@@ -78,16 +76,23 @@ function Block7() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <CardWrapper
           sx={{
             p: 2
           }}
         >
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               sx={{
@@ -131,7 +136,13 @@ function Block7() {
             </CircularProgressbarWithChildren>
           </Box>
           <Divider />
-          <Box my={2} display="flex" alignItems="center">
+          <Box
+            sx={{
+              my: 2,
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Avatar
               variant="rounded"
               sx={{
@@ -155,16 +166,23 @@ function Block7() {
           </Typography>
         </CardWrapper>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <CardWrapper
           sx={{
             p: 2
           }}
         >
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               sx={{
@@ -209,19 +227,25 @@ function Block7() {
                 <span>1,65k</span>
               </LabelError>
               <Typography
+                variant="h4"
                 sx={{
+                  color: 'text.secondary',
+                  fontWeight: 'normal',
                   mt: 0.5
                 }}
-                variant="h4"
-                color="text.secondary"
-                fontWeight="normal"
               >
                 {t('last week')}
               </Typography>
             </CircularProgressbarWithChildren>
           </Box>
           <Divider />
-          <Box my={2} display="flex" alignItems="center">
+          <Box
+            sx={{
+              my: 2,
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Avatar
               variant="rounded"
               sx={{
@@ -245,7 +269,12 @@ function Block7() {
           </Typography>
         </CardWrapper>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <CardWrapper
           sx={{
             p: 2,
@@ -253,9 +282,11 @@ function Block7() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Typography
               sx={{
@@ -304,7 +335,13 @@ function Block7() {
               background: `${theme.colors.alpha.trueWhite[10]}`
             }}
           />
-          <Box my={2} display="flex" alignItems="center">
+          <Box
+            sx={{
+              my: 2,
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Avatar
               variant="rounded"
               sx={{

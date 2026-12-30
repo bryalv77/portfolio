@@ -38,7 +38,6 @@ const LabelError = styled(Box)(
     display: inline-block;
     background: ${theme.palette.error.main};
     color: ${theme.palette.error.contrastText};
-    text-transform: uppercase;
     font-size: ${theme.typography.pxToRem(16)};
     font-weight: bold;
     padding: ${theme.spacing(1, 2)};
@@ -58,19 +57,24 @@ function Block1() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative'
           }}
         >
           <Typography
+            variant="h4"
             sx={{
+              textAlign: 'center',
               py: 3,
               fontSize: `${theme.typography.pxToRem(18)}`
             }}
-            variant="h4"
-            textAlign="center"
           >
             {t('Storage Status')}
           </Typography>
@@ -108,16 +112,20 @@ function Block1() {
             </CircularProgressbarWithChildren>
           </Box>
           <Box
-            my={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="center"
+            sx={{
+              my: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}
           >
             <Box
-              mx={0.5}
-              display="flex"
-              justifyContent="center"
-              alignItems="center"
+              sx={{
+                mx: 0.5,
+                display: 'flex',
+                justifyContent: 'center',
+                alignItems: 'center'
+              }}
             >
               <DotLegend
                 style={{
@@ -125,21 +133,23 @@ function Block1() {
                 }}
               />
               <Typography
+                variant="subtitle2"
                 sx={{
+                  color: 'text.primary',
                   fontWeight: 'bold',
                   lineHeight: 1
                 }}
-                variant="subtitle2"
-                color="text.primary"
               >
                 {t('Available')}
               </Typography>
             </Box>
             <Box
-              mx={0.5}
-              display="flex"
-              justifyContent="center"
-              alignItems="center"
+              sx={{
+                mx: 0.5,
+                display: 'flex',
+                justifyContent: 'center',
+                alignItems: 'center'
+              }}
             >
               <DotLegend
                 style={{
@@ -147,18 +157,24 @@ function Block1() {
                 }}
               />
               <Typography
+                variant="subtitle2"
                 sx={{
+                  color: 'text.primary',
                   fontWeight: 'bold',
                   lineHeight: 1
                 }}
-                variant="subtitle2"
-                color="text.primary"
               >
                 {t('Total')}
               </Typography>
             </Box>
           </Box>
-          <Box mx={3} pt={1} mb={3}>
+          <Box
+            sx={{
+              mx: 3,
+              pt: 1,
+              mb: 3
+            }}
+          >
             <Button
               fullWidth
               variant="text"
@@ -167,7 +183,6 @@ function Block1() {
                 backgroundColor: `${theme.colors.secondary.lighter}`,
                 py: 1,
                 fontSize: `${theme.typography.pxToRem(13)}`,
-                textTransform: 'uppercase',
                 '&:hover': {
                   backgroundColor: `${theme.colors.secondary.main}`,
                   color: `${theme.palette.getContrastText(
@@ -181,19 +196,24 @@ function Block1() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative'
           }}
         >
           <Typography
+            variant="h4"
             sx={{
+              textAlign: 'center',
               py: 3,
               fontSize: `${theme.typography.pxToRem(18)}`
             }}
-            variant="h4"
-            textAlign="center"
           >
             {t('Active Issues')}
           </Typography>
@@ -228,12 +248,27 @@ function Block1() {
               </LabelError>
             </CircularProgressbarWithChildren>
           </Box>
-          <Box my={2}>
-            <Typography textAlign="center" variant="subtitle2">
+          <Box
+            sx={{
+              my: 2
+            }}
+          >
+            <Typography
+              variant="subtitle2"
+              sx={{
+                textAlign: 'center'
+              }}
+            >
               {t('These issues require immediate action')} !
             </Typography>
           </Box>
-          <Box mx={3} pt={1} mb={3}>
+          <Box
+            sx={{
+              mx: 3,
+              pt: 1,
+              mb: 3
+            }}
+          >
             <Button
               fullWidth
               variant="text"
@@ -242,7 +277,6 @@ function Block1() {
                 backgroundColor: `${theme.colors.secondary.lighter}`,
                 py: 1,
                 fontSize: `${theme.typography.pxToRem(13)}`,
-                textTransform: 'uppercase',
                 '&:hover': {
                   backgroundColor: `${theme.colors.secondary.main}`,
                   color: `${theme.palette.getContrastText(
@@ -256,19 +290,24 @@ function Block1() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             position: 'relative'
           }}
         >
           <Typography
+            variant="h4"
             sx={{
+              textAlign: 'center',
               py: 3,
               fontSize: `${theme.typography.pxToRem(18)}`
             }}
-            variant="h4"
-            textAlign="center"
           >
             {t('Email Marketing')}
           </Typography>
@@ -310,74 +349,121 @@ function Block1() {
               mx: { xs: 3, md: 10 }
             }}
           >
-            <Grid container spacing={2} mt={1} mb={2}>
-              <Grid item xs={12} sm={6}>
-                <Box display="flex" alignItems="center">
+            <Grid
+              container
+              spacing={2}
+              sx={{
+                mt: 1,
+                mb: 2
+              }}
+            >
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <DotLegend
                     style={{
                       background: `${theme.colors.success.main}`
                     }}
                   />
                   <Typography
+                    variant="body1"
                     sx={{
+                      color: 'text.secondary',
                       lineHeight: 1
                     }}
-                    variant="body1"
-                    color="text.secondary"
                   >
                     {t('successful')}
                   </Typography>
                 </Box>
               </Grid>
-              <Grid item xs={12} sm={6}>
-                <Box display="flex" alignItems="center">
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <DotLegend
                     style={{
                       background: `${theme.colors.error.main}`
                     }}
                   />
                   <Typography
+                    variant="body1"
                     sx={{
+                      color: 'text.secondary',
                       lineHeight: 1
                     }}
-                    variant="body1"
-                    color="text.secondary"
                   >
                     {t('failed')}
                   </Typography>
                 </Box>
               </Grid>
-              <Grid item xs={12} sm={6}>
-                <Box display="flex" alignItems="center">
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <DotLegend
                     style={{
                       background: `${theme.colors.warning.main}`
                     }}
                   />
                   <Typography
+                    variant="body1"
                     sx={{
+                      color: 'text.secondary',
                       lineHeight: 1
                     }}
-                    variant="body1"
-                    color="text.secondary"
                   >
                     {t('opened')}
                   </Typography>
                 </Box>
               </Grid>
-              <Grid item xs={12} sm={6}>
-                <Box display="flex" alignItems="center">
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center'
+                  }}
+                >
                   <DotLegend
                     style={{
                       background: `${theme.colors.info.main}`
                     }}
                   />
                   <Typography
+                    variant="body1"
                     sx={{
+                      color: 'text.secondary',
                       lineHeight: 1
                     }}
-                    variant="body1"
-                    color="text.secondary"
                   >
                     {t('reported')}
                   </Typography>
@@ -385,7 +471,13 @@ function Block1() {
               </Grid>
             </Grid>
           </Box>
-          <Box mx={3} pt={1} mb={3}>
+          <Box
+            sx={{
+              mx: 3,
+              pt: 1,
+              mb: 3
+            }}
+          >
             <Button
               fullWidth
               variant="text"
@@ -394,7 +486,6 @@ function Block1() {
                 backgroundColor: `${theme.colors.secondary.lighter}`,
                 py: 1,
                 fontSize: `${theme.typography.pxToRem(13)}`,
-                textTransform: 'uppercase',
                 '&:hover': {
                   backgroundColor: `${theme.colors.secondary.main}`,
                   color: `${theme.palette.getContrastText(

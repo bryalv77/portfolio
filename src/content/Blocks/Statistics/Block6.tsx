@@ -22,7 +22,12 @@ function Block6() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 2.5,
@@ -30,10 +35,12 @@ function Block6() {
           }}
         >
           <Box
-            pb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography
@@ -67,7 +74,12 @@ function Block6() {
               <AccountBoxTwoToneIcon />
             </Avatar>
           </Box>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               variant="subtitle2"
               sx={{
@@ -97,7 +109,12 @@ function Block6() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 2.5,
@@ -105,10 +122,12 @@ function Block6() {
           }}
         >
           <Box
-            pb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography
@@ -142,7 +161,12 @@ function Block6() {
               <AddAlertTwoToneIcon />
             </Avatar>
           </Box>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               variant="subtitle2"
               sx={{
@@ -172,7 +196,12 @@ function Block6() {
           </Box>
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 2.5,
@@ -180,10 +209,12 @@ function Block6() {
           }}
         >
           <Box
-            pb={2}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              pb: 2,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box>
               <Typography
@@ -217,7 +248,12 @@ function Block6() {
               <ThumbUpTwoToneIcon />
             </Avatar>
           </Box>
-          <Box display="flex" alignItems="center">
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center'
+            }}
+          >
             <Typography
               variant="subtitle2"
               sx={{

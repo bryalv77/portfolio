@@ -44,7 +44,12 @@ function AccountVerification() {
         display: { xs: 'block', sm: 'flex' }
       }}
     >
-      <Box display="flex" alignItems="center">
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center'
+        }}
+      >
         <AvatarSuccess
           sx={{
             mr: 2

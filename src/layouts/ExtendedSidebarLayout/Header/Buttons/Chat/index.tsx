@@ -179,13 +179,18 @@ function Chat() {
           horizontal: 'right'
         }}
       >
-        <Box minWidth={360} maxWidth={360}>
+        <Box
+          sx={{
+            minWidth: 360,
+            maxWidth: 360
+          }}
+        >
           <Box
-            p={1}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
             sx={{
+              p: 1,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
               background: `${alpha(theme.colors.alpha.black[100], 0.07)}`
             }}
           >
@@ -258,7 +263,6 @@ function Chat() {
                             alignSelf: 'center',
                             padding: `${theme.spacing(0.5, 1.5)}`,
                             backgroundColor: `${theme.colors.secondary.lighter}`,
-                            textTransform: 'uppercase',
                             fontSize: `${theme.typography.pxToRem(11)}`,
                             '&:hover': {
                               backgroundColor: `${theme.colors.secondary.main}`,
@@ -296,17 +300,22 @@ function Chat() {
                         disableTypography
                         primary={
                           <Typography
+                            variant="h5"
                             sx={{
+                              color: 'text.primary',
                               pb: 0.6
                             }}
-                            color="text.primary"
-                            variant="h5"
                           >
                             {item.name}
                           </Typography>
                         }
                         secondary={
-                          <Box display="flex" alignItems="flex-start">
+                          <Box
+                            sx={{
+                              display: 'flex',
+                              alignItems: 'flex-start'
+                            }}
+                          >
                             <DotLegend
                               style={{
                                 background: `${theme.colors.success.main}`
@@ -334,10 +343,10 @@ function Chat() {
           <Divider />
           <Box
             sx={{
+              p: 2,
               background: `${theme.colors.alpha.black[5]}`,
               textAlign: 'center'
             }}
-            p={2}
           >
             <Button
               size="small"

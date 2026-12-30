@@ -79,7 +79,12 @@ function Block4() {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 2.5,
@@ -87,10 +92,12 @@ function Block4() {
           }}
         >
           <Box
-            mb={2.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              mb: 2.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Avatar
               variant="rounded"
@@ -109,7 +116,12 @@ function Block4() {
                 textAlign: 'right'
               }}
             >
-              <Typography color="text.primary" variant="h3">
+              <Typography
+                variant="h3"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 $3,495
               </Typography>
               <Typography variant="subtitle2" noWrap>
@@ -118,14 +130,19 @@ function Block4() {
             </Box>
           </Box>
           <Box
-            display="flex"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
               mb: 0.6
             }}
-            alignItems="center"
-            justifyContent="space-between"
           >
-            <Typography variant="h5" fontWeight="normal">
+            <Typography
+              variant="h5"
+              sx={{
+                fontWeight: 'normal'
+              }}
+            >
               {t('Remaining')}
             </Typography>
             <Typography
@@ -140,7 +157,12 @@ function Block4() {
           <LinearProgressPrimary variant="determinate" value={45} />
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 2.5,
@@ -148,10 +170,12 @@ function Block4() {
           }}
         >
           <Box
-            mb={2.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              mb: 2.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Avatar
               variant="rounded"
@@ -170,7 +194,12 @@ function Block4() {
                 textAlign: 'right'
               }}
             >
-              <Typography color="text.primary" variant="h3">
+              <Typography
+                variant="h3"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 762
               </Typography>
               <Typography variant="subtitle2" noWrap>
@@ -179,14 +208,19 @@ function Block4() {
             </Box>
           </Box>
           <Box
-            display="flex"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
               mb: 0.6
             }}
-            alignItems="center"
-            justifyContent="space-between"
           >
-            <Typography variant="h5" fontWeight="normal">
+            <Typography
+              variant="h5"
+              sx={{
+                fontWeight: 'normal'
+              }}
+            >
               {t('Remaining')}
             </Typography>
             <Typography
@@ -201,7 +235,12 @@ function Block4() {
           <LinearProgressSuccess variant="determinate" value={65} />
         </Card>
       </Grid>
-      <Grid item xs={12} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4
+        }}
+      >
         <Card
           sx={{
             p: 2.5,
@@ -209,10 +248,12 @@ function Block4() {
           }}
         >
           <Box
-            mb={2.5}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              mb: 2.5,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Avatar
               variant="rounded"
@@ -231,7 +272,12 @@ function Block4() {
                 textAlign: 'right'
               }}
             >
-              <Typography color="text.primary" variant="h3">
+              <Typography
+                variant="h3"
+                sx={{
+                  color: 'text.primary'
+                }}
+              >
                 12,543k
               </Typography>
               <Typography variant="subtitle2" noWrap>
@@ -240,14 +286,19 @@ function Block4() {
             </Box>
           </Box>
           <Box
-            display="flex"
             sx={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
               mb: 0.6
             }}
-            alignItems="center"
-            justifyContent="space-between"
           >
-            <Typography variant="h5" fontWeight="normal">
+            <Typography
+              variant="h5"
+              sx={{
+                fontWeight: 'normal'
+              }}
+            >
               {t('Remaining')}
             </Typography>
             <Typography

@@ -57,7 +57,7 @@ function Block10() {
       'Sunday'
     ],
     stroke: {
-      curve: 'smooth',
+      curve: 'straight',
       colors: [theme.colors.primary.main],
       width: 2
     },
@@ -117,10 +117,12 @@ function Block10() {
   return (
     <Card>
       <Box
-        p={3}
-        display="flex"
-        alignItems="center"
-        justifyContent="space-between"
+        sx={{
+          p: 3,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}
       >
         <Box>
           <Typography gutterBottom variant="h4">
@@ -142,10 +144,12 @@ function Block10() {
       <Divider />
       <Stack
         direction="row"
-        justifyContent="space-evenly"
-        alignItems="stretch"
         divider={<Divider orientation="vertical" flexItem />}
         spacing={0}
+        sx={{
+          justifyContent: 'space-evenly',
+          alignItems: 'stretch'
+        }}
       >
         <Box
           sx={{
@@ -154,11 +158,18 @@ function Block10() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarWrapper>
                 <img
                   alt="BTC"
@@ -177,10 +188,12 @@ function Block10() {
             <Label color="secondary">24h</Label>
           </Box>
           <Box
-            mt={3}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              mt: 3,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box
               sx={{
@@ -207,7 +220,11 @@ function Block10() {
               }}
             />
           </Box>
-          <Box pt={2}>
+          <Box
+            sx={{
+              pt: 2
+            }}
+          >
             <Chart
               options={Box1Options}
               series={Box1Data}
@@ -223,11 +240,18 @@ function Block10() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarWrapper>
                 <img
                   alt="ETH"
@@ -246,10 +270,12 @@ function Block10() {
             <Label color="secondary">24h</Label>
           </Box>
           <Box
-            mt={3}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              mt: 3,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box
               sx={{
@@ -276,7 +302,11 @@ function Block10() {
               }}
             />
           </Box>
-          <Box pt={2}>
+          <Box
+            sx={{
+              pt: 2
+            }}
+          >
             <Chart
               options={Box1Options}
               series={Box2Data}
@@ -292,11 +322,18 @@ function Block10() {
           }}
         >
           <Box
-            display="flex"
-            alignItems="flex-start"
-            justifyContent="space-between"
+            sx={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              justifyContent: 'space-between'
+            }}
           >
-            <Box display="flex" alignItems="center">
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center'
+              }}
+            >
               <AvatarWrapper>
                 <img
                   alt="ADA"
@@ -315,10 +352,12 @@ function Block10() {
             <Label color="secondary">24h</Label>
           </Box>
           <Box
-            mt={3}
-            display="flex"
-            alignItems="center"
-            justifyContent="space-between"
+            sx={{
+              mt: 3,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
           >
             <Box
               sx={{
@@ -345,7 +384,11 @@ function Block10() {
               }}
             />
           </Box>
-          <Box pt={2}>
+          <Box
+            sx={{
+              pt: 2
+            }}
+          >
             <Chart
               options={Box1Options}
               series={Box3Data}
@@ -366,7 +409,6 @@ function Block10() {
       >
         <Button
           sx={{
-            textTransform: 'uppercase',
             fontSize: `${theme.typography.pxToRem(13)}`
           }}
           variant="outlined"

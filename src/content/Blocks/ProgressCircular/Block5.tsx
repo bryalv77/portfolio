@@ -88,7 +88,12 @@ function Block5() {
 
   return (
     <Card>
-      <Box py={2} px={3}>
+      <Box
+        sx={{
+          py: 2,
+          px: 3
+        }}
+      >
         <Typography variant="h4" gutterBottom>
           {t('Premium Sellers')}
         </Typography>
@@ -120,7 +125,12 @@ function Block5() {
                       mr: 1.5
                     }}
                   >
-                    <Box display="inline-flex" position="relative">
+                    <Box
+                      sx={{
+                        display: 'inline-flex',
+                        position: 'relative'
+                      }}
+                    >
                       <Box
                         sx={{
                           animationDuration: '550ms',
@@ -185,7 +195,11 @@ function Block5() {
                     }
                     secondary={
                       <>
-                        <Box mt={0.6}>
+                        <Box
+                          sx={{
+                            mt: 0.6
+                          }}
+                        >
                           <Label color="black">
                             <Typography
                               sx={{
@@ -200,9 +214,11 @@ function Block5() {
                         </Box>
                       </>
                     }
-                    secondaryTypographyProps={{
-                      variant: 'subtitle2',
-                      noWrap: true
+                    slotProps={{
+                      secondary: {
+                        variant: 'subtitle2',
+                        noWrap: true
+                      }
                     }}
                   />
                   <Typography variant="h5">${item.sales}</Typography>
